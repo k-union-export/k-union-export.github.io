@@ -365,7 +365,9 @@ ul{margin:0;padding:0;list-style:none}
 .showcase .eyebrow{color:var(--amber)}
 .showcase h2{color:#fff}
 .showcase .lead{color:rgba(230,240,255,.84)}
-.g63-listings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.g63-listings{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;align-items:stretch}
+.g63-listings>.g63-card{grid-column:span 2}
+.g63-listings>.g63-card:nth-child(4){grid-column:2/span 2}
 .g63-card{display:flex;flex-direction:column;min-width:0;height:100%;background:linear-gradient(180deg,rgba(255,255,255,.065),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:18px;box-shadow:0 18px 42px rgba(2,10,22,.26)}
 .g63-spec{display:flex;flex-direction:column;gap:12px;margin-bottom:16px}
 .g63-spec-kicker{font-size:10.5px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--amber);margin-bottom:4px}
@@ -456,6 +458,7 @@ ul{margin:0;padding:0;list-style:none}
 /* ---------- V2 responsive ---------- */
 @media (max-width:1024px){
   .g63-listings{grid-template-columns:1fr}
+  .g63-listings>.g63-card,.g63-listings>.g63-card:nth-child(4){grid-column:auto}
   .quote-card{grid-template-columns:1fr;padding:26px}
   .proof-grid{grid-template-columns:1fr;gap:22px}
   .mk-grid{grid-template-columns:1fr 1fr}
@@ -732,8 +735,8 @@ ul{margin:0;padding:0;list-style:none}
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow" data-i18n="showcase.eyebrow">Featured export showcase</p>
-      <h2 data-i18n="showcase.title">Featured Export Showcase — Mercedes-AMG G63 &amp; Lexus LX 700h</h2>
-      <p class="lead" data-i18n="showcase.lead">Three listings from Korea — a 2026 Mercedes-AMG G63 MANUFAKTUR, a Brand-New Mercedes-AMG G63 and a Brand-New Lexus LX 700h (7-Seater Hybrid). Tap any photo to view it larger.</p>
+      <h2 data-i18n="showcase.title">Featured Export Showcase — G63, LX 700h, BMW 740i &amp; X5</h2>
+      <p class="lead" data-i18n="showcase.lead">Five listings from Korea — a 2026 Mercedes-AMG G63 MANUFAKTUR, a Brand-New Mercedes-AMG G63, a Brand-New Lexus LX 700h (7-Seater Hybrid), a Brand-New BMW 740i M Sport and a Brand-New 2026 BMW X5 xDrive40i M Sport. Tap any photo to view it larger.</p>
     </div>
 
     <div class="g63-listings">
@@ -918,6 +921,135 @@ ul{margin:0;padding:0;list-style:none}
           <a class="btn btn-amber" data-wa="lx700h" href="https://wa.me/821021530444?text=Hello%20K-Union%20Export%2C%20I%20am%20interested%20in%20the%202025%20Lexus%20LX%20700h%20(KRW%20190%2C000%2C000).%20Please%20confirm%20current%20availability%2C%20FX%20and%20freight." target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
             <span data-i18n="showcase.lx.cta">Ask about LX 700h on WhatsApp</span>
+          </a>
+          <a class="btn btn-ghost" href="#quote">
+            <span data-i18n="showcase.cta_quote">Build a quote</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Card 4: Brand-New BMW 740i M Sport -->
+      <article class="g63-card" id="bmw740i">
+        <div class="g63-spec">
+          <div class="g63-spec-main">
+            <p class="g63-spec-kicker" data-i18n="showcase.bmw.kicker">Brand-new flagship sedan from Korea</p>
+            <h3 class="g63-spec-title" data-i18n="showcase.bmw.title">Brand-New BMW 740i M Sport</h3>
+            <div class="g63-spec-tags">
+              <span class="g63-spec-tag" data-i18n="showcase.bmw.condition">Delivered 2026-12-28 · Factory seat covers</span>
+              <span class="g63-spec-tag g63-spec-tag-price" data-i18n="showcase.bmw.price">₩186,000,000 KRW (0% export base)</span>
+              <span class="g63-spec-tag" data-i18n="showcase.bmw.trim">Black exterior · Bowers &amp; Wilkins · Rear Theatre Screen</span>
+              <span class="g63-spec-tag" data-i18n="showcase.bmw.interior">Quilted Merino leather · rear door touchscreens</span>
+              <span class="g63-spec-tag" data-i18n="showcase.bmw.docs">Export documents: 1 month (서류 1달)</span>
+            </div>
+          </div>
+          <p class="g63-spec-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.01"/></svg>
+            <span data-i18n="showcase.bmw.note">Confirm current availability, FX &amp; freight via WhatsApp; excludes ocean freight &amp; import duties.</span>
+          </p>
+        </div>
+
+        <div class="g63-grid" data-gallery="bmw740i">
+          <button class="g63-tile" type="button" data-gallery="bmw740i" data-g63-index="0" data-cap-key="showcase.bmw1.cap" aria-haspopup="dialog" aria-label="Open photo 1: Rear cabin · open door &amp; factory covers">
+            <img src="assets/bmw740i/01-front-3q.jpg" alt="Open rear door of a black BMW 740i with door touchscreen and rear seats in factory protective covers" width="1200" height="900" loading="lazy" decoding="async" data-i18n-alt="showcase.bmw1.alt">
+            <span class="g63-tile-num">01</span>
+            <span class="g63-tile-cap" data-i18n="showcase.bmw1.cap">Rear cabin · open door &amp; factory covers</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="bmw740i" data-g63-index="1" data-cap-key="showcase.bmw2.cap" aria-haspopup="dialog" aria-label="Open photo 2: Front view · illuminated kidney grille">
+            <img src="assets/bmw740i/02-front.jpg" alt="Front view of a black BMW 740i M Sport with illuminated kidney grille and split headlights in an indoor parking garage" width="1200" height="900" loading="lazy" decoding="async" data-i18n-alt="showcase.bmw2.alt">
+            <span class="g63-tile-num">02</span>
+            <span class="g63-tile-cap" data-i18n="showcase.bmw2.cap">Front view · illuminated kidney grille</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="bmw740i" data-g63-index="2" data-cap-key="showcase.bmw3.cap" aria-haspopup="dialog" aria-label="Open photo 3: Rear view · 740i badge">
+            <img src="assets/bmw740i/03-rear.jpg" alt="Rear view of a black BMW 740i with full-width LED tail lights and 740i badge in an indoor parking garage" width="1200" height="900" loading="lazy" decoding="async" data-i18n-alt="showcase.bmw3.alt">
+            <span class="g63-tile-num">03</span>
+            <span class="g63-tile-cap" data-i18n="showcase.bmw3.cap">Rear view · 740i badge</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="bmw740i" data-g63-index="3" data-cap-key="showcase.bmw4.cap" aria-haspopup="dialog" aria-label="Open photo 4: Cockpit · curved display">
+            <img src="assets/bmw740i/04-cockpit.jpg" alt="BMW 740i cockpit with steering wheel, curved display, ambient lighting and centre console" width="1200" height="900" loading="lazy" decoding="async" data-i18n-alt="showcase.bmw4.alt">
+            <span class="g63-tile-num">04</span>
+            <span class="g63-tile-cap" data-i18n="showcase.bmw4.cap">Cockpit · curved display</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="bmw740i" data-g63-index="4" data-cap-key="showcase.bmw5.cap" aria-haspopup="dialog" aria-label="Open photo 5: Rear seats · centre touchscreen">
+            <img src="assets/bmw740i/05-rear-theatre.jpg" alt="Quilted leather rear seats with centre armrest touchscreen and roof-mounted Rear Theatre Screen in a BMW 740i" width="1200" height="900" loading="lazy" decoding="async" data-i18n-alt="showcase.bmw5.alt">
+            <span class="g63-tile-num">05</span>
+            <span class="g63-tile-cap" data-i18n="showcase.bmw5.cap">Rear seats · centre touchscreen</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="bmw740i" data-g63-index="5" data-cap-key="showcase.bmw6.cap" aria-haspopup="dialog" aria-label="Open photo 6: Rear door touchscreen control">
+            <img src="assets/bmw740i/06-rear-door-touch.jpg" alt="Rear door armrest with touchscreen control panel in a BMW 740i" width="1200" height="900" loading="lazy" decoding="async" data-i18n-alt="showcase.bmw6.alt">
+            <span class="g63-tile-num">06</span>
+            <span class="g63-tile-cap" data-i18n="showcase.bmw6.cap">Rear door touchscreen control</span>
+          </button>
+        </div>
+
+        <div class="g63-ctas">
+          <a class="btn btn-amber" data-wa="bmw740i" href="https://wa.me/821021530444?text=Hello%20K-Union%20Export%2C%20I%20am%20interested%20in%20the%20BMW%20740i%20M%20Sport%20(KRW%20186%2C000%2C000).%20Please%20confirm%20current%20availability%2C%20FX%20and%20freight." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            <span data-i18n="showcase.bmw.cta">Ask about BMW 740i M Sport on WhatsApp</span>
+          </a>
+          <a class="btn btn-ghost" href="#quote">
+            <span data-i18n="showcase.cta_quote">Build a quote</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Card 5: Brand-New 2026 BMW X5 xDrive40i M Sport -->
+      <article class="g63-card" id="bmw-x5">
+        <div class="g63-spec">
+          <div class="g63-spec-main">
+            <p class="g63-spec-kicker" data-i18n="showcase.x5.kicker">Brand-new luxury SUV from Korea</p>
+            <h3 class="g63-spec-title" data-i18n="showcase.x5.title">Brand-New 2026 BMW X5 xDrive40i M Sport</h3>
+            <div class="g63-spec-tags">
+              <span class="g63-spec-tag" data-i18n="showcase.x5.condition">3 units — White / Black leather (13 km) &amp; Grey / Brown leather</span>
+              <span class="g63-spec-tag g63-spec-tag-price" data-i18n="showcase.x5.price">₩114,000,000 KRW (0% export base)</span>
+              <span class="g63-spec-tag" data-i18n="showcase.x5.mfg">Grey unit: 2026-04 Mfg · factory seat covers</span>
+              <span class="g63-spec-tag" data-i18n="showcase.x5.vin">VIN available on WhatsApp inquiry</span>
+            </div>
+          </div>
+          <p class="g63-spec-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.01"/></svg>
+            <span data-i18n="showcase.x5.note">Confirm current unit allocation, FX &amp; freight via WhatsApp; excludes ocean freight &amp; import duties.</span>
+          </p>
+        </div>
+
+        <div class="g63-grid" data-gallery="bmwx5">
+          <button class="g63-tile" type="button" data-gallery="bmwx5" data-g63-index="0" data-cap-key="showcase.x51.cap" aria-haspopup="dialog" aria-label="Open photo 1: White · front three-quarter view">
+            <img src="assets/bmw-x5/01-white-front-3q.jpg" alt="Front three-quarter view of a white 2026 BMW X5 xDrive40i M Sport in an indoor parking garage" width="1200" height="900" loading="lazy" decoding="async" data-i18n-alt="showcase.x51.alt">
+            <span class="g63-tile-num">01</span>
+            <span class="g63-tile-cap" data-i18n="showcase.x51.cap">White · front three-quarter view</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="bmwx5" data-g63-index="1" data-cap-key="showcase.x52.cap" aria-haspopup="dialog" aria-label="Open photo 2: White · rear three-quarter view">
+            <img src="assets/bmw-x5/02-white-rear-3q.jpg" alt="Rear three-quarter view of a white 2026 BMW X5 with X5 badge and LED tail lights in an indoor parking garage" width="1200" height="900" loading="lazy" decoding="async" data-i18n-alt="showcase.x52.alt">
+            <span class="g63-tile-num">02</span>
+            <span class="g63-tile-cap" data-i18n="showcase.x52.cap">White · rear three-quarter view</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="bmwx5" data-g63-index="2" data-cap-key="showcase.x53.cap" aria-haspopup="dialog" aria-label="Open photo 3: White / black leather cockpit">
+            <img src="assets/bmw-x5/03-white-cockpit.jpg" alt="Black leather cockpit of a white BMW X5 with curved display, steering wheel and centre console" width="1200" height="900" loading="lazy" decoding="async" data-i18n-alt="showcase.x53.alt">
+            <span class="g63-tile-num">03</span>
+            <span class="g63-tile-cap" data-i18n="showcase.x53.cap">White / black leather cockpit</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="bmwx5" data-g63-index="3" data-cap-key="showcase.x54.cap" aria-haspopup="dialog" aria-label="Open photo 4: Grey · front three-quarter view">
+            <img src="assets/bmw-x5/04-grey-front-3q.jpg" alt="Front three-quarter view of a grey 2026 BMW X5 xDrive40i M Sport in an indoor parking garage" width="1200" height="900" loading="lazy" decoding="async" data-i18n-alt="showcase.x54.alt">
+            <span class="g63-tile-num">04</span>
+            <span class="g63-tile-cap" data-i18n="showcase.x54.cap">Grey · front three-quarter view</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="bmwx5" data-g63-index="4" data-cap-key="showcase.x55.cap" aria-haspopup="dialog" aria-label="Open photo 5: Grey · rear three-quarter view">
+            <img src="assets/bmw-x5/05-grey-rear-3q.jpg" alt="Rear three-quarter view of a grey 2026 BMW X5 with X5 badge and LED tail lights in an indoor parking garage" width="1200" height="900" loading="lazy" decoding="async" data-i18n-alt="showcase.x55.alt">
+            <span class="g63-tile-num">05</span>
+            <span class="g63-tile-cap" data-i18n="showcase.x55.cap">Grey · rear three-quarter view</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="bmwx5" data-g63-index="5" data-cap-key="showcase.x56.cap" aria-haspopup="dialog" aria-label="Open photo 6: Grey / brown leather cockpit">
+            <img src="assets/bmw-x5/06-grey-brown-cockpit.jpg" alt="Cognac-brown leather seats and dashboard of a grey BMW X5 with curved display and steering wheel" width="1200" height="900" loading="lazy" decoding="async" data-i18n-alt="showcase.x56.alt">
+            <span class="g63-tile-num">06</span>
+            <span class="g63-tile-cap" data-i18n="showcase.x56.cap">Grey / brown leather cockpit</span>
+          </button>
+        </div>
+
+        <div class="g63-ctas">
+          <a class="btn btn-amber" data-wa="bmwx5" href="https://wa.me/821021530444?text=Hello%20K-Union%20Export%2C%20I%20am%20interested%20in%20the%202026%20BMW%20X5%20xDrive40i%20M%20Sport%20(KRW%20114%2C000%2C000).%20Please%20confirm%20current%20unit%20allocation%2C%20FX%20and%20freight." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            <span data-i18n="showcase.x5.cta">Ask about the BMW X5 xDrive40i on WhatsApp</span>
           </a>
           <a class="btn btn-ghost" href="#quote">
             <span data-i18n="showcase.cta_quote">Build a quote</span>
@@ -1673,8 +1805,8 @@ ul{margin:0;padding:0;list-style:none}
       "dl.title": "Official company profile (PDF)",
       "dl.desc": "Two-page company profile in four languages — company facts, export process and the six product lines. Send it to your team or your broker.",
       "showcase.eyebrow": "Featured export showcase",
-      "showcase.title": "Featured Export Showcase — Mercedes-AMG G63 & Lexus LX 700h",
-      "showcase.lead": "Three listings from Korea — a 2026 Mercedes-AMG G63 MANUFAKTUR, a Brand-New Mercedes-AMG G63 and a Brand-New Lexus LX 700h (7-Seater Hybrid). Tap any photo to view it larger.",
+      "showcase.title": "Featured Export Showcase — G63, LX 700h, BMW 740i & X5",
+      "showcase.lead": "Five listings from Korea — a 2026 Mercedes-AMG G63 MANUFAKTUR, a Brand-New Mercedes-AMG G63, a Brand-New Lexus LX 700h (7-Seater Hybrid), a Brand-New BMW 740i M Sport and a Brand-New 2026 BMW X5 xDrive40i M Sport. Tap any photo to view it larger.",
       "showcase.spec_kicker": "Export offer from Korea",
       "showcase.unit_title": "Mercedes-AMG G63 MANUFAKTUR",
       "showcase.unit_year": "2026 Model",
@@ -1684,7 +1816,7 @@ ul{margin:0;padding:0;list-style:none}
       "showcase.cta_whatsapp": "Ask about the 2026 MANUFAKTUR on WhatsApp",
       "showcase.cta_quote": "Build a quote",
       "showcase.open_photo": "Open photo {n}: {cap}",
-      "showcase.lightbox_aria": "Mercedes-AMG G63 photo viewer",
+      "showcase.lightbox_aria": "Vehicle photo viewer",
       "showcase.close": "Close image viewer",
       "showcase.prev": "Previous photo",
       "showcase.next": "Next photo",
@@ -1743,7 +1875,50 @@ ul{margin:0;padding:0;list-style:none}
       "showcase.lx5.alt": "Digital instrument cluster of a Lexus LX 700h showing 4 km",
       "showcase.lx6.cap": "Overhead console and front cabin",
       "showcase.lx6.alt": "Overhead console, rear-view mirror and dashboard display inside a Lexus LX 700h",
-      "wa.lx700h": "Hello K-Union Export, I am interested in the 2025 Lexus LX 700h (KRW 190,000,000). Please confirm current availability, FX and freight. Destination port: ... "
+      "wa.lx700h": "Hello K-Union Export, I am interested in the 2025 Lexus LX 700h (KRW 190,000,000). Please confirm current availability, FX and freight. Destination port: ... ",
+      "showcase.bmw.kicker": "Brand-new flagship sedan from Korea",
+      "showcase.bmw.title": "Brand-New BMW 740i M Sport",
+      "showcase.bmw.condition": "Delivered 2026-12-28 · Factory seat covers",
+      "showcase.bmw.price": "₩186,000,000 KRW (0% export base)",
+      "showcase.bmw.trim": "Black exterior · Bowers & Wilkins · Rear Theatre Screen",
+      "showcase.bmw.interior": "Quilted Merino leather · rear door touchscreens",
+      "showcase.bmw.docs": "Export documents: 1 month (서류 1달)",
+      "showcase.bmw.note": "Confirm current availability, FX & freight via WhatsApp; excludes ocean freight & import duties.",
+      "showcase.bmw.cta": "Ask about BMW 740i M Sport on WhatsApp",
+      "showcase.bmw1.cap": "Rear cabin · open door & factory covers",
+      "showcase.bmw1.alt": "Open rear door of a black BMW 740i with door touchscreen and rear seats in factory protective covers",
+      "showcase.bmw2.cap": "Front view · illuminated kidney grille",
+      "showcase.bmw2.alt": "Front view of a black BMW 740i M Sport with illuminated kidney grille and split headlights in an indoor parking garage",
+      "showcase.bmw3.cap": "Rear view · 740i badge",
+      "showcase.bmw3.alt": "Rear view of a black BMW 740i with full-width LED tail lights and 740i badge in an indoor parking garage",
+      "showcase.bmw4.cap": "Cockpit · curved display",
+      "showcase.bmw4.alt": "BMW 740i cockpit with steering wheel, curved display, ambient lighting and centre console",
+      "showcase.bmw5.cap": "Rear seats · centre touchscreen",
+      "showcase.bmw5.alt": "Quilted leather rear seats with centre armrest touchscreen and roof-mounted Rear Theatre Screen in a BMW 740i",
+      "showcase.bmw6.cap": "Rear door touchscreen control",
+      "showcase.bmw6.alt": "Rear door armrest with touchscreen control panel in a BMW 740i",
+      "wa.bmw740i": "Hello K-Union Export, I am interested in the BMW 740i M Sport (KRW 186,000,000). Please confirm current availability, FX and freight. Destination port: ... ",
+      "showcase.x5.kicker": "Brand-new luxury SUV from Korea",
+      "showcase.x5.title": "Brand-New 2026 BMW X5 xDrive40i M Sport",
+      "showcase.x5.condition": "3 units — White / Black leather (13 km) & Grey / Brown leather",
+      "showcase.x5.price": "₩114,000,000 KRW (0% export base)",
+      "showcase.x5.mfg": "Grey unit: 2026-04 Mfg · factory seat covers",
+      "showcase.x5.vin": "VIN available on WhatsApp inquiry",
+      "showcase.x5.note": "Confirm current unit allocation, FX & freight via WhatsApp; excludes ocean freight & import duties.",
+      "showcase.x5.cta": "Ask about the BMW X5 xDrive40i on WhatsApp",
+      "showcase.x51.cap": "White · front three-quarter view",
+      "showcase.x51.alt": "Front three-quarter view of a white 2026 BMW X5 xDrive40i M Sport in an indoor parking garage",
+      "showcase.x52.cap": "White · rear three-quarter view",
+      "showcase.x52.alt": "Rear three-quarter view of a white 2026 BMW X5 with X5 badge and LED tail lights in an indoor parking garage",
+      "showcase.x53.cap": "White / black leather cockpit",
+      "showcase.x53.alt": "Black leather cockpit of a white BMW X5 with curved display, steering wheel and centre console",
+      "showcase.x54.cap": "Grey · front three-quarter view",
+      "showcase.x54.alt": "Front three-quarter view of a grey 2026 BMW X5 xDrive40i M Sport in an indoor parking garage",
+      "showcase.x55.cap": "Grey · rear three-quarter view",
+      "showcase.x55.alt": "Rear three-quarter view of a grey 2026 BMW X5 with X5 badge and LED tail lights in an indoor parking garage",
+      "showcase.x56.cap": "Grey / brown leather cockpit",
+      "showcase.x56.alt": "Cognac-brown leather seats and dashboard of a grey BMW X5 with curved display and steering wheel",
+      "wa.bmwx5": "Hello K-Union Export, I am interested in the 2026 BMW X5 xDrive40i M Sport (KRW 114,000,000). Please confirm current unit allocation, FX and freight. Destination port: ... "
     },
 
     ru: {
@@ -1988,8 +2163,8 @@ ul{margin:0;padding:0;list-style:none}
       "dl.title": "Официальный профиль компании (PDF)",
       "dl.desc": "Профиль компании на 2 страницы на четырёх языках — факты о компании, процесс экспорта и шесть товарных линий. Можно отправить команде или брокеру.",
       "showcase.eyebrow": "Витрина экспорта",
-      "showcase.title": "Витрина экспорта — Mercedes-AMG G63 и Lexus LX 700h",
-      "showcase.lead": "Три предложения из Кореи — Mercedes-AMG G63 MANUFAKTUR 2026 года, новый Mercedes-AMG G63 и новый Lexus LX 700h (7-местный гибрид). Нажмите на любое фото, чтобы увеличить.",
+      "showcase.title": "Витрина экспорта — G63, LX 700h, BMW 740i и X5",
+      "showcase.lead": "Пять предложений из Кореи — Mercedes-AMG G63 MANUFAKTUR 2026 года, новый Mercedes-AMG G63, новый Lexus LX 700h (7-местный гибрид), новый BMW 740i M Sport и новый 2026 BMW X5 xDrive40i M Sport. Нажмите на любое фото, чтобы увеличить.",
       "showcase.spec_kicker": "Экспортное предложение из Кореи",
       "showcase.unit_title": "Mercedes-AMG G63 MANUFAKTUR",
       "showcase.unit_year": "2026 модельный год",
@@ -1999,7 +2174,7 @@ ul{margin:0;padding:0;list-style:none}
       "showcase.cta_whatsapp": "Узнать о MANUFAKTUR 2026 в WhatsApp",
       "showcase.cta_quote": "Рассчитать запрос",
       "showcase.open_photo": "Открыть фото {n}: {cap}",
-      "showcase.lightbox_aria": "Просмотр фото Mercedes-AMG G63",
+      "showcase.lightbox_aria": "Просмотр фото автомобилей",
       "showcase.close": "Закрыть просмотр",
       "showcase.prev": "Предыдущее фото",
       "showcase.next": "Следующее фото",
@@ -2058,7 +2233,50 @@ ul{margin:0;padding:0;list-style:none}
       "showcase.lx5.alt": "Цифровая приборная панель Lexus LX 700h с пробегом 4 км",
       "showcase.lx6.cap": "Потолочная консоль и передняя часть салона",
       "showcase.lx6.alt": "Потолочная консоль, зеркало заднего вида и экран на передней панели Lexus LX 700h",
-      "wa.lx700h": "Здравствуйте, K-Union Export! Меня интересует 2025 Lexus LX 700h (KRW 190,000,000). Пожалуйста, уточните текущее наличие, курс валюты и фрахт. Порт назначения: ... "
+      "wa.lx700h": "Здравствуйте, K-Union Export! Меня интересует 2025 Lexus LX 700h (KRW 190,000,000). Пожалуйста, уточните текущее наличие, курс валюты и фрахт. Порт назначения: ... ",
+      "showcase.bmw.kicker": "Новый флагманский седан из Кореи",
+      "showcase.bmw.title": "Новый BMW 740i M Sport",
+      "showcase.bmw.condition": "Выпуск 2026-12-28 · заводские чехлы сидений",
+      "showcase.bmw.price": "₩186,000,000 KRW (0% экспортная база)",
+      "showcase.bmw.trim": "Чёрный экстерьер · Bowers & Wilkins · Rear Theatre Screen",
+      "showcase.bmw.interior": "Стёганая кожа Merino · сенсорные экраны в задних дверях",
+      "showcase.bmw.docs": "Экспортные документы: 1 месяц (서류 1달)",
+      "showcase.bmw.note": "Уточняйте текущее наличие, курс валюты и фрахт в WhatsApp; океанский фрахт и импортные пошлины не включены.",
+      "showcase.bmw.cta": "Узнать о BMW 740i M Sport в WhatsApp",
+      "showcase.bmw1.cap": "Задний ряд · открытая дверь и заводские чехлы",
+      "showcase.bmw1.alt": "Открытая задняя дверь чёрного BMW 740i с сенсорным экраном в двери и задними сиденьями в заводских защитных чехлах",
+      "showcase.bmw2.cap": "Вид спереди · подсвеченная решётка",
+      "showcase.bmw2.alt": "Вид спереди чёрного BMW 740i M Sport с подсвеченной решёткой радиатора и раздельными фарами на крытой парковке",
+      "showcase.bmw3.cap": "Вид сзади · шильдик 740i",
+      "showcase.bmw3.alt": "Вид сзади чёрного BMW 740i с полноширинными светодиодными фонарями и шильдиком 740i на крытой парковке",
+      "showcase.bmw4.cap": "Приборная панель · изогнутый экран",
+      "showcase.bmw4.alt": "Салон BMW 740i с рулём, изогнутым экраном, подсветкой и центральной консолью",
+      "showcase.bmw5.cap": "Задние сиденья · центральный сенсор",
+      "showcase.bmw5.alt": "Задние сиденья из стёганой кожи с сенсорным экраном в центральном подлокотнике и потолочным Rear Theatre Screen в BMW 740i",
+      "showcase.bmw6.cap": "Сенсорный экран в задней двери",
+      "showcase.bmw6.alt": "Подлокотник задней двери с сенсорной панелью управления в BMW 740i",
+      "wa.bmw740i": "Здравствуйте, K-Union Export! Меня интересует BMW 740i M Sport (KRW 186,000,000). Пожалуйста, уточните текущее наличие, курс валюты и фрахт. Порт назначения: ... ",
+      "showcase.x5.kicker": "Новый люксовый SUV из Кореи",
+      "showcase.x5.title": "Новый 2026 BMW X5 xDrive40i M Sport",
+      "showcase.x5.condition": "3 единицы — белый/чёрная кожа (13 км) и серый/коричневая кожа",
+      "showcase.x5.price": "₩114,000,000 KRW (0% экспортная база)",
+      "showcase.x5.mfg": "Серый: выпуск 2026-04 · заводские чехлы сидений",
+      "showcase.x5.vin": "VIN — по запросу в WhatsApp",
+      "showcase.x5.note": "Уточняйте текущее распределение автомобилей, курс валюты и фрахт в WhatsApp; океанский фрахт и импортные пошлины не включены.",
+      "showcase.x5.cta": "Узнать о BMW X5 xDrive40i в WhatsApp",
+      "showcase.x51.cap": "Белый · вид спереди под углом",
+      "showcase.x51.alt": "Вид спереди под углом на белый новый 2026 BMW X5 xDrive40i M Sport на крытой парковке",
+      "showcase.x52.cap": "Белый · вид сзади под углом",
+      "showcase.x52.alt": "Вид сзади под углом на белый 2026 BMW X5 с шильдиком X5 и светодиодными фонарями на крытой парковке",
+      "showcase.x53.cap": "Белый · салон с чёрной кожей",
+      "showcase.x53.alt": "Салон с чёрной кожей белого BMW X5: изогнутый экран, руль и центральная консоль",
+      "showcase.x54.cap": "Серый · вид спереди под углом",
+      "showcase.x54.alt": "Вид спереди под углом на серый новый 2026 BMW X5 xDrive40i M Sport на крытой парковке",
+      "showcase.x55.cap": "Серый · вид сзади под углом",
+      "showcase.x55.alt": "Вид сзади под углом на серый 2026 BMW X5 с шильдиком X5 и светодиодными фонарями на крытой парковке",
+      "showcase.x56.cap": "Серый · салон с коричневой кожей",
+      "showcase.x56.alt": "Сиденья и передняя панель из коричневой кожи серого BMW X5 с изогнутым экраном и рулём",
+      "wa.bmwx5": "Здравствуйте, K-Union Export! Меня интересует 2026 BMW X5 xDrive40i M Sport (KRW 114,000,000). Пожалуйста, уточните текущее распределение автомобилей, курс валюты и фрахт. Порт назначения: ... "
     },
 
     ko: {
@@ -2303,8 +2521,8 @@ ul{margin:0;padding:0;list-style:none}
       "dl.title": "공식 회사 프로필 (PDF)",
       "dl.desc": "4개 언어로 된 2페이지 회사 프로필 — 회사 정보, 수출 절차, 6개 제품군. 팀이나 관세사에게 전달하기 좋습니다.",
       "showcase.eyebrow": "수출 참고 갤러리",
-      "showcase.title": "수출 참고 갤러리 — Mercedes-AMG G63 & Lexus LX 700h",
-      "showcase.lead": "한국의 세 가지 리스팅 — 2026 Mercedes-AMG G63 MANUFAKTUR, 신차 Mercedes-AMG G63, 신차 Lexus LX 700h (7인승 하이브리드). 사진을 누르면 크게 볼 수 있습니다.",
+      "showcase.title": "수출 참고 갤러리 — G63, LX 700h, BMW 740i & X5",
+      "showcase.lead": "한국의 다섯 가지 리스팅 — 2026 Mercedes-AMG G63 MANUFAKTUR, 신차 Mercedes-AMG G63, 신차 Lexus LX 700h (7인승 하이브리드), 신차 BMW 740i M Sport, 신차 2026 BMW X5 xDrive40i M Sport. 사진을 누르면 크게 볼 수 있습니다.",
       "showcase.spec_kicker": "한국 수출 오퍼",
       "showcase.unit_title": "Mercedes-AMG G63 MANUFAKTUR",
       "showcase.unit_year": "2026년형",
@@ -2314,7 +2532,7 @@ ul{margin:0;padding:0;list-style:none}
       "showcase.cta_whatsapp": "WhatsApp으로 2026 MANUFAKTUR 문의하기",
       "showcase.cta_quote": "견적 요청하기",
       "showcase.open_photo": "{n}번 사진 열기: {cap}",
-      "showcase.lightbox_aria": "Mercedes-AMG G63 사진 보기",
+      "showcase.lightbox_aria": "차량 사진 보기",
       "showcase.close": "사진 보기 닫기",
       "showcase.prev": "이전 사진",
       "showcase.next": "다음 사진",
@@ -2373,7 +2591,50 @@ ul{margin:0;padding:0;list-style:none}
       "showcase.lx5.alt": "주행거리 4 km가 표시된 Lexus LX 700h 디지털 계기판",
       "showcase.lx6.cap": "오버헤드 콘솔과 앞좌석 실내",
       "showcase.lx6.alt": "Lexus LX 700h의 오버헤드 콘솔, 룸미러, 전면 디스플레이",
-      "wa.lx700h": "안녕하세요, K-Union Export입니다. 2025 Lexus LX 700h (KRW 190,000,000) 문의합니다. 현재 재고, 환율 및 운송비를 확인해 주세요. 도착항: ... "
+      "wa.lx700h": "안녕하세요, K-Union Export입니다. 2025 Lexus LX 700h (KRW 190,000,000) 문의합니다. 현재 재고, 환율 및 운송비를 확인해 주세요. 도착항: ... ",
+      "showcase.bmw.kicker": "한국 신형 플래그십 세단",
+      "showcase.bmw.title": "Brand-New BMW 740i M Sport",
+      "showcase.bmw.condition": "출고 2026-12-28 · 출고 시트 커버",
+      "showcase.bmw.price": "₩186,000,000 KRW (0% 수출 기준가)",
+      "showcase.bmw.trim": "블랙 외장 · Bowers & Wilkins · 리어 Theatre Screen",
+      "showcase.bmw.interior": "퀼팅 메리노 가죽 · 뒷좌석 도어 터치스크린",
+      "showcase.bmw.docs": "수출 서류: 1개월 (서류 1달)",
+      "showcase.bmw.note": "현재 재고, 환율 및 운송비는 WhatsApp으로 확인하세요. 해상 운임과 수입 관세는 별도입니다.",
+      "showcase.bmw.cta": "WhatsApp으로 BMW 740i M Sport 문의하기",
+      "showcase.bmw1.cap": "뒷좌석 · 열린 도어와 출고 커버",
+      "showcase.bmw1.alt": "도어 터치스크린과 출고 보호 커버가 덮인 뒷좌석이 보이는 검은색 BMW 740i의 열린 뒷도어",
+      "showcase.bmw2.cap": "전면 · 발광 키드니 그릴",
+      "showcase.bmw2.alt": "실내 주차장에 있는 발광 키드니 그릴과 분리형 헤드라이트의 검은색 BMW 740i M Sport 전면",
+      "showcase.bmw3.cap": "후면 · 740i 배지",
+      "showcase.bmw3.alt": "실내 주차장에 있는 풀위드 LED 리어램프와 740i 배지가 보이는 검은색 BMW 740i 후면",
+      "showcase.bmw4.cap": "콕핏 · 커브드 디스플레이",
+      "showcase.bmw4.alt": "스티어링 휠, 커브드 디스플레이, 앰비언트 라이트, 센터 콘솔이 보이는 BMW 740i 실내",
+      "showcase.bmw5.cap": "뒷좌석 · 센터 터치스크린",
+      "showcase.bmw5.alt": "퀼팅 가죽 뒷좌석, 센터 암레스트 터치스크린, 천장형 Rear Theatre Screen이 보이는 BMW 740i",
+      "showcase.bmw6.cap": "뒷도어 터치스크린 조작부",
+      "showcase.bmw6.alt": "터치스크린 조작 패널이 있는 BMW 740i 뒷도어 암레스트",
+      "wa.bmw740i": "안녕하세요, K-Union Export입니다. BMW 740i M Sport (KRW 186,000,000) 문의합니다. 현재 재고, 환율 및 운송비를 확인해 주세요. 도착항: ... ",
+      "showcase.x5.kicker": "한국 신형 럭셔리 SUV",
+      "showcase.x5.title": "Brand-New 2026 BMW X5 xDrive40i M Sport",
+      "showcase.x5.condition": "3대 — 화이트/블랙 가죽 (13 km), 그레이/브라운 가죽",
+      "showcase.x5.price": "₩114,000,000 KRW (0% 수출 기준가)",
+      "showcase.x5.mfg": "그레이: 2026-04 생산 · 출고 시트 커버",
+      "showcase.x5.vin": "VIN은 WhatsApp 문의 시 제공",
+      "showcase.x5.note": "현재 배정 물량, 환율 및 운송비는 WhatsApp으로 확인하세요. 해상 운임과 수입 관세는 별도입니다.",
+      "showcase.x5.cta": "WhatsApp으로 BMW X5 xDrive40i 문의하기",
+      "showcase.x51.cap": "화이트 · 전면 3/4 각도",
+      "showcase.x51.alt": "실내 주차장에 있는 화이트 신형 2026 BMW X5 xDrive40i M Sport의 전면 3/4 각도",
+      "showcase.x52.cap": "화이트 · 후면 3/4 각도",
+      "showcase.x52.alt": "X5 배지와 LED 리어램프가 보이는 화이트 2026 BMW X5의 후면 3/4 각도",
+      "showcase.x53.cap": "화이트 · 블랙 가죽 실내",
+      "showcase.x53.alt": "커브드 디스플레이, 스티어링 휠, 센터 콘솔이 있는 화이트 BMW X5의 블랙 가죽 실내",
+      "showcase.x54.cap": "그레이 · 전면 3/4 각도",
+      "showcase.x54.alt": "실내 주차장에 있는 그레이 신형 2026 BMW X5 xDrive40i M Sport의 전면 3/4 각도",
+      "showcase.x55.cap": "그레이 · 후면 3/4 각도",
+      "showcase.x55.alt": "X5 배지와 LED 리어램프가 보이는 그레이 2026 BMW X5의 후면 3/4 각도",
+      "showcase.x56.cap": "그레이 · 브라운 가죽 실내",
+      "showcase.x56.alt": "커브드 디스플레이와 스티어링 휠이 있는 그레이 BMW X5의 브라운 가죽 시트와 대시보드",
+      "wa.bmwx5": "안녕하세요, K-Union Export입니다. 2026 BMW X5 xDrive40i M Sport (KRW 114,000,000) 문의합니다. 현재 배정 물량, 환율 및 운송비를 확인해 주세요. 도착항: ... "
     },
 
     es: {
@@ -2618,8 +2879,8 @@ ul{margin:0;padding:0;list-style:none}
       "dl.title": "Perfil oficial de la empresa (PDF)",
       "dl.desc": "Perfil de dos páginas en cuatro idiomas — datos de la empresa, proceso de exportación y las seis líneas de producto. Ideal para enviar a su equipo o a su agente.",
       "showcase.eyebrow": "Galería de exportación",
-      "showcase.title": "Galería de exportación — Mercedes-AMG G63 y Lexus LX 700h",
-      "showcase.lead": "Tres ofertas desde Corea — un Mercedes-AMG G63 MANUFAKTUR 2026, un Mercedes-AMG G63 nuevo y un Lexus LX 700h nuevo (híbrido de 7 plazas). Toque cualquier foto para ampliarla.",
+      "showcase.title": "Galería de exportación — G63, LX 700h, BMW 740i y X5",
+      "showcase.lead": "Cinco ofertas desde Corea — un Mercedes-AMG G63 MANUFAKTUR 2026, un Mercedes-AMG G63 nuevo, un Lexus LX 700h nuevo (híbrido de 7 plazas), un BMW 740i M Sport nuevo y un BMW X5 xDrive40i M Sport 2026 nuevo. Toque cualquier foto para ampliarla.",
       "showcase.spec_kicker": "Oferta de exportación desde Corea",
       "showcase.unit_title": "Mercedes-AMG G63 MANUFAKTUR",
       "showcase.unit_year": "Modelo 2026",
@@ -2629,7 +2890,7 @@ ul{margin:0;padding:0;list-style:none}
       "showcase.cta_whatsapp": "Consultar por el MANUFAKTUR 2026 en WhatsApp",
       "showcase.cta_quote": "Crear cotización",
       "showcase.open_photo": "Abrir foto {n}: {cap}",
-      "showcase.lightbox_aria": "Visor de fotos del Mercedes-AMG G63",
+      "showcase.lightbox_aria": "Visor de fotos de vehículos",
       "showcase.close": "Cerrar visor",
       "showcase.prev": "Foto anterior",
       "showcase.next": "Foto siguiente",
@@ -2688,7 +2949,50 @@ ul{margin:0;padding:0;list-style:none}
       "showcase.lx5.alt": "Tablero digital de un Lexus LX 700h con 4 km en el odómetro",
       "showcase.lx6.cap": "Consola superior y cabina delantera",
       "showcase.lx6.alt": "Consola superior, espejo retrovisor y pantalla del tablero dentro de un Lexus LX 700h",
-      "wa.lx700h": "Hola K-Union Export, me interesa el 2025 Lexus LX 700h (KRW 190,000,000). Por favor confirmen disponibilidad actual, tipo de cambio y flete. Puerto de destino: ... "
+      "wa.lx700h": "Hola K-Union Export, me interesa el 2025 Lexus LX 700h (KRW 190,000,000). Por favor confirmen disponibilidad actual, tipo de cambio y flete. Puerto de destino: ... ",
+      "showcase.bmw.kicker": "Sedán insignia nuevo desde Corea",
+      "showcase.bmw.title": "BMW 740i M Sport nuevo",
+      "showcase.bmw.condition": "Entregado 2026-12-28 · fundas de fábrica en asientos",
+      "showcase.bmw.price": "₩186,000,000 KRW (0% base de exportación)",
+      "showcase.bmw.trim": "Exterior negro · Bowers & Wilkins · Rear Theatre Screen",
+      "showcase.bmw.interior": "Cuero Merino acolchado · pantallas táctiles en puertas traseras",
+      "showcase.bmw.docs": "Documentos de exportación: 1 mes (서류 1달)",
+      "showcase.bmw.note": "Confirme disponibilidad actual, tipo de cambio y flete por WhatsApp; no incluye flete marítimo ni aranceles de importación.",
+      "showcase.bmw.cta": "Consultar por el BMW 740i M Sport en WhatsApp",
+      "showcase.bmw1.cap": "Cabina trasera · puerta abierta y fundas de fábrica",
+      "showcase.bmw1.alt": "Puerta trasera abierta de un BMW 740i negro con pantalla táctil en la puerta y asientos traseros con fundas protectoras de fábrica",
+      "showcase.bmw2.cap": "Vista frontal · parrilla iluminada",
+      "showcase.bmw2.alt": "Vista frontal de un BMW 740i M Sport negro con parrilla iluminada y faros divididos en un estacionamiento cubierto",
+      "showcase.bmw3.cap": "Vista trasera · emblema 740i",
+      "showcase.bmw3.alt": "Vista trasera de un BMW 740i negro con pilotos LED de ancho completo y emblema 740i en un estacionamiento cubierto",
+      "showcase.bmw4.cap": "Cabina · pantalla curva",
+      "showcase.bmw4.alt": "Cabina de un BMW 740i con volante, pantalla curva, iluminación ambiental y consola central",
+      "showcase.bmw5.cap": "Asientos traseros · pantalla central",
+      "showcase.bmw5.alt": "Asientos traseros de cuero acolchado con pantalla táctil en el apoyabrazos central y Rear Theatre Screen en el techo de un BMW 740i",
+      "showcase.bmw6.cap": "Pantalla táctil de la puerta trasera",
+      "showcase.bmw6.alt": "Apoyabrazos de la puerta trasera con panel de control táctil en un BMW 740i",
+      "wa.bmw740i": "Hola K-Union Export, me interesa el BMW 740i M Sport (KRW 186,000,000). Por favor confirmen disponibilidad actual, tipo de cambio y flete. Puerto de destino: ... ",
+      "showcase.x5.kicker": "SUV de lujo nuevo desde Corea",
+      "showcase.x5.title": "BMW X5 xDrive40i M Sport 2026 nuevo",
+      "showcase.x5.condition": "3 unidades — blanco/cuero negro (13 km) y gris/cuero marrón",
+      "showcase.x5.price": "₩114,000,000 KRW (0% base de exportación)",
+      "showcase.x5.mfg": "Unidad gris: fabricada 2026-04 · fundas de fábrica",
+      "showcase.x5.vin": "VIN disponible al consultar por WhatsApp",
+      "showcase.x5.note": "Confirme asignación actual de unidades, tipo de cambio y flete por WhatsApp; no incluye flete marítimo ni aranceles de importación.",
+      "showcase.x5.cta": "Consultar por el BMW X5 xDrive40i en WhatsApp",
+      "showcase.x51.cap": "Blanco · vista frontal en tres cuartos",
+      "showcase.x51.alt": "Vista frontal en tres cuartos de un BMW X5 xDrive40i M Sport 2026 blanco nuevo en un estacionamiento cubierto",
+      "showcase.x52.cap": "Blanco · vista trasera en tres cuartos",
+      "showcase.x52.alt": "Vista trasera en tres cuartos de un BMW X5 2026 blanco con emblema X5 y pilotos LED en un estacionamiento cubierto",
+      "showcase.x53.cap": "Blanco · cabina de cuero negro",
+      "showcase.x53.alt": "Cabina de cuero negro de un BMW X5 blanco con pantalla curva, volante y consola central",
+      "showcase.x54.cap": "Gris · vista frontal en tres cuartos",
+      "showcase.x54.alt": "Vista frontal en tres cuartos de un BMW X5 xDrive40i M Sport 2026 gris nuevo en un estacionamiento cubierto",
+      "showcase.x55.cap": "Gris · vista trasera en tres cuartos",
+      "showcase.x55.alt": "Vista trasera en tres cuartos de un BMW X5 2026 gris con emblema X5 y pilotos LED en un estacionamiento cubierto",
+      "showcase.x56.cap": "Gris · cabina de cuero marrón",
+      "showcase.x56.alt": "Asientos y tablero de cuero marrón de un BMW X5 gris con pantalla curva y volante",
+      "wa.bmwx5": "Hola K-Union Export, me interesa el 2026 BMW X5 xDrive40i M Sport (KRW 114,000,000). Por favor confirmen asignación actual de unidades, tipo de cambio y flete. Puerto de destino: ... "
     }
   };
 
@@ -2761,6 +3065,10 @@ ul{margin:0;padding:0;list-style:none}
         msg = t["wa.g63new"];
       } else if (waKey === "lx700h") {
         msg = t["wa.lx700h"];
+      } else if (waKey === "bmw740i") {
+        msg = t["wa.bmw740i"];
+      } else if (waKey === "bmwx5") {
+        msg = t["wa.bmwx5"];
       } else {
         var catTitle = t[waKey + ".title"] || waKey;
         msg = t["wa.cat"].replace("{cat}", catTitle);
@@ -2844,6 +3152,28 @@ ul{margin:0;padding:0;list-style:none}
         "assets/lx700h/04-engine.jpg",
         "assets/lx700h/05-cockpit.jpg",
         "assets/lx700h/06-odometer-4km.jpg"
+      ]
+    },
+    bmw740i: {
+      prefix: "showcase.bmw",
+      photos: [
+        "assets/bmw740i/01-front-3q.jpg",
+        "assets/bmw740i/02-front.jpg",
+        "assets/bmw740i/03-rear.jpg",
+        "assets/bmw740i/04-cockpit.jpg",
+        "assets/bmw740i/05-rear-theatre.jpg",
+        "assets/bmw740i/06-rear-door-touch.jpg"
+      ]
+    },
+    bmwx5: {
+      prefix: "showcase.x5",
+      photos: [
+        "assets/bmw-x5/01-white-front-3q.jpg",
+        "assets/bmw-x5/02-white-rear-3q.jpg",
+        "assets/bmw-x5/03-white-cockpit.jpg",
+        "assets/bmw-x5/04-grey-front-3q.jpg",
+        "assets/bmw-x5/05-grey-rear-3q.jpg",
+        "assets/bmw-x5/06-grey-brown-cockpit.jpg"
       ]
     }
   };
