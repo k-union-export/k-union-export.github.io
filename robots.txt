@@ -1,5 +1,5 @@
-# K-Union Export (Union Motors Group Co., Ltd.) — https://k-union-export.github.io/
+# K-Union Export (Union Motors Group Co., Ltd.) — https://k-unionexport.kr/
 User-agent: *
 Allow: /
 
-Sitemap: https://k-union-export.github.io/sitemap.xml
+Sitemap: https://k-unionexport.kr/sitemap.xml
