@@ -1,0 +1,4 @@
+Contact: mailto:ssherxon568@gmail.com
+Expires: 2028-01-01T00:00:00.000Z
+Preferred-Languages: en, ru, ko, es
+Canonical: https://k-unionexport.kr/.well-known/security.txt
