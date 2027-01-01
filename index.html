@@ -276,6 +276,87 @@ ul{margin:0;padding:0;list-style:none}
 .wa-float:hover{background:var(--wa-dark);transform:scale(1.06)}
 .wa-float svg{width:28px;height:28px}
 
+/* ---------- V2: Quote builder ---------- */
+.quote{position:relative;background:radial-gradient(820px 460px at 92% -10%, rgba(111,183,255,.20), transparent 62%),linear-gradient(158deg,#07162B 0%,#0B1F3A 56%,#12305A 100%);color:#fff;overflow:hidden}
+.quote::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.85),transparent 90%);mask-image:linear-gradient(180deg,rgba(0,0,0,.85),transparent 90%);pointer-events:none}
+.quote .wrap{position:relative}
+.quote .section-head{margin-bottom:30px}
+.quote .eyebrow{color:var(--amber)}
+.quote h2{color:#fff}
+.quote .lead{color:rgba(230,240,255,.84)}
+.quote-card{background:#fff;color:var(--ink);border-radius:20px;box-shadow:0 30px 60px rgba(3,11,23,.38);padding:30px 32px;display:grid;grid-template-columns:1.12fr .88fr;gap:30px;align-items:start}
+.qb-form{display:grid;grid-template-columns:1fr;gap:14px}
+.qb-field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.qb-field.full{grid-column:1/-1}
+.qb-label{font-size:11.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.qb-select,.qb-input{width:100%;font:inherit;font-size:14.5px;font-weight:600;color:var(--ink);background:#F7FAFD;border:1.5px solid #D3E0EE;border-radius:12px;padding:12px 14px;line-height:1.3;min-height:48px}
+.qb-select{padding-right:38px;appearance:none;-webkit-appearance:none;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230B1F3A' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center;background-size:15px}
+.qb-input::placeholder{color:#8496AB;font-weight:500}
+.qb-select:hover,.qb-input:hover{border-color:#A9C2DA}
+.qb-select:focus,.qb-input:focus{outline:none;border-color:var(--steel);box-shadow:0 0 0 3px rgba(46,111,168,.18)}
+.qb-side{display:flex;flex-direction:column;gap:14px;min-width:0}
+.qb-preview{background:#0B1F3A;border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:16px 18px;min-height:158px}
+.qb-preview-label{font-size:10.5px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--amber);margin-bottom:8px}
+.qb-preview-text{white-space:pre-line;word-break:break-word;font-size:13px;line-height:1.58;color:#DCEBFF}
+.qb-btn{width:100%;justify-content:center;padding:14px 18px;font-size:15px}
+.qb-note{display:flex;gap:8px;align-items:flex-start;font-size:12px;line-height:1.5;color:var(--muted)}
+.qb-note svg{width:15px;height:15px;flex-shrink:0;margin-top:2px;color:var(--steel)}
+
+/* ---------- V2: 7-point proof + reply expectation ---------- */
+.proof-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:start}
+.proof-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.proof-item{display:flex;gap:12px;align-items:flex-start;background:#F7FAFD;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.proof-num{width:28px;height:28px;border-radius:9px;background:rgba(245,165,36,.18);color:#7A4A00;font-weight:800;font-size:12.5px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.proof-item h3{font-size:13.8px;margin-bottom:3px;line-height:1.3}
+.proof-item p{font-size:12.6px;color:var(--muted);line-height:1.48}
+.sla-card{background:radial-gradient(420px 260px at 100% 0%, rgba(111,183,255,.2), transparent 62%),linear-gradient(155deg,#07162B 0%,#0B1F3A 55%,#12305A 100%);color:#fff;border-radius:18px;padding:26px 26px 24px;box-shadow:0 20px 44px rgba(11,31,58,.22)}
+.sla-badge{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin-bottom:10px}
+.sla-badge svg{width:16px;height:16px;flex-shrink:0}
+.sla-card h3{color:#fff;font-size:1.42rem;margin-bottom:10px;line-height:1.2}
+.sla-card p{font-size:13.4px;line-height:1.58;color:rgba(230,240,255,.86)}
+.sla-note{margin-top:12px;padding-top:12px;border-top:1px dashed rgba(255,255,255,.18);font-size:12.3px!important;color:rgba(200,220,244,.72)!important}
+
+/* ---------- V2: Invoice structure ---------- */
+.invoice{background:linear-gradient(180deg,#F7FAFD 0%,#F2F6FB 100%)}
+.inv-badge{display:flex;gap:10px;align-items:flex-start;background:#FFF4DF;border:1px solid #F3D6A2;border-radius:12px;padding:12px 16px;font-size:13px;font-weight:700;color:#7A4A00;margin-bottom:22px;line-height:1.45}
+.inv-badge svg{width:17px;height:17px;flex-shrink:0;margin-top:1px}
+.invoice-list{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 4px 14px rgba(11,31,58,.05)}
+.inv-row{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;padding:18px 22px;border-bottom:1px solid #EDF2F8}
+.inv-row:last-child{border-bottom:0}
+.inv-num{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:12px;background:var(--navy);color:#fff;font-size:12.5px;font-weight:800;letter-spacing:.04em}
+.inv-main h3{font-size:15px;margin-bottom:3px}
+.inv-main p{font-size:13.5px;color:var(--muted);line-height:1.55}
+.inv-tag{display:inline-block;margin-top:9px;font-size:10.8px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;border-radius:999px;padding:4px 10px;background:#FFF4DF;border:1px solid #F3D6A2;color:#7A4A00;line-height:1.35}
+.inv-tag.buyer{background:#EAF2FB;border-color:#C9DDF2;color:#0D4F8C}
+.inv-note{display:flex;gap:9px;align-items:flex-start;margin-top:16px;font-size:12.8px;color:var(--muted);line-height:1.5}
+.inv-note svg{width:15px;height:15px;flex-shrink:0;margin-top:2px;color:var(--steel)}
+
+/* ---------- V2: 10-market quick rules ---------- */
+.mk-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.mk-card{background:#F7FAFD;border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column}
+.mk-head{display:flex;align-items:center;gap:11px;margin-bottom:11px}
+.mk-code{flex-shrink:0;width:38px;height:38px;border-radius:11px;background:var(--navy);color:var(--amber);font-weight:800;font-size:12.5px;letter-spacing:.04em;display:flex;align-items:center;justify-content:center}
+.mk-head h3{font-size:1.08rem;line-height:1.25}
+.mk-rules{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+.mk-rules li{position:relative;padding-left:15px;font-size:13.4px;color:#3E5268;line-height:1.5}
+.mk-rules li::before{content:"";position:absolute;left:1px;top:.55em;width:6px;height:6px;border-radius:2px;background:var(--amber);transform:rotate(45deg)}
+.mk-fit{font-size:13.2px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:10px;padding:9px 12px 10px;margin-top:auto;line-height:1.48}
+.mk-fit strong{display:block;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#0D5E9E;margin-bottom:2px}
+.mk-confirm{margin-top:10px;font-size:11.6px;color:#7A8BA0;display:flex;gap:6px;align-items:flex-start;line-height:1.42}
+.mk-confirm svg{width:13px;height:13px;flex-shrink:0;margin-top:2px;color:var(--amber-dark)}
+
+/* ---------- V2: Downloads (company profile PDF) ---------- */
+.dl-block{margin-top:20px;padding-top:18px;border-top:1px solid #EDF2F8}
+.dl-title{font-size:1.02rem;margin-bottom:4px}
+.dl-desc{font-size:13px;color:var(--muted);margin-bottom:12px;line-height:1.5}
+.dl-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.dl-btn{display:flex;align-items:center;gap:10px;text-decoration:none;background:#F7FAFD;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;transition:border-color .15s,background .15s,transform .15s}
+.dl-btn:hover{border-color:var(--steel);background:#fff;transform:translateY(-1px)}
+.dl-ic{width:34px;height:34px;border-radius:9px;background:var(--navy);color:var(--amber);display:flex;align-items:center;justify-content:center;font-size:11.5px;font-weight:800;flex-shrink:0}
+.dl-txt{min-width:0}
+.dl-txt strong{display:block;font-size:12.8px;font-weight:700;color:var(--navy);line-height:1.3}
+.dl-txt span{display:block;font-size:11.3px;color:var(--muted);line-height:1.35}
+
 /* ---------- Responsive ---------- */
 @media (max-width:1059px){
   .main-nav{display:none}
@@ -325,6 +406,28 @@ ul{margin:0;padding:0;list-style:none}
   .wa-float{right:16px;bottom:16px;width:52px;height:52px}
   .wa-float svg{width:26px;height:26px}
 }
+/* ---------- V2 responsive ---------- */
+@media (max-width:1024px){
+  .quote-card{grid-template-columns:1fr;padding:26px}
+  .proof-grid{grid-template-columns:1fr;gap:22px}
+  .mk-grid{grid-template-columns:1fr 1fr}
+  .qb-preview{min-height:130px}
+}
+@media (max-width:720px){
+  .mk-grid{grid-template-columns:1fr}
+  .proof-list{grid-template-columns:1fr}
+  .qb-form{grid-template-columns:1fr}
+  .dl-grid{grid-template-columns:1fr}
+  .inv-row{grid-template-columns:36px 1fr;gap:12px;padding:16px 16px}
+  .inv-num{width:34px;height:34px;font-size:11.5px;border-radius:10px}
+}
+@media (max-width:560px){
+  .quote-card{padding:20px 16px;border-radius:16px}
+  .qb-form{gap:12px}
+  .proof-list{gap:10px}
+  .mk-card{padding:18px 16px}
+  .sla-card{padding:22px 20px}
+}
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important;animation:none!important}
   html{scroll-behavior:auto}
@@ -347,6 +450,8 @@ ul{margin:0;padding:0;list-style:none}
 
     <nav class="main-nav" aria-label="Main navigation">
       <a href="#categories" data-i18n="nav.categories">Categories</a>
+      <a href="#quote" data-i18n="nav.quote">Quote</a>
+      <a href="#markets" data-i18n="nav.markets">Markets</a>
       <a href="#process" data-i18n="nav.process">How it works</a>
       <a href="#verify" data-i18n="nav.verify">Before you pay</a>
       <a href="#terms" data-i18n="nav.terms">Terms</a>
@@ -373,6 +478,8 @@ ul{margin:0;padding:0;list-style:none}
 
   <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
     <a class="mnav-link" href="#categories" data-i18n="nav.categories">Categories</a>
+    <a class="mnav-link" href="#quote" data-i18n="nav.quote">Quote</a>
+    <a class="mnav-link" href="#markets" data-i18n="nav.markets">Markets</a>
     <a class="mnav-link" href="#process" data-i18n="nav.process">How it works</a>
     <a class="mnav-link" href="#verify" data-i18n="nav.verify">Before you pay</a>
     <a class="mnav-link" href="#terms" data-i18n="nav.terms">Terms</a>
@@ -556,6 +663,67 @@ ul{margin:0;padding:0;list-style:none}
   </div>
 </section>
 
+<!-- ================= QUOTE BUILDER (V2) ================= -->
+<section class="section quote" id="quote">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow" data-i18n="quote.eyebrow">Instant inquiry builder</p>
+      <h2 data-i18n="quote.title">Request a quote in 10 seconds</h2>
+      <p class="lead" data-i18n="quote.lead">Choose a category, your destination and an optional budget. WhatsApp opens with a ready message in your language &mdash; you can edit it before sending.</p>
+    </div>
+    <div class="quote-card">
+      <div class="qb-form">
+        <div class="qb-field">
+          <label class="qb-label" for="qbCategory" data-i18n="quote.cat_label">Category</label>
+          <select class="qb-select" id="qbCategory">
+            <option value="cat1" data-i18n="cat1.title">Used Korean Passenger Cars &amp; Fleet Vehicles</option>
+            <option value="cat2" data-i18n="cat2.title">Genuine Korean OEM Auto Spare Parts &amp; Lubricants</option>
+            <option value="cat3" data-i18n="cat3.title">Korean Excavators &amp; Heavy Construction Machinery</option>
+            <option value="cat4" data-i18n="cat4.title">Korean Commercial Buses, Vans &amp; Cargo Trucks</option>
+            <option value="cat5" data-i18n="cat5.title">Korean Forklifts &amp; Warehouse Equipment</option>
+            <option value="cat6" data-i18n="cat6.title">Korean Tires &amp; Automotive Batteries</option>
+          </select>
+        </div>
+        <div class="qb-field">
+          <label class="qb-label" for="qbDestination" data-i18n="quote.dest_label">Destination</label>
+          <select class="qb-select" id="qbDestination">
+            <option value="" data-i18n="quote.dest_ph">Select destination</option>
+            <option value="ge" data-i18n="mk.ge.name">GE</option>
+            <option value="az" data-i18n="mk.az.name">AZ</option>
+            <option value="kg" data-i18n="mk.kg.name">KG</option>
+            <option value="tj" data-i18n="mk.tj.name">TJ</option>
+            <option value="al" data-i18n="mk.al.name">AL</option>
+            <option value="kz" data-i18n="mk.kz.name">KZ</option>
+            <option value="uz" data-i18n="mk.uz.name">UZ</option>
+            <option value="gh" data-i18n="mk.gh.name">GH</option>
+            <option value="sa" data-i18n="mk.sa.name">SA</option>
+            <option value="cl" data-i18n="mk.cl.name">CL</option>
+            <option value="other" data-i18n="mk.other.name">Other destination</option>
+          </select>
+        </div>
+        <div class="qb-field full">
+          <label class="qb-label" for="qbBudget" data-i18n="quote.budget_label">Budget / model year (optional)</label>
+          <input class="qb-input" id="qbBudget" type="text" autocomplete="off" data-i18n-placeholder="quote.budget_ph" placeholder="e.g. 2022 Santa Fe diesel, budget $15,000">
+        </div>
+      </div>
+      <div class="qb-side">
+        <div class="qb-preview">
+          <div class="qb-preview-label" data-i18n="quote.preview_label">Message preview</div>
+          <div class="qb-preview-text" id="qbPreview">Hello K-Union Export! I would like a quote.</div>
+        </div>
+        <a class="btn btn-wa qb-btn" id="qbLink" href="https://wa.me/821021530444" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          <span data-i18n="quote.btn">Open WhatsApp with this message</span>
+        </a>
+        <p class="qb-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.01"/></svg>
+          <span data-i18n="quote.note">Nothing is sent until you press send in WhatsApp. We reply from Incheon, Korea (KST).</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ================= STEPS ================= -->
 <section class="section" id="process">
   <div class="wrap">
@@ -611,6 +779,158 @@ ul{margin:0;padding:0;list-style:none}
       <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span data-i18n="verify.6">Export documents before loading</span></li>
       <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span data-i18n="verify.7">Price and terms confirmed in writing</span></li>
     </ul>
+  </div>
+</section>
+
+<!-- ================= 7-POINT PROOF + REPLY EXPECTATION (V2) ================= -->
+<section class="section" id="proof">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow" data-i18n="proof.eyebrow">Inspection proof</p>
+      <h2 data-i18n="proof.title">7-point inspection &amp; document check</h2>
+      <p class="lead" data-i18n="proof.lead">Every offer includes these seven proofs, in writing, before any payment:</p>
+    </div>
+    <div class="proof-grid">
+      <div class="proof-list">
+        <article class="proof-item"><span class="proof-num">1</span><div><h3 data-i18n="proof.1.t">VIN check</h3><p data-i18n="proof.1.d">Identity, theft and import records on the exact VIN.</p></div></article>
+        <article class="proof-item"><span class="proof-num">2</span><div><h3 data-i18n="proof.2.t">Odometer photo</h3><p data-i18n="proof.2.d">Reading on the cluster, shown in the report and video.</p></div></article>
+        <article class="proof-item"><span class="proof-num">3</span><div><h3 data-i18n="proof.3.t">Paint thickness meter</h3><p data-i18n="proof.3.d">Readings on every panel, so repaints are visible.</p></div></article>
+        <article class="proof-item"><span class="proof-num">4</span><div><h3 data-i18n="proof.4.t">CarHistory report</h3><p data-i18n="proof.4.d">Accident, insurance and ownership history where available.</p></div></article>
+        <article class="proof-item"><span class="proof-num">5</span><div><h3 data-i18n="proof.5.t">말소증명서</h3><p data-i18n="proof.5.d">Korean deregistration certificate for the unit.</p></div></article>
+        <article class="proof-item"><span class="proof-num">6</span><div><h3 data-i18n="proof.6.t">Export documents</h3><p data-i18n="proof.6.d">Export declaration, invoice and packing list prepared for your broker.</p></div></article>
+        <article class="proof-item"><span class="proof-num">7</span><div><h3 data-i18n="proof.7.t">Container / Ro-Ro seal photo</h3><p data-i18n="proof.7.d">Seal number photographed at loading and sent to you.</p></div></article>
+      </div>
+      <aside class="sla-card">
+        <span class="sla-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.4 2"/></svg><span data-i18n="proof.sla_badge">Reply expectation</span></span>
+        <h3 data-i18n="proof.sla_title">60 minutes during business hours</h3>
+        <p data-i18n="proof.sla_desc">Monday&ndash;Saturday, 09:00&ndash;20:00 KST (UTC+9), we aim to answer every WhatsApp message within 60 minutes. Messages sent outside these hours are answered first thing the next morning.</p>
+        <p class="sla-note" data-i18n="proof.sla_note">We reply from Incheon, Korea &mdash; please note the KST time difference.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SAMPLE INVOICE STRUCTURE (V2) ================= -->
+<section class="section invoice" id="invoice">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow" data-i18n="inv.eyebrow">Transparent quote</p>
+      <h2 data-i18n="inv.title">Sample invoice structure</h2>
+      <p class="lead" data-i18n="inv.lead">Every written quote we send follows the same line-by-line structure, so you can see exactly what you are paying for.</p>
+    </div>
+    <p class="inv-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9.6 17H2.4z"/><path d="M12 10v4.2"/><path d="M12 17.4v.01"/></svg><span data-i18n="inv.badge">Illustrative structure only &mdash; no fixed prices; every quote is a real written offer per unit</span></p>
+    <div class="invoice-list">
+      <div class="inv-row"><span class="inv-num">01</span><div class="inv-main"><h3 data-i18n="inv.1.t">Vehicle price at source</h3><p data-i18n="inv.1.d">The Korean price of the exact unit you chose, confirmed in writing for that VIN.</p><span class="inv-tag" data-i18n="inv.tag_quoted">Quoted in writing</span></div></div>
+      <div class="inv-row"><span class="inv-num">02</span><div class="inv-main"><h3 data-i18n="inv.2.t">Inspection &amp; history check</h3><p data-i18n="inv.2.d">VIN and odometer check, paint thickness meter, CarHistory report, photos and video.</p><span class="inv-tag" data-i18n="inv.tag_quoted">Quoted in writing</span></div></div>
+      <div class="inv-row"><span class="inv-num">03</span><div class="inv-main"><h3 data-i18n="inv.3.t">Inland transport to Incheon</h3><p data-i18n="inv.3.d">Moving the unit from the seller to the Incheon or Busan port / container yard.</p><span class="inv-tag" data-i18n="inv.tag_quoted">Quoted in writing</span></div></div>
+      <div class="inv-row"><span class="inv-num">04</span><div class="inv-main"><h3 data-i18n="inv.4.t">Deregistration &amp; export documents</h3><p data-i18n="inv.4.d">말소증명서 (deregistration certificate), export declaration, invoice and packing list.</p><span class="inv-tag" data-i18n="inv.tag_quoted">Quoted in writing</span></div></div>
+      <div class="inv-row"><span class="inv-num">05</span><div class="inv-main"><h3 data-i18n="inv.5.t">Ocean freight / Ro-Ro</h3><p data-i18n="inv.5.d">Ro-Ro per unit or container share to your port, at the forwarder&rsquo;s written rate.</p><span class="inv-tag" data-i18n="inv.tag_quoted">Quoted in writing</span></div></div>
+      <div class="inv-row"><span class="inv-num">06</span><div class="inv-main"><h3 data-i18n="inv.6.t">Import duties &amp; taxes (buyer&rsquo;s country)</h3><p data-i18n="inv.6.d">Duty, VAT, excise and utilisation fee are set and paid in your country through your broker &mdash; shown separately, never hidden in our price.</p><span class="inv-tag buyer" data-i18n="inv.tag_buyer">Buyer&rsquo;s side</span></div></div>
+    </div>
+    <p class="inv-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.01"/></svg><span data-i18n="inv.note">Figures are not fixed here: every line is priced for your exact unit and fixed in the proforma invoice before payment.</span></p>
+  </div>
+</section>
+
+<!-- ================= 10-MARKET QUICK RULES (V2) ================= -->
+<section class="section" id="markets">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow" data-i18n="mk.eyebrow">Destination guides</p>
+      <h2 data-i18n="mk.title">10-market quick rules</h2>
+      <p class="lead" data-i18n="mk.lead">Short, honest highlights for the destinations we ship to most often. Rules change &mdash; always confirm the exact duties, taxes and age or emission limits with your customs broker before buying.</p>
+    </div>
+    <div class="mk-grid">
+      <article class="mk-card">
+        <div class="mk-head"><span class="mk-code">GE</span><h3 data-i18n="mk.ge.name">Georgia</h3></div>
+        <ul class="mk-rules">
+          <li data-i18n="mk.ge.r1"></li>
+          <li data-i18n="mk.ge.r2"></li>
+        </ul>
+        <p class="mk-fit"><strong data-i18n="mk.fit_label">Best fit from Korea</strong><span data-i18n="mk.ge.fit"></span></p>
+        <p class="mk-confirm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.01"/></svg><span data-i18n="mk.confirm">Confirm exact duties with your customs broker before buying.</span></p>
+      </article>
+      <article class="mk-card">
+        <div class="mk-head"><span class="mk-code">AZ</span><h3 data-i18n="mk.az.name">Azerbaijan</h3></div>
+        <ul class="mk-rules">
+          <li data-i18n="mk.az.r1"></li>
+          <li data-i18n="mk.az.r2"></li>
+        </ul>
+        <p class="mk-fit"><strong data-i18n="mk.fit_label">Best fit from Korea</strong><span data-i18n="mk.az.fit"></span></p>
+        <p class="mk-confirm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.01"/></svg><span data-i18n="mk.confirm">Confirm exact duties with your customs broker before buying.</span></p>
+      </article>
+      <article class="mk-card">
+        <div class="mk-head"><span class="mk-code">KG</span><h3 data-i18n="mk.kg.name">Kyrgyzstan</h3></div>
+        <ul class="mk-rules">
+          <li data-i18n="mk.kg.r1"></li>
+          <li data-i18n="mk.kg.r2"></li>
+        </ul>
+        <p class="mk-fit"><strong data-i18n="mk.fit_label">Best fit from Korea</strong><span data-i18n="mk.kg.fit"></span></p>
+        <p class="mk-confirm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.01"/></svg><span data-i18n="mk.confirm">Confirm exact duties with your customs broker before buying.</span></p>
+      </article>
+      <article class="mk-card">
+        <div class="mk-head"><span class="mk-code">TJ</span><h3 data-i18n="mk.tj.name">Tajikistan</h3></div>
+        <ul class="mk-rules">
+          <li data-i18n="mk.tj.r1"></li>
+          <li data-i18n="mk.tj.r2"></li>
+        </ul>
+        <p class="mk-fit"><strong data-i18n="mk.fit_label">Best fit from Korea</strong><span data-i18n="mk.tj.fit"></span></p>
+        <p class="mk-confirm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.01"/></svg><span data-i18n="mk.confirm">Confirm exact duties with your customs broker before buying.</span></p>
+      </article>
+      <article class="mk-card">
+        <div class="mk-head"><span class="mk-code">AL</span><h3 data-i18n="mk.al.name">Albania</h3></div>
+        <ul class="mk-rules">
+          <li data-i18n="mk.al.r1"></li>
+          <li data-i18n="mk.al.r2"></li>
+        </ul>
+        <p class="mk-fit"><strong data-i18n="mk.fit_label">Best fit from Korea</strong><span data-i18n="mk.al.fit"></span></p>
+        <p class="mk-confirm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.01"/></svg><span data-i18n="mk.confirm">Confirm exact duties with your customs broker before buying.</span></p>
+      </article>
+      <article class="mk-card">
+        <div class="mk-head"><span class="mk-code">KZ</span><h3 data-i18n="mk.kz.name">Kazakhstan</h3></div>
+        <ul class="mk-rules">
+          <li data-i18n="mk.kz.r1"></li>
+          <li data-i18n="mk.kz.r2"></li>
+        </ul>
+        <p class="mk-fit"><strong data-i18n="mk.fit_label">Best fit from Korea</strong><span data-i18n="mk.kz.fit"></span></p>
+        <p class="mk-confirm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.01"/></svg><span data-i18n="mk.confirm">Confirm exact duties with your customs broker before buying.</span></p>
+      </article>
+      <article class="mk-card">
+        <div class="mk-head"><span class="mk-code">UZ</span><h3 data-i18n="mk.uz.name">Uzbekistan</h3></div>
+        <ul class="mk-rules">
+          <li data-i18n="mk.uz.r1"></li>
+          <li data-i18n="mk.uz.r2"></li>
+        </ul>
+        <p class="mk-fit"><strong data-i18n="mk.fit_label">Best fit from Korea</strong><span data-i18n="mk.uz.fit"></span></p>
+        <p class="mk-confirm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.01"/></svg><span data-i18n="mk.confirm">Confirm exact duties with your customs broker before buying.</span></p>
+      </article>
+      <article class="mk-card">
+        <div class="mk-head"><span class="mk-code">GH</span><h3 data-i18n="mk.gh.name">Ghana</h3></div>
+        <ul class="mk-rules">
+          <li data-i18n="mk.gh.r1"></li>
+          <li data-i18n="mk.gh.r2"></li>
+        </ul>
+        <p class="mk-fit"><strong data-i18n="mk.fit_label">Best fit from Korea</strong><span data-i18n="mk.gh.fit"></span></p>
+        <p class="mk-confirm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.01"/></svg><span data-i18n="mk.confirm">Confirm exact duties with your customs broker before buying.</span></p>
+      </article>
+      <article class="mk-card">
+        <div class="mk-head"><span class="mk-code">SA</span><h3 data-i18n="mk.sa.name">Saudi Arabia</h3></div>
+        <ul class="mk-rules">
+          <li data-i18n="mk.sa.r1"></li>
+          <li data-i18n="mk.sa.r2"></li>
+        </ul>
+        <p class="mk-fit"><strong data-i18n="mk.fit_label">Best fit from Korea</strong><span data-i18n="mk.sa.fit"></span></p>
+        <p class="mk-confirm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.01"/></svg><span data-i18n="mk.confirm">Confirm exact duties with your customs broker before buying.</span></p>
+      </article>
+      <article class="mk-card">
+        <div class="mk-head"><span class="mk-code">CL</span><h3 data-i18n="mk.cl.name">Chile (ZOFRI)</h3></div>
+        <ul class="mk-rules">
+          <li data-i18n="mk.cl.r1"></li>
+          <li data-i18n="mk.cl.r2"></li>
+        </ul>
+        <p class="mk-fit"><strong data-i18n="mk.fit_label">Best fit from Korea</strong><span data-i18n="mk.cl.fit"></span></p>
+        <p class="mk-confirm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.01"/></svg><span data-i18n="mk.confirm">Confirm exact duties with your customs broker before buying.</span></p>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -734,6 +1054,28 @@ ul{margin:0;padding:0;list-style:none}
           <div><dt data-i18n="label.profiles">Verified B2B profiles</dt><dd><a href="https://kr.kompass.com/c/union-motors-group-co-ltd/kr164625/" target="_blank" rel="noopener">Kompass</a> · <a href="https://koreaauto01.en.ec21.com/" target="_blank" rel="noopener">EC21</a></dd></div>
           <div><dt data-i18n="label.website">Website</dt><dd><a href="https://k-union-export.github.io/">k-union-export.github.io</a></dd></div>
         </dl>
+        <div class="dl-block">
+          <h3 class="dl-title" data-i18n="dl.title">Official company profile (PDF)</h3>
+          <p class="dl-desc" data-i18n="dl.desc">Two-page company profile in four languages &mdash; company facts, export process and the six product lines. Send it to your team or your broker.</p>
+          <div class="dl-grid">
+            <a class="dl-btn" href="catalog/K-Union-Export-Profile-EN-2027.pdf" download>
+              <span class="dl-ic">EN</span>
+              <span class="dl-txt"><strong>Company Profile &middot; English</strong><span>PDF &middot; 2 pages &middot; 0.9 MB</span></span>
+            </a>
+            <a class="dl-btn" href="catalog/K-Union-Export-Profile-RU-2027.pdf" download>
+              <span class="dl-ic">RU</span>
+              <span class="dl-txt"><strong>Профиль компании &middot; Русский</strong><span>PDF &middot; 2 стр. &middot; 0.9 MB</span></span>
+            </a>
+            <a class="dl-btn" href="catalog/K-Union-Export-Profile-KO-2027.pdf" download>
+              <span class="dl-ic">KO</span>
+              <span class="dl-txt"><strong>회사 프로필 &middot; 한국어</strong><span>PDF &middot; 2쪽 &middot; 0.9 MB</span></span>
+            </a>
+            <a class="dl-btn" href="catalog/K-Union-Export-Profile-ES-2027.pdf" download>
+              <span class="dl-ic">ES</span>
+              <span class="dl-txt"><strong>Perfil de la empresa &middot; Español</strong><span>PDF &middot; 2 págs. &middot; 0.9 MB</span></span>
+            </a>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -769,6 +1111,8 @@ ul{margin:0;padding:0;list-style:none}
       <h4 data-i18n="footer.links">Quick links</h4>
       <div class="footer-links">
         <a href="#categories" data-i18n="nav.categories">Categories</a>
+        <a href="#quote" data-i18n="nav.quote">Quote</a>
+        <a href="#markets" data-i18n="nav.markets">Markets</a>
         <a href="#process" data-i18n="nav.process">How it works</a>
         <a href="#verify" data-i18n="nav.verify">Before you pay</a>
         <a href="#terms" data-i18n="nav.terms">Terms</a>
@@ -936,7 +1280,110 @@ ul{margin:0;padding:0;list-style:none}
       "footer.note": "Images are representative catalog visuals. Prices are FOB Incheon / Busan, on request.",
       "wa.general": "Hello K-Union Export, I would like a quote for Korean export goods. Product: ... Destination port: ... Quantity: ...",
       "wa.cat": "Hello K-Union Export, I am interested in {cat}. Please send the price and details (FOB Incheon / Busan). Destination port and quantity: ",
-      "mail.subject": "Export inquiry — K-Union Export"
+      "mail.subject": "Export inquiry — K-Union Export",
+      "nav.quote": "Quote",
+      "nav.markets": "Markets",
+      "quote.eyebrow": "Instant inquiry builder",
+      "quote.title": "Request a quote in 10 seconds",
+      "quote.lead": "Choose a category, your destination and an optional budget. WhatsApp opens with a ready message in your language — you can edit it before sending.",
+      "quote.cat_label": "Category",
+      "quote.dest_label": "Destination",
+      "quote.dest_ph": "Select destination",
+      "quote.budget_label": "Budget / model year (optional)",
+      "quote.budget_ph": "e.g. 2022 Santa Fe diesel, budget $15,000",
+      "quote.preview_label": "Message preview",
+      "quote.btn": "Open WhatsApp with this message",
+      "quote.note": "Nothing is sent until you press send in WhatsApp. We reply from Incheon, Korea (KST).",
+      "quote.msg": "Hello K-Union Export! I would like a quote.\nCategory: {cat}\nDestination: {dest}\nBudget / model year: {budget}\nSent from k-union-export.github.io",
+      "quote.msg_none": "not specified yet",
+      "mk.eyebrow": "Destination guides",
+      "mk.title": "10-market quick rules",
+      "mk.lead": "Short, honest highlights for the destinations we ship to most often. Rules change — always confirm the exact duties, taxes and age or emission limits with your customs broker before buying.",
+      "mk.fit_label": "Best fit from Korea",
+      "mk.confirm": "Confirm exact duties with your customs broker before buying.",
+      "mk.other.name": "Other destination",
+      "mk.ge.name": "Georgia",
+      "mk.ge.r1": "No hard age ban for import, but Euro-5 is required to register since 2024; older cars are risky.",
+      "mk.ge.r2": "Excise 1.5 GEL/cc up to 6 years, 4.5 GEL/cc after 6 years; VAT-free for passenger cars (8703); left-hand drive.",
+      "mk.ge.fit": "Palisade 2021–22 2.2 diesel, Carnival, Santa Fe hybrid — port Poti / Batumi.",
+      "mk.az.name": "Azerbaijan",
+      "mk.az.r1": "Used cars limited to 10 years old; Euro-4 minimum; left-hand drive only.",
+      "mk.az.r2": "Duty from $0.7–1.2/cc (used) + 18% VAT + engine-size excise; EV duty 0% up to 3 years, VAT 18%.",
+      "mk.az.fit": "Carnival and Palisade 2.2 diesel, Sorento 1.6 hybrid — via Poti → Baku.",
+      "mk.kg.name": "Kyrgyzstan",
+      "mk.kg.r1": "Left-hand drive only; no fixed age limit in law — confirm the current practice with your broker.",
+      "mk.kg.r2": "Commercial (GTD) clearance: duty 20% + VAT 12% + ~0.4% fee; EV duty 15% in 2027, no quota.",
+      "mk.kg.fit": "Carnival 2022–23, Tucson and Sportage 2023 — route Incheon → Bishkek.",
+      "mk.tj.name": "Tajikistan",
+      "mk.tj.r1": "From about 17 June 2027, vehicles older than 10 years are banned (Government Decree No. 801).",
+      "mk.tj.r2": "Utilisation fee doubles for cars older than 5 years (Decree No. 802, from about 17 Jan 2027); duty 10% + excise 14% + VAT 13%, Euro-4 minimum.",
+      "mk.tj.fit": "Safest year: 2022 (second half) or newer — Sorento, Santa Fe, Tucson.",
+      "mk.al.name": "Albania",
+      "mk.al.r1": "No age limit; used imports need Euro 4 or higher; left-hand drive only.",
+      "mk.al.r2": "Duty 0% and no excise; VAT 21% from 1 Jan 2027 — used EVs pay the same 21%, no EV exemption.",
+      "mk.al.fit": "2018–2020 diesel Tucson / Santa Fe / Sportage, LPG Sonata and K5 — port Durres (Ro-Ro ~30–35 days).",
+      "mk.kz.name": "Kazakhstan",
+      "mk.kz.r1": "Private import: the car must be no older than 5 years and Euro-5 or higher (from 30 Dec 2026).",
+      "mk.kz.r2": "Single rate 48–54% (up to 3 years) or €1.5–3.6/cc (3–5 years) + utilisation 821,275 KZT for 1–2 L in 2027.",
+      "mk.kz.fit": "Carnival 2023–24, Sonata / K5 2024, Tucson / Sportage 2024 — via rail or Poti → Almaty (~40–60 days).",
+      "mk.uz.name": "Uzbekistan",
+      "mk.uz.r1": "No strict age ban, but cars older than 3 years fall into the most expensive duty band.",
+      "mk.uz.r2": "EV duty 0%; hybrid 15% up to 1 year; petrol/diesel 15–40% + per-cc rate; VAT 12% and a large utilisation fee.",
+      "mk.uz.fit": "EV and hybrid focus — Ioniq 5 / EV6 up to 3 years, Sorento / Santa Fe 1.6 hybrid 2024+, Carnival diesel.",
+      "mk.gh.name": "Ghana",
+      "mk.gh.r1": "Left-hand drive only; main port Tema, about 40–50 days by Ro-Ro from Incheon.",
+      "mk.gh.r2": "Duty and taxes depend on engine size and age — ask your broker for the written calculation before buying.",
+      "mk.gh.fit": "Santa Fe 2022 and Elantra 2017–2020 petrol — no LPG.",
+      "mk.sa.name": "Saudi Arabia",
+      "mk.sa.r1": "Model year must be within 5 years (2027: 2022 or newer); left-hand drive only.",
+      "mk.sa.r2": "Duty 5% + VAT 15% ≈ 20.75% of CIF; no excise or utilisation fee; accident, flood and former taxi/rental cars are not allowed.",
+      "mk.sa.fit": "Santa Fe 2022–23 petrol, Sonata, Tucson, Sportage — ports Dammam / Jeddah (~20–35 days).",
+      "mk.cl.name": "Chile (ZOFRI)",
+      "mk.cl.r1": "Mainland Chile is closed to used cars — used imports go only to the Iquique ZOFRI free zone or for re-export.",
+      "mk.cl.r2": "Duty and VAT are suspended inside ZOFRI; the zone serves re-export to Bolivia, Paraguay and Peru.",
+      "mk.cl.fit": "Palisade, Santa Fe and Sorento diesel for ZOFRI re-export.",
+      "inv.eyebrow": "Transparent quote",
+      "inv.title": "Sample invoice structure",
+      "inv.lead": "Every written quote we send follows the same line-by-line structure, so you can see exactly what you are paying for.",
+      "inv.badge": "Illustrative structure only — no fixed prices; every quote is a real written offer per unit",
+      "inv.1.t": "Vehicle price at source",
+      "inv.1.d": "The Korean price of the exact unit you chose, confirmed in writing for that VIN.",
+      "inv.2.t": "Inspection & history check",
+      "inv.2.d": "VIN and odometer check, paint thickness meter, CarHistory report, photos and video.",
+      "inv.3.t": "Inland transport to Incheon",
+      "inv.3.d": "Moving the unit from the seller to the Incheon or Busan port / container yard.",
+      "inv.4.t": "Deregistration & export documents",
+      "inv.4.d": "말소증명서 (deregistration certificate), export declaration, invoice and packing list.",
+      "inv.5.t": "Ocean freight / Ro-Ro",
+      "inv.5.d": "Ro-Ro per unit or container share to your port, at the forwarder’s written rate.",
+      "inv.6.t": "Import duties & taxes (buyer’s country)",
+      "inv.6.d": "Duty, VAT, excise and utilisation fee are set and paid in your country through your broker — shown separately, never hidden in our price.",
+      "inv.tag_quoted": "Quoted in writing",
+      "inv.tag_buyer": "Buyer’s side",
+      "inv.note": "Figures are not fixed here: every line is priced for your exact unit and fixed in the proforma invoice before payment.",
+      "proof.eyebrow": "Inspection proof",
+      "proof.title": "7-point inspection & document check",
+      "proof.lead": "Every offer includes these seven proofs, in writing, before any payment:",
+      "proof.1.t": "VIN check",
+      "proof.1.d": "Identity, theft and import records on the exact VIN.",
+      "proof.2.t": "Odometer photo",
+      "proof.2.d": "Reading on the cluster, shown in the report and video.",
+      "proof.3.t": "Paint thickness meter",
+      "proof.3.d": "Readings on every panel, so repaints are visible.",
+      "proof.4.t": "CarHistory report",
+      "proof.4.d": "Accident, insurance and ownership history where available.",
+      "proof.5.t": "말소증명서",
+      "proof.5.d": "Korean deregistration certificate for the unit.",
+      "proof.6.t": "Export documents",
+      "proof.6.d": "Export declaration, invoice and packing list prepared for your broker.",
+      "proof.7.t": "Container / Ro-Ro seal photo",
+      "proof.7.d": "Seal number photographed at loading and sent to you.",
+      "proof.sla_badge": "Reply expectation",
+      "proof.sla_title": "60 minutes during business hours",
+      "proof.sla_desc": "Monday–Saturday, 09:00–20:00 KST (UTC+9), we aim to answer every WhatsApp message within 60 minutes. Messages sent outside these hours are answered first thing the next morning.",
+      "proof.sla_note": "We reply from Incheon, Korea — please note the KST time difference.",
+      "dl.title": "Official company profile (PDF)",
+      "dl.desc": "Two-page company profile in four languages — company facts, export process and the six product lines. Send it to your team or your broker."
     },
 
     ru: {
@@ -1076,7 +1523,110 @@ ul{margin:0;padding:0;list-style:none}
       "footer.note": "Изображения — представительские каталожные иллюстрации. Цены — FOB Инчхон / Пусан, по запросу.",
       "wa.general": "Здравствуйте, K-Union Export! Хочу запросить цену на экспорт из Кореи. Товар: ... Порт назначения: ... Количество: ...",
       "wa.cat": "Здравствуйте, K-Union Export! Меня интересует: {cat}. Пришлите, пожалуйста, цену и условия (FOB Инчхон / Пусан). Порт назначения и количество: ",
-      "mail.subject": "Запрос на экспорт — K-Union Export"
+      "mail.subject": "Запрос на экспорт — K-Union Export",
+      "nav.quote": "Расчёт",
+      "nav.markets": "Рынки",
+      "quote.eyebrow": "Быстрый запрос",
+      "quote.title": "Запросите расчёт за 10 секунд",
+      "quote.lead": "Выберите категорию, направление и при желании бюджет. WhatsApp откроется с готовым сообщением на вашем языке — его можно отредактировать перед отправкой.",
+      "quote.cat_label": "Категория",
+      "quote.dest_label": "Направление",
+      "quote.dest_ph": "Выберите направление",
+      "quote.budget_label": "Бюджет / год выпуска (необязательно)",
+      "quote.budget_ph": "например, Santa Fe 2022 дизель, бюджет $15 000",
+      "quote.preview_label": "Предпросмотр сообщения",
+      "quote.btn": "Открыть WhatsApp с этим сообщением",
+      "quote.note": "Ничего не отправляется, пока вы не нажмёте «отправить» в WhatsApp. Отвечаем из Инчхона, Корея (KST).",
+      "quote.msg": "Здравствуйте, K-Union Export! Хочу запросить расчёт.\nКатегория: {cat}\nНаправление: {dest}\nБюджет / год выпуска: {budget}\nОтправлено с k-union-export.github.io",
+      "quote.msg_none": "пока не указано",
+      "mk.eyebrow": "Справочник направлений",
+      "mk.title": "Короткие правила по 10 рынкам",
+      "mk.lead": "Честные короткие ориентиры по направлениям, куда мы отправляем чаще всего. Правила меняются — точные пошлины, налоги и ограничения по возрасту или экологии всегда уточняйте у своего таможенного брокера до покупки.",
+      "mk.fit_label": "Что лучше подходит из Кореи",
+      "mk.confirm": "Точные пошлины уточните у своего таможенного брокера до покупки.",
+      "mk.other.name": "Другое направление",
+      "mk.ge.name": "Грузия",
+      "mk.ge.r1": "Жёсткого возрастного запрета нет, но с 2024 года для регистрации нужен Euro-5; старые машины рискованны.",
+      "mk.ge.r2": "Акциз 1,5 лари/см³ до 6 лет и 4,5 лари/см³ после 6 лет; НДС для легковых (8703) нет; только левый руль.",
+      "mk.ge.fit": "Palisade 2021–22 2.2 дизель, Carnival, Santa Fe гибрид — порт Поти / Батуми.",
+      "mk.az.name": "Азербайджан",
+      "mk.az.r1": "Возраст ввозимых б/у машин — до 10 лет; минимум Euro-4; только левый руль.",
+      "mk.az.r2": "Пошлина от $0,7–1,2/см³ (б/у) + НДС 18% + акциз по объёму; для EV пошлина 0% до 3 лет, НДС 18%.",
+      "mk.az.fit": "Carnival и Palisade 2.2 дизель, Sorento 1.6 гибрид — через Поти → Баку.",
+      "mk.kg.name": "Кыргызстан",
+      "mk.kg.r1": "Только левый руль; чёткого возрастного лимита в законе нет — текущую практику уточните у брокера.",
+      "mk.kg.r2": "Режим ГТД: пошлина 20% + НДС 12% + сбор ~0,4%; для EV пошлина 15% в 2027 году, квоты нет.",
+      "mk.kg.fit": "Carnival 2022–23, Tucson и Sportage 2023 — маршрут Инчхон → Бишкек.",
+      "mk.tj.name": "Таджикистан",
+      "mk.tj.r1": "Примерно с 17 июня 2027 года запрещён ввоз машин старше 10 лет (постановление № 801).",
+      "mk.tj.r2": "Утильсбор для машин старше 5 лет удваивается (постановление № 802, примерно с 17 января 2027); пошлина 10% + акциз 14% + НДС 13%, минимум Euro-4.",
+      "mk.tj.fit": "Самый безопасный год — 2022 (вторая половина) и новее: Sorento, Santa Fe, Tucson.",
+      "mk.al.name": "Албания",
+      "mk.al.r1": "Возрастного лимита нет; для б/у нужен Euro 4 или выше; только левый руль.",
+      "mk.al.r2": "Пошлина 0% и без акциза; НДС 21% с 1 января 2027 года — б/у EV платят те же 21%, льготы для EV нет.",
+      "mk.al.fit": "Дизельные Tucson / Santa Fe / Sportage 2018–2020, LPG Sonata и K5 — порт Дуррес (Ro-Ro ~30–35 дней).",
+      "mk.kz.name": "Казахстан",
+      "mk.kz.r1": "Частный ввоз: машина не старше 5 лет и Euro-5 или выше (с 30 декабря 2026 года).",
+      "mk.kz.r2": "Единая ставка 48–54% (до 3 лет) или €1,5–3,6/см³ (3–5 лет) + утильсбор 821 275 тенге для 1–2 л в 2027 году.",
+      "mk.kz.fit": "Carnival 2023–24, Sonata / K5 2024, Tucson / Sportage 2024 — поездом или через Поти → Алматы (~40–60 дней).",
+      "mk.uz.name": "Узбекистан",
+      "mk.uz.r1": "Строгого возрастного запрета нет, но машины старше 3 лет попадают в самую дорогую ставку пошлины.",
+      "mk.uz.r2": "Для EV пошлина 0%; гибрид 15% до 1 года; бензин/дизель 15–40% + ставка за см³; НДС 12% и большой утильсбор.",
+      "mk.uz.fit": "Ставка на EV и гибриды — Ioniq 5 / EV6 до 3 лет, Sorento / Santa Fe 1.6 гибрид 2024+, Carnival дизель.",
+      "mk.gh.name": "Гана",
+      "mk.gh.r1": "Только левый руль; главный порт Тема, из Инчхона морем (Ro-Ro) примерно 40–50 дней.",
+      "mk.gh.r2": "Пошлина и налоги зависят от объёма двигателя и возраста — запросите у брокера письменный расчёт до покупки.",
+      "mk.gh.fit": "Santa Fe 2022 и Elantra 2017–2020 бензин — без LPG.",
+      "mk.sa.name": "Саудовская Аравия",
+      "mk.sa.r1": "Модельный год — не старше 5 лет (в 2027: 2022 и новее); только левый руль.",
+      "mk.sa.r2": "Пошлина 5% + НДС 15% ≈ 20,75% от CIF; акциза и утильсбора нет; машины после аварии, потопа, а также бывшие такси и прокат не допускаются.",
+      "mk.sa.fit": "Santa Fe 2022–23 бензин, Sonata, Tucson, Sportage — порты Даммам / Джидда (~20–35 дней).",
+      "mk.cl.name": "Чили (ZOFRI)",
+      "mk.cl.r1": "Материковая часть Чили закрыта для б/у машин — ввоз б/у только в свободную зону Икике (ZOFRI) или на реэкспорт.",
+      "mk.cl.r2": "Внутри ZOFRI пошлина и НДС не взимаются; зона работает на реэкспорт в Боливию, Парагвай и Перу.",
+      "mk.cl.fit": "Palisade, Santa Fe и Sorento дизель для реэкспорта из ZOFRI.",
+      "inv.eyebrow": "Прозрачный расчёт",
+      "inv.title": "Пример структуры инвойса",
+      "inv.lead": "Каждое наше письменное предложение строится по одной и той же структуре — вы точно видите, за что платите.",
+      "inv.badge": "Только пример структуры — фиксированных цен нет; каждая цена — реальное письменное предложение по конкретной единице",
+      "inv.1.t": "Цена машины у источника",
+      "inv.1.d": "Корейская цена выбранной вами конкретной единицы, подтверждённая письменно по её VIN.",
+      "inv.2.t": "Проверка и история",
+      "inv.2.d": "Проверка VIN и пробега, толщиномер краски, отчёт CarHistory, фото и видео.",
+      "inv.3.t": "Доставка до Инчхона",
+      "inv.3.d": "Перевозка единицы от продавца до порта Инчхон или Пусан / контейнерной площадки.",
+      "inv.4.t": "Снятие с учёта и экспортные документы",
+      "inv.4.d": "말소증명서 (свидетельство о снятии с учёта), экспортная декларация, инвойс и упаковочный лист.",
+      "inv.5.t": "Морской фрахт / Ro-Ro",
+      "inv.5.d": "Ro-Ro на единицу или доля контейнера до вашего порта по письменной ставке экспедитора.",
+      "inv.6.t": "Импортные пошлины и налоги (страна покупателя)",
+      "inv.6.d": "Пошлина, НДС, акциз и утильсбор устанавливаются и оплачиваются в вашей стране через вашего брокера — отдельной строкой, не спрятаны в нашей цене.",
+      "inv.tag_quoted": "Цитируется письменно",
+      "inv.tag_buyer": "Сторона покупателя",
+      "inv.note": "Здесь нет фиксированных цифр: каждая строка рассчитывается под вашу конкретную единицу и фиксируется в проформе-инвойсе до оплаты.",
+      "proof.eyebrow": "Доказательства проверки",
+      "proof.title": "Проверка и документы — 7 пунктов",
+      "proof.lead": "Каждое предложение включает эти семь пунктов письменно, до любой оплаты:",
+      "proof.1.t": "Проверка VIN",
+      "proof.1.d": "Личность, угон и импортная история по конкретному VIN.",
+      "proof.2.t": "Фото пробега",
+      "proof.2.d": "Показания приборной панели — в отчёте и видео.",
+      "proof.3.t": "Толщиномер краски",
+      "proof.3.d": "Замеры по каждому элементу кузова — перекрасы видны.",
+      "proof.4.t": "Отчёт CarHistory",
+      "proof.4.d": "История ДТП, страховок и владельцев, где доступна.",
+      "proof.5.t": "말소증명서",
+      "proof.5.d": "Корейское свидетельство о снятии машины с учёта.",
+      "proof.6.t": "Экспортные документы",
+      "proof.6.d": "Экспортная декларация, инвойс и упаковочный лист для вашего брокера.",
+      "proof.7.t": "Фото пломбы контейнера / Ro-Ro",
+      "proof.7.d": "Номер пломбы фотографируется при погрузке и отправляется вам.",
+      "proof.sla_badge": "Ожидаемое время ответа",
+      "proof.sla_title": "60 минут в рабочие часы",
+      "proof.sla_desc": "С понедельника по субботу, 09:00–20:00 KST (UTC+9), мы стараемся ответить на каждое сообщение в WhatsApp в течение 60 минут. Сообщения, пришедшие вне этих часов, получают ответ первым делом утром.",
+      "proof.sla_note": "Отвечаем из Инчхона, Корея — учитывайте разницу часовых поясов.",
+      "dl.title": "Официальный профиль компании (PDF)",
+      "dl.desc": "Профиль компании на 2 страницы на четырёх языках — факты о компании, процесс экспорта и шесть товарных линий. Можно отправить команде или брокеру."
     },
 
     ko: {
@@ -1216,7 +1766,110 @@ ul{margin:0;padding:0;list-style:none}
       "footer.note": "이미지는 카탈로그용 대표 이미지입니다. 가격은 FOB 인천 / 부산 조건, 문의 가격입니다.",
       "wa.general": "안녕하세요, K-Union Export에 한국 수출 품목 견적을 문의합니다. 품목: ... 도착항: ... 수량: ...",
       "wa.cat": "안녕하세요, K-Union Export에 문의드립니다. 문의 품목: {cat}. FOB 인천/부산 가격과 조건을 알려주세요. 도착항 및 수량: ",
-      "mail.subject": "수출 문의 — K-Union Export"
+      "mail.subject": "수출 문의 — K-Union Export",
+      "nav.quote": "견적",
+      "nav.markets": "시장",
+      "quote.eyebrow": "간편 견적 요청",
+      "quote.title": "10초 만에 견적 요청하기",
+      "quote.lead": "카테고리, 도착 국가, 예산을 선택하면 선택한 언어로 준비된 메시지와 함께 WhatsApp이 열립니다. 보내기 전에 자유롭게 수정할 수 있습니다.",
+      "quote.cat_label": "카테고리",
+      "quote.dest_label": "도착 국가",
+      "quote.dest_ph": "도착 국가 선택",
+      "quote.budget_label": "예산 / 연식 (선택)",
+      "quote.budget_ph": "예: 2022 Santa Fe 디젤, 예산 $15,000",
+      "quote.preview_label": "메시지 미리보기",
+      "quote.btn": "이 메시지로 WhatsApp 열기",
+      "quote.note": "WhatsApp에서 보내기를 누르기 전에는 아무것도 전송되지 않습니다. 인천에서 답변드립니다 (KST).",
+      "quote.msg": "안녕하세요, K-Union Export입니다. 견적을 요청드립니다.\n카테고리: {cat}\n도착 국가: {dest}\n예산 / 연식: {budget}\n(k-union-export.github.io에서 작성)",
+      "quote.msg_none": "아직 미정",
+      "mk.eyebrow": "국가별 가이드",
+      "mk.title": "10개 시장 핵심 규칙",
+      "mk.lead": "주요 수출 대상국의 핵심만 간단하고 정직하게 정리했습니다. 규정은 바뀌므로, 정확한 관세·세금·연식·배출 기준은 구매 전에 반드시 현지 관세사에게 확인하세요.",
+      "mk.fit_label": "한국에서 추천 차종",
+      "mk.confirm": "구매 전 정확한 관세는 현지 관세사에게 확인하세요.",
+      "mk.other.name": "기타 국가",
+      "mk.ge.name": "조지아",
+      "mk.ge.r1": "수입 연령 제한은 없지만 2024년부터 등록에 Euro-5가 필요하며, 오래된 차량은 위험합니다.",
+      "mk.ge.r2": "소비세 6년 이하 1.5 라리/cc, 6년 초과 4.5 라리/cc, 승용차(8703) 부가세 면제, 좌핸들만 가능.",
+      "mk.ge.fit": "Palisade 2021–22 2.2 디젤, Carnival, Santa Fe 하이브리드 — 포티 / 바투미항.",
+      "mk.az.name": "아제르바이잔",
+      "mk.az.r1": "중고차 수입은 10년 이하만 가능, Euro-4 이상, 좌핸들만 가능.",
+      "mk.az.r2": "관세 $0.7–1.2/cc(중고) + 부가세 18% + 배기량 소비세, EV는 3년 이하 관세 0%·부가세 18%.",
+      "mk.az.fit": "Carnival·Palisade 2.2 디젤, Sorento 1.6 하이브리드 — 포티 → 바쿠 경유.",
+      "mk.kg.name": "키르기스스탄",
+      "mk.kg.r1": "좌핸들만 가능하며 법정 연령 제한은 없지만, 실제 기준은 관세사에게 확인하세요.",
+      "mk.kg.r2": "GTD 통관: 관세 20% + 부가세 12% + 수수료 약 0.4%, EV는 2027년 관세 15%·쿼터 없음.",
+      "mk.kg.fit": "Carnival 2022–23, Tucson·Sportage 2023 — 인천 → 비슈케크.",
+      "mk.tj.name": "타지키스탄",
+      "mk.tj.r1": "2027년 6월 17일경부터 10년 초과 차량 수입 금지 (정부령 제801호).",
+      "mk.tj.r2": "5년 초과 차량은 폐차처리비 2배(제802호, 2027년 1월 17일경 시행), 관세 10% + 소비세 14% + 부가세 13%, Euro-4 이상.",
+      "mk.tj.fit": "가장 안전한 연식은 2022년 하반기 이후 — Sorento, Santa Fe, Tucson.",
+      "mk.al.name": "알바니아",
+      "mk.al.r1": "연령 제한 없음, 중고차는 Euro 4 이상, 좌핸들만 가능.",
+      "mk.al.r2": "관세 0%, 소비세 없음, 2027년 1월 1일부터 부가세 21% — 중고 EV도 21% 동일 적용(면제 없음).",
+      "mk.al.fit": "2018–2020 디젤 Tucson·Santa Fe·Sportage, LPG Sonata·K5 — 두러스항 (Ro-Ro 약 30–35일).",
+      "mk.kz.name": "카자흐스탄",
+      "mk.kz.r1": "개인 수입: 5년 이하 + Euro-5 이상 (2026년 12월 30일부터).",
+      "mk.kz.r2": "3년 이하 단일세율 48–54% 또는 3–5년 €1.5–3.6/cc + 2027년 폐차처리비 1–2L 821,275텡게.",
+      "mk.kz.fit": "Carnival 2023–24, Sonata·K5 2024, Tucson·Sportage 2024 — 철도 또는 포티 → 알마티 (약 40–60일).",
+      "mk.uz.name": "우즈베키스탄",
+      "mk.uz.r1": "엄격한 연령 금지는 없지만 3년 초과 차량은 가장 비싼 관세 구간에 들어갑니다.",
+      "mk.uz.r2": "EV 관세 0%, 하이브리드 1년 이하 15%, 가솔린·디젤 15–40% + cc당 관세, 부가세 12%와 폐차처리비.",
+      "mk.uz.fit": "EV·하이브리드 중심 — Ioniq 5·EV6 3년 이하, Sorento·Santa Fe 1.6 하이브리드 2024+, Carnival 디젤.",
+      "mk.gh.name": "가나",
+      "mk.gh.r1": "좌핸들만 가능, 주요 항구는 테마항, 인천에서 Ro-Ro로 약 40–50일.",
+      "mk.gh.r2": "관세와 세금은 배기량과 연식에 따라 다르므로 구매 전 관세사에게 서면 계산서를 요청하세요.",
+      "mk.gh.fit": "Santa Fe 2022, Elantra 2017–2020 가솔린 — LPG 없음.",
+      "mk.sa.name": "사우디아라비아",
+      "mk.sa.r1": "모델 연식 5년 이내(2027년 기준 2022년 이상), 좌핸들만 가능.",
+      "mk.sa.r2": "관세 5% + 부가세 15% ≈ CIF의 20.75%, 소비세·폐차처리비 없음, 사고·침수·화재 및 과거 택시·렌터카 차량 불가.",
+      "mk.sa.fit": "Santa Fe 2022–23 가솔린, Sonata, Tucson, Sportage — 담맘 / 제다항 (약 20–35일).",
+      "mk.cl.name": "칠레 (ZOFRI)",
+      "mk.cl.r1": "칠레 본토는 중고차 수입 불가 — 이키케 ZOFRI 자유무역지대 또는 재수출만 가능.",
+      "mk.cl.r2": "ZOFRI 내에서는 관세·부가세가 유예되며, 볼리비아·파라과이·페루 재수출 중심입니다.",
+      "mk.cl.fit": "ZOFRI 재수출용 Palisade, Santa Fe, Sorento 디젤.",
+      "inv.eyebrow": "투명한 견적",
+      "inv.title": "인보이스 구조 예시",
+      "inv.lead": "모든 서면 견적은 같은 항목별 구조로 보내드립니다. 무엇에 얼마를 지불하는지 그대로 보입니다.",
+      "inv.badge": "구조 예시일 뿐 — 고정 가격은 없으며, 모든 견적은 차량별 실제 서면 오퍼입니다",
+      "inv.1.t": "차량 원가 (한국)",
+      "inv.1.d": "선택하신 차량의 한국 가격을 해당 VIN 기준으로 서면 확인합니다.",
+      "inv.2.t": "검수 및 이력 조회",
+      "inv.2.d": "VIN·주행거리 확인, 도막 두께 측정, CarHistory 리포트, 사진 및 영상.",
+      "inv.3.t": "인천 내륙 운송",
+      "inv.3.d": "판매처에서 인천 또는 부산항·컨테이너 장치장까지 운송.",
+      "inv.4.t": "말소 및 수출 서류",
+      "inv.4.d": "말소증명서, 수출신고필증, 인보이스, 패킹리스트.",
+      "inv.5.t": "해상 운임 / Ro-Ro",
+      "inv.5.d": "차량별 Ro-Ro 또는 컨테이너 분담 운임 — 포워더의 서면 요율 기준.",
+      "inv.6.t": "수입 관세·세금 (구매자 국가)",
+      "inv.6.d": "관세, 부가세, 소비세, 폐차처리비는 구매자 국가에서 관세사를 통해 별도로 부과·납부되며, 저희 가격에 숨기지 않습니다.",
+      "inv.tag_quoted": "서면 견적",
+      "inv.tag_buyer": "구매자 부담",
+      "inv.note": "여기에 고정 금액은 없습니다. 각 항목은 선택하신 차량 기준으로 산정되어 결제 전 프로포마 인보이스에 확정됩니다.",
+      "proof.eyebrow": "검수 증빙",
+      "proof.title": "7가지 검수·서류 체크",
+      "proof.lead": "모든 오퍼에는 결제 전 아래 7가지 증빙이 서면으로 포함됩니다:",
+      "proof.1.t": "VIN 조회",
+      "proof.1.d": "해당 VIN의 차대번호, 도난·수입 이력 확인.",
+      "proof.2.t": "주행거리 사진",
+      "proof.2.d": "계기판 표시를 리포트와 영상으로 확인.",
+      "proof.3.t": "도막 두께 측정",
+      "proof.3.d": "모든 패널을 측정해 재도장 여부 확인.",
+      "proof.4.t": "CarHistory 리포트",
+      "proof.4.d": "사고·보험·소유 이력 (확인 가능한 범위).",
+      "proof.5.t": "말소증명서",
+      "proof.5.d": "한국 차량 말소 증명서.",
+      "proof.6.t": "수출 서류",
+      "proof.6.d": "수출신고필증, 인보이스, 패킹리스트를 관세사용으로 준비.",
+      "proof.7.t": "컨테이너 / Ro-Ro 씰 사진",
+      "proof.7.d": "선적 시 씰 번호를 촬영해 발송합니다.",
+      "proof.sla_badge": "답변 시간 안내",
+      "proof.sla_title": "업무 시간 내 60분",
+      "proof.sla_desc": "월–토 09:00–20:00 KST(UTC+9)에는 모든 WhatsApp 메시지에 60분 이내로 답변드리기 위해 노력합니다. 업무 시간 외 메시지는 다음 날 아침 가장 먼저 답변드립니다.",
+      "proof.sla_note": "인천에서 답변드립니다 — 한국 시간 기준입니다.",
+      "dl.title": "공식 회사 프로필 (PDF)",
+      "dl.desc": "4개 언어로 된 2페이지 회사 프로필 — 회사 정보, 수출 절차, 6개 제품군. 팀이나 관세사에게 전달하기 좋습니다."
     },
 
     es: {
@@ -1356,7 +2009,110 @@ ul{margin:0;padding:0;list-style:none}
       "footer.note": "Las imágenes son representativas de catálogo. Precios FOB Incheon / Busan, bajo consulta.",
       "wa.general": "Hola K-Union Export, quisiera una cotización de productos de exportación coreanos. Producto: ... Puerto de destino: ... Cantidad: ...",
       "wa.cat": "Hola K-Union Export, me interesa: {cat}. Por favor envíen precio y detalles (FOB Incheon / Busan). Puerto de destino y cantidad: ",
-      "mail.subject": "Consulta de exportación — K-Union Export"
+      "mail.subject": "Consulta de exportación — K-Union Export",
+      "nav.quote": "Cotización",
+      "nav.markets": "Mercados",
+      "quote.eyebrow": "Cotización rápida",
+      "quote.title": "Solicite una cotización en 10 segundos",
+      "quote.lead": "Elija una categoría, su destino y, si quiere, un presupuesto. WhatsApp se abre con un mensaje listo en su idioma — puede editarlo antes de enviarlo.",
+      "quote.cat_label": "Categoría",
+      "quote.dest_label": "Destino",
+      "quote.dest_ph": "Seleccione destino",
+      "quote.budget_label": "Presupuesto / año del modelo (opcional)",
+      "quote.budget_ph": "ej.: Santa Fe 2022 diésel, presupuesto $15,000",
+      "quote.preview_label": "Vista previa del mensaje",
+      "quote.btn": "Abrir WhatsApp con este mensaje",
+      "quote.note": "No se envía nada hasta que pulse enviar en WhatsApp. Respondemos desde Incheon, Corea (KST).",
+      "quote.msg": "¡Hola K-Union Export! Quisiera una cotización.\nCategoría: {cat}\nDestino: {dest}\nPresupuesto / año: {budget}\nEnviado desde k-union-export.github.io",
+      "quote.msg_none": "por definir",
+      "mk.eyebrow": "Guías por destino",
+      "mk.title": "Reglas rápidas de 10 mercados",
+      "mk.lead": "Puntos breves y honestos de los destinos a los que más enviamos. Las normas cambian — confirme siempre los aranceles, impuestos y límites de antigüedad o emisiones exactos con su agente de aduanas antes de comprar.",
+      "mk.fit_label": "Mejor opción desde Corea",
+      "mk.confirm": "Confirme los aranceles exactos con su agente de aduanas antes de comprar.",
+      "mk.other.name": "Otro destino",
+      "mk.ge.name": "Georgia",
+      "mk.ge.r1": "No hay prohibición estricta por antigüedad, pero desde 2024 se exige Euro-5 para matricular; los autos antiguos son riesgosos.",
+      "mk.ge.r2": "Impuesto especial 1,5 GEL/cc hasta 6 años y 4,5 GEL/cc después; sin IVA para turismos (8703); solo volante a la izquierda.",
+      "mk.ge.fit": "Palisade 2021–22 2.2 diésel, Carnival, Santa Fe híbrido — puerto Poti / Batumi.",
+      "mk.az.name": "Azerbaiyán",
+      "mk.az.r1": "Importación de usados limitada a 10 años; mínimo Euro-4; solo volante a la izquierda.",
+      "mk.az.r2": "Arancel desde $0,7–1,2/cc (usados) + IVA 18% + impuesto especial por cilindrada; EV arancel 0% hasta 3 años, IVA 18%.",
+      "mk.az.fit": "Carnival y Palisade 2.2 diésel, Sorento 1.6 híbrido — vía Poti → Bakú.",
+      "mk.kg.name": "Kirguistán",
+      "mk.kg.r1": "Solo volante a la izquierda; la ley no fija un límite de antigüedad — confirme la práctica actual con su agente.",
+      "mk.kg.r2": "Despacho comercial (GTD): arancel 20% + IVA 12% + tasa ~0,4%; EV arancel 15% en 2027, sin cuota.",
+      "mk.kg.fit": "Carnival 2022–23, Tucson y Sportage 2023 — ruta Incheon → Biskek.",
+      "mk.tj.name": "Tayikistán",
+      "mk.tj.r1": "Desde alrededor del 17 de junio de 2027 se prohíben los vehículos de más de 10 años (Decreto n.º 801).",
+      "mk.tj.r2": "La tasa de utilización se duplica para autos de más de 5 años (Decreto n.º 802, desde ~17 de enero de 2027); arancel 10% + especial 14% + IVA 13%, mínimo Euro-4.",
+      "mk.tj.fit": "Año más seguro: 2022 (segunda mitad) o más nuevo — Sorento, Santa Fe, Tucson.",
+      "mk.al.name": "Albania",
+      "mk.al.r1": "Sin límite de antigüedad; los usados deben ser Euro 4 o superior; solo volante a la izquierda.",
+      "mk.al.r2": "Arancel 0% y sin impuesto especial; IVA 21% desde el 1 de enero de 2027 — los EV usados pagan el mismo 21%, sin exención.",
+      "mk.al.fit": "Diésel Tucson / Santa Fe / Sportage 2018–2020, Sonata y K5 GLP — puerto Durrës (Ro-Ro ~30–35 días).",
+      "mk.kz.name": "Kazajistán",
+      "mk.kz.r1": "Importación privada: el auto no debe superar 5 años y debe ser Euro-5 o superior (desde el 30 de diciembre de 2026).",
+      "mk.kz.r2": "Tasa única 48–54% (hasta 3 años) o €1,5–3,6/cc (3–5 años) + tasa de utilización 821.275 KZT para 1–2 L en 2027.",
+      "mk.kz.fit": "Carnival 2023–24, Sonata / K5 2024, Tucson / Sportage 2024 — por ferrocarril o Poti → Almaty (~40–60 días).",
+      "mk.uz.name": "Uzbekistán",
+      "mk.uz.r1": "Sin prohibición estricta por antigüedad, pero los autos de más de 3 años caen en la banda arancelaria más cara.",
+      "mk.uz.r2": "EV arancel 0%; híbrido 15% hasta 1 año; gasolina/diésel 15–40% + tarifa por cc; IVA 12% y una tasa de utilización alta.",
+      "mk.uz.fit": "Enfoque en EV e híbridos — Ioniq 5 / EV6 hasta 3 años, Sorento / Santa Fe 1.6 híbrido 2024+, Carnival diésel.",
+      "mk.gh.name": "Ghana",
+      "mk.gh.r1": "Solo volante a la izquierda; puerto principal Tema, unos 40–50 días por Ro-Ro desde Incheon.",
+      "mk.gh.r2": "Aranceles e impuestos dependen de la cilindrada y la antigüedad — pida a su agente el cálculo por escrito antes de comprar.",
+      "mk.gh.fit": "Santa Fe 2022 y Elantra 2017–2020 gasolina — sin GLP.",
+      "mk.sa.name": "Arabia Saudita",
+      "mk.sa.r1": "El año modelo debe tener 5 años o menos (en 2027: 2022 o más nuevo); solo volante a la izquierda.",
+      "mk.sa.r2": "Arancel 5% + IVA 15% ≈ 20,75% del CIF; sin impuesto especial ni tasa de utilización; no se admiten autos accidentados, inundados, quemados ni ex taxi/alquiler.",
+      "mk.sa.fit": "Santa Fe 2022–23 gasolina, Sonata, Tucson, Sportage — puertos Dammam / Yeda (~20–35 días).",
+      "mk.cl.name": "Chile (ZOFRI)",
+      "mk.cl.r1": "La parte continental de Chile está cerrada a los usados — solo entran a la zona franca ZOFRI de Iquique o para reexportación.",
+      "mk.cl.r2": "Dentro de ZOFRI los aranceles e IVA quedan suspendidos; la zona sirve para reexportar a Bolivia, Paraguay y Perú.",
+      "mk.cl.fit": "Palisade, Santa Fe y Sorento diésel para reexportación ZOFRI.",
+      "inv.eyebrow": "Cotización transparente",
+      "inv.title": "Estructura de factura — ejemplo",
+      "inv.lead": "Cada cotización escrita sigue la misma estructura línea por línea, para que vea exactamente qué está pagando.",
+      "inv.badge": "Solo estructura ilustrativa — sin precios fijos; cada cotización es una oferta escrita real por unidad",
+      "inv.1.t": "Precio del vehículo en origen",
+      "inv.1.d": "El precio en Corea de la unidad exacta que eligió, confirmado por escrito para ese VIN.",
+      "inv.2.t": "Inspección e historial",
+      "inv.2.d": "Verificación de VIN y odómetro, medidor de espesor de pintura, informe CarHistory, fotos y video.",
+      "inv.3.t": "Transporte interno a Incheon",
+      "inv.3.d": "Traslado de la unidad desde el vendedor al puerto de Incheon o Busan / patio de contenedores.",
+      "inv.4.t": "Baja y documentos de exportación",
+      "inv.4.d": "말소증명서 (certificado de baja coreano), declaración de exportación, factura y lista de empaque.",
+      "inv.5.t": "Flete marítimo / Ro-Ro",
+      "inv.5.d": "Ro-Ro por unidad o parte de contenedor hasta su puerto, según la tarifa escrita del transitario.",
+      "inv.6.t": "Aranceles e impuestos de importación (país del comprador)",
+      "inv.6.d": "Arancel, IVA, impuesto especial y tasa de utilización se fijan y pagan en su país mediante su agente — en línea separada, nunca ocultos en nuestro precio.",
+      "inv.tag_quoted": "Cotizado por escrito",
+      "inv.tag_buyer": "Lado del comprador",
+      "inv.note": "Aquí no hay cifras fijas: cada línea se calcula para su unidad exacta y se fija en la factura proforma antes del pago.",
+      "proof.eyebrow": "Pruebas de inspección",
+      "proof.title": "Verificación de inspección y documentos — 7 puntos",
+      "proof.lead": "Cada oferta incluye estas siete pruebas, por escrito, antes de cualquier pago:",
+      "proof.1.t": "Verificación de VIN",
+      "proof.1.d": "Identidad, robo e historial de importación del VIN exacto.",
+      "proof.2.t": "Foto del odómetro",
+      "proof.2.d": "Lectura del tablero, mostrada en el informe y el video.",
+      "proof.3.t": "Medidor de pintura",
+      "proof.3.d": "Lecturas en cada panel, para ver repintados.",
+      "proof.4.t": "Informe CarHistory",
+      "proof.4.d": "Historial de accidentes, seguros y propietarios cuando está disponible.",
+      "proof.5.t": "말소증명서",
+      "proof.5.d": "Certificado coreano de baja del vehículo.",
+      "proof.6.t": "Documentos de exportación",
+      "proof.6.d": "Declaración de exportación, factura y lista de empaque para su agente.",
+      "proof.7.t": "Foto del sello de contenedor / Ro-Ro",
+      "proof.7.d": "Número de sello fotografiado en la carga y enviado a usted.",
+      "proof.sla_badge": "Tiempo de respuesta",
+      "proof.sla_title": "60 minutos en horario laboral",
+      "proof.sla_desc": "De lunes a sábado, 09:00–20:00 KST (UTC+9), procuramos responder a cada mensaje de WhatsApp en 60 minutos. Los mensajes fuera de ese horario se responden a primera hora de la mañana siguiente.",
+      "proof.sla_note": "Respondemos desde Incheon, Corea — tenga en cuenta la diferencia horaria.",
+      "dl.title": "Perfil oficial de la empresa (PDF)",
+      "dl.desc": "Perfil de dos páginas en cuatro idiomas — datos de la empresa, proceso de exportación y las seis líneas de producto. Ideal para enviar a su equipo o a su agente."
     }
   };
 
@@ -1387,6 +2143,7 @@ ul{margin:0;padding:0;list-style:none}
     if (SUPPORTED.indexOf(lang) === -1) lang = "en";
     var t = I18N[lang];
     if (!t) return;
+    currentLang = lang;
 
     document.documentElement.setAttribute("lang", lang);
     if (t["meta.title"]) document.title = t["meta.title"];
@@ -1406,6 +2163,12 @@ ul{margin:0;padding:0;list-style:none}
     for (var k = 0; k < nodes.length; k++) {
       var rkey = nodes[k].getAttribute("data-i18n-aria");
       if (Object.prototype.hasOwnProperty.call(t, rkey)) nodes[k].setAttribute("aria-label", t[rkey]);
+    }
+
+    nodes = document.querySelectorAll("[data-i18n-placeholder]");
+    for (var p = 0; p < nodes.length; p++) {
+      var pkey = nodes[p].getAttribute("data-i18n-placeholder");
+      if (Object.prototype.hasOwnProperty.call(t, pkey)) nodes[p].setAttribute("placeholder", t[pkey]);
     }
 
     var waLinks = document.querySelectorAll("a[data-wa]");
@@ -1434,7 +2197,35 @@ ul{margin:0;padding:0;list-style:none}
     }
 
     try { window.localStorage.setItem(STORAGE_KEY, lang); } catch (e) { /* private mode */ }
+
+    updateQuoteBuilder();
   }
+
+  // Quote builder (V2): composes a pre-filled WhatsApp message in the active language
+  var currentLang = "en";
+  var qbCategory = document.getElementById("qbCategory");
+  var qbDestination = document.getElementById("qbDestination");
+  var qbBudget = document.getElementById("qbBudget");
+  var qbPreview = document.getElementById("qbPreview");
+  var qbLink = document.getElementById("qbLink");
+  function updateQuoteBuilder() {
+    if (!qbCategory || !qbDestination || !qbPreview || !qbLink) return;
+    var t = I18N[currentLang] || I18N.en;
+    var catId = qbCategory.value || "cat1";
+    var catName = t[catId + ".title"] || catId;
+    var destId = qbDestination.value;
+    var destName = destId ? (t["mk." + destId + ".name"] || destId) : t["quote.msg_none"];
+    var budget = qbBudget ? qbBudget.value.replace(/^\s+|\s+$/g, "") : "";
+    var msg = t["quote.msg"]
+      .replace("{cat}", catName)
+      .replace("{dest}", destName)
+      .replace("{budget}", budget || t["quote.msg_none"]);
+    qbPreview.textContent = msg;
+    qbLink.setAttribute("href", WA_BASE + encodeURIComponent(msg));
+  }
+  if (qbCategory) qbCategory.addEventListener("change", updateQuoteBuilder);
+  if (qbDestination) qbDestination.addEventListener("change", updateQuoteBuilder);
+  if (qbBudget) qbBudget.addEventListener("input", updateQuoteBuilder);
 
   // Language switcher
   var langButtons = document.querySelectorAll(".lang-btn");
