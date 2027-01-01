@@ -495,6 +495,128 @@ ul{margin:0;padding:0;list-style:none}
   .mk-card{padding:18px 16px}
   .sla-card{padding:22px 20px}
 }
+
+/* ---------- V5: Verified credentials bar ---------- */
+.cred{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--navy);background:#F2F7FD;border:1px solid #D5E3F2;border-radius:999px;padding:5px 11px;text-decoration:none;line-height:1.35}
+a.cred:hover{border-color:var(--steel);background:#E6F0FB}
+.cred svg{width:13px;height:13px;flex-shrink:0;color:var(--steel)}
+.cred-approved{background:#EAF7EF;border-color:#BEE3CC;color:#14612F}
+.cred-approved svg{color:#1A7F3C}
+.cred-review{background:#FFF7E8;border-color:#F0D9A8;color:#7A4A00}
+.cred-review svg{color:#B26B00}
+.footer-creds{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:18px 24px 0}
+.footer-creds .cred{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.15);color:#DCEBFF}
+.footer-creds a.cred:hover{background:rgba(255,255,255,.13);border-color:rgba(255,255,255,.35)}
+.footer-creds .cred-approved{background:rgba(31,168,85,.16);border-color:rgba(31,168,85,.45);color:#9BE7B8}
+.footer-creds .cred-review{background:rgba(245,165,36,.13);border-color:rgba(245,165,36,.42);color:#FFD58A}
+.footer-creds .cred svg{color:currentColor}
+
+/* ---------- V5: Showcase quick filters ---------- */
+.sh-filter{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:-8px 0 22px}
+.filter-pill{appearance:none;font:inherit;font-size:12.5px;font-weight:800;letter-spacing:.02em;color:#DCEBFF;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:8px 14px;line-height:1;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.filter-pill:hover{background:rgba(255,255,255,.12);color:#fff}
+.filter-pill.active{background:var(--amber);border-color:var(--amber);color:#08182E}
+.filter-pill:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.filter-status{font-size:12px;font-weight:600;color:rgba(220,235,250,.72);margin-left:4px}
+.g63-card[hidden]{display:none}
+.g63-listings.is-filtered{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch}
+.g63-listings.is-filtered>.g63-card,.g63-listings.is-filtered>.g63-card:nth-child(4){flex:1 1 320px;max-width:calc((100% - 36px)/3);grid-column:auto}
+
+/* ---------- V5: Quote destination guide ---------- */
+.qb-guide{background:#F2F7FD;border:1px solid #D5E3F2;border-radius:14px;padding:13px 15px}
+.qb-guide[hidden]{display:none}
+.qb-guide-head{display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#0D5E9E;margin-bottom:6px}
+.qb-guide-head svg{width:15px;height:15px;flex-shrink:0}
+.qb-guide-head strong{color:var(--navy);letter-spacing:0;text-transform:none;font-size:13px;font-weight:800}
+.qb-guide-row{display:grid;grid-template-columns:108px 1fr;gap:10px;padding:6px 0;border-top:1px dashed #CBDCEC;font-size:12.3px;line-height:1.45}
+.qb-guide-row:first-child{border-top:0}
+.qb-guide-k{font-weight:800;color:#0D5E9E;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;padding-top:2px}
+.qb-guide-v{color:#2A3E55}
+.qb-disc{display:flex;gap:9px;align-items:flex-start;margin-top:16px;font-size:12.3px;line-height:1.5;color:#44586F;background:#FFF7E8;border:1px solid #F0D9A8;border-left:4px solid var(--amber);border-radius:12px;padding:11px 15px}
+.qb-disc svg{width:15px;height:15px;flex-shrink:0;margin-top:2px;color:var(--amber-dark)}
+
+/* ---------- V5: Sticky mobile conversion bar (<= 900px) ---------- */
+.mobile-bar{display:none}
+@media (max-width:1024px){
+  .g63-listings.is-filtered>.g63-card,.g63-listings.is-filtered>.g63-card:nth-child(4){flex-basis:100%;max-width:100%}
+}
+@media (max-width:900px){
+  .mobile-bar{display:flex;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:85;padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px));background:rgba(7,22,43,.97);border-top:1px solid rgba(255,255,255,.14);box-shadow:0 -10px 26px rgba(3,11,23,.35);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  body{padding-bottom:66px}
+  .wa-float{display:none}
+  .lightbox-open .mobile-bar,.menu-open .mobile-bar{display:none}
+  body.lightbox-open,body.menu-open{padding-bottom:0}
+  .mb-btn{flex:1 1 0;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:8px 8px;border-radius:12px;font-size:12.6px;font-weight:800;line-height:1.15;text-decoration:none;text-align:center;white-space:nowrap}
+  .mb-btn svg{width:17px;height:17px;flex-shrink:0}
+  .mb-wa{background:var(--wa);color:#fff;flex:1.4 1 0}
+  .mb-quote{background:var(--amber);color:#08182E}
+}
+@media (max-width:720px){
+  .qb-guide-row{grid-template-columns:1fr;gap:1px}
+}
+@media (max-width:350px){
+  .mb-btn{font-size:11px;gap:4px;padding:8px 6px}
+}
+
+/* ---------- V5b: Official Verification Center (#verify) ---------- */
+.verify .section-head.vc-head{margin-bottom:34px}
+.verify .vc-head .lead{color:rgba(230,240,255,.84);font-size:1.03rem;max-width:780px}
+.hero-verify-wrap{margin-top:16px}
+.hero-verify{display:inline-flex;align-items:center;gap:8px;max-width:100%;font-size:12px;font-weight:700;color:#FFE2AE;background:rgba(245,165,36,.10);border:1px solid rgba(245,165,36,.45);border-radius:14px;padding:7px 14px;text-decoration:none;line-height:1.4;transition:background .15s,border-color .15s}
+.hero-verify:hover{background:rgba(245,165,36,.2);border-color:rgba(245,165,36,.78)}
+.hero-verify svg{width:15px;height:15px;flex-shrink:0;color:var(--amber)}
+.vc-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;align-items:stretch}
+.vc-card{grid-column:span 2;display:flex;flex-direction:column;gap:8px;min-width:0;background:linear-gradient(180deg,rgba(245,165,36,.09),rgba(255,255,255,.035));border:1px solid rgba(245,165,36,.32);border-radius:18px;padding:20px 20px 18px;box-shadow:0 18px 40px rgba(2,10,22,.28)}
+.vc-card:nth-child(4){grid-column:2/span 2}
+.vc-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:4px}
+.vc-shield{width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,#F7C568,#D98E12);color:#08182E;box-shadow:0 8px 20px rgba(245,165,36,.3);flex-shrink:0}
+.vc-shield svg{width:24px;height:24px}
+.vc-status{display:inline-flex;align-items:center;justify-content:center;font-size:9.8px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;border-radius:999px;padding:5px 10px;line-height:1.25;text-align:center}
+.vc-st-active{background:rgba(31,168,85,.2);border:1px solid rgba(88,214,141,.6);color:#A9EFC3}
+.vc-st-approved{background:rgba(31,168,85,.26);border:1px solid rgba(88,214,141,.78);color:#C3F5D5}
+.vc-st-pending{background:rgba(245,165,36,.14);border:1px solid rgba(245,165,36,.55);color:#FFD58A}
+.vc-card h3{color:#fff;font-size:1.02rem;line-height:1.28;margin:0}
+.vc-sub{font-size:12.8px;font-weight:600;color:rgba(235,243,255,.92);line-height:1.45}
+.vc-ids{font-size:12px;color:rgba(200,220,244,.8);line-height:1.45;font-variant-numeric:tabular-nums}
+.vc-links{margin-top:auto;padding-top:10px;display:flex;flex-wrap:wrap;gap:8px}
+.vc-link{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:800;color:#08182E;background:linear-gradient(160deg,#F7C568,#F5A524);text-decoration:none;padding:6px 11px;border-radius:8px;line-height:1.25}
+.vc-link:hover{filter:brightness(1.07)}
+.vc-link-ghost{background:rgba(255,255,255,.08);color:#EAF2FC;border:1px solid rgba(255,255,255,.24)}
+.vc-link-ghost:hover{background:rgba(255,255,255,.15);filter:none}
+.vc-guide{margin-top:24px;background:linear-gradient(135deg,rgba(245,165,36,.12),rgba(255,255,255,.04));border:1px solid rgba(245,165,36,.4);border-radius:20px;padding:24px 26px;box-shadow:0 20px 44px rgba(2,10,22,.24)}
+.vc-guide-title{color:#fff;font-size:1.22rem;margin-bottom:16px;display:flex;align-items:center;gap:10px;line-height:1.25}
+.vc-guide-title svg{width:20px;height:20px;color:var(--amber);flex-shrink:0}
+.vc-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.vc-step{background:rgba(7,22,43,.4);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:16px 16px 15px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.vc-stepnum{width:28px;height:28px;border-radius:9px;background:var(--amber);color:#08182E;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.vc-step h4{color:#fff;font-size:14px;line-height:1.3;margin:0}
+.vc-step p{font-size:12.6px;color:rgba(220,235,250,.86);line-height:1.5}
+.vc-copyrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:auto;padding-top:8px}
+.vc-copyrow code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13.5px;font-weight:800;color:#FFE2AE;background:rgba(255,255,255,.07);border:1px dashed rgba(245,165,36,.5);border-radius:8px;padding:7px 11px;letter-spacing:.02em}
+.vc-copy{appearance:none;display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:12px;font-weight:800;color:#08182E;background:var(--amber);border:0;border-radius:8px;padding:8px 12px;cursor:pointer;line-height:1}
+.vc-copy:hover{background:#FFB63B}
+.vc-copy svg{width:14px;height:14px}
+.vc-step-links{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:auto;padding-top:8px}
+.vc-outlink{display:inline-flex;align-items:center;font-size:12px;font-weight:800;color:#FFE2AE;text-decoration:none;border:1px solid rgba(245,165,36,.5);border-radius:8px;padding:7px 10px;background:rgba(245,165,36,.1);line-height:1.2}
+.vc-outlink:hover{background:rgba(245,165,36,.2)}
+.vc-step .vc-wa{padding:9px 12px;font-size:12px;border-radius:9px}
+.vc-acct{margin-top:auto;padding-top:8px;font-size:12.3px;color:rgba(220,235,250,.86)}
+.vc-acct strong{color:#FFE2AE}
+.verify-grid.vc-beforepay{margin-top:52px;padding-top:44px;border-top:1px solid rgba(255,255,255,.12)}
+.vc-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(16px);opacity:0;pointer-events:none;background:#0B1F3A;border:1px solid rgba(245,165,36,.65);color:#fff;font-size:13px;font-weight:700;padding:10px 18px;border-radius:999px;box-shadow:0 14px 34px rgba(0,0,0,.4);transition:opacity .2s,transform .2s;z-index:400;max-width:90vw;text-align:center}
+.vc-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+@media (max-width:1024px){
+  .vc-grid{grid-template-columns:1fr}
+  .vc-card,.vc-card:nth-child(4){grid-column:auto}
+  .vc-steps{grid-template-columns:1fr}
+}
+@media (max-width:900px){
+  .vc-toast{bottom:82px}
+}
+@media (max-width:560px){
+  .vc-guide{padding:20px 16px}
+  .vc-card{padding:18px 16px}
+}
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important;animation:none!important}
   html{scroll-behavior:auto}
@@ -520,7 +642,7 @@ ul{margin:0;padding:0;list-style:none}
       <a href="#quote" data-i18n="nav.quote">Quote</a>
       <a href="#markets" data-i18n="nav.markets">Markets</a>
       <a href="#process" data-i18n="nav.process">How it works</a>
-      <a href="#verify" data-i18n="nav.verify">Before you pay</a>
+      <a href="#verify" data-i18n="nav.verify">Verify us</a>
       <a href="#terms" data-i18n="nav.terms">Terms</a>
       <a href="#faq" data-i18n="nav.faq">FAQ</a>
       <a href="#contact" data-i18n="nav.contact">Contact</a>
@@ -548,7 +670,7 @@ ul{margin:0;padding:0;list-style:none}
     <a class="mnav-link" href="#quote" data-i18n="nav.quote">Quote</a>
     <a class="mnav-link" href="#markets" data-i18n="nav.markets">Markets</a>
     <a class="mnav-link" href="#process" data-i18n="nav.process">How it works</a>
-    <a class="mnav-link" href="#verify" data-i18n="nav.verify">Before you pay</a>
+    <a class="mnav-link" href="#verify" data-i18n="nav.verify">Verify us</a>
     <a class="mnav-link" href="#terms" data-i18n="nav.terms">Terms</a>
     <a class="mnav-link" href="#faq" data-i18n="nav.faq">FAQ</a>
     <a class="mnav-link" href="#contact" data-i18n="nav.contact">Contact</a>
@@ -586,6 +708,12 @@ ul{margin:0;padding:0;list-style:none}
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="hero.chip2">Price on request</span></li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span data-i18n="hero.chip3">Inspection before payment</span></li>
       </ul>
+      <div class="hero-verify-wrap">
+        <a class="hero-verify" href="#verify">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.6l7.6 3.2v6.1c0 4.6-3.1 8-7.6 9.6-4.5-1.6-7.6-5-7.6-9.6V5.8z"/><path d="M8.7 12.1l2.3 2.3 4.3-4.6"/></svg>
+          <span data-i18n="hero.verify">Verified Corp. · Reg. 848-86-02710 · EC21 Approved · KOTRA buyKOREA · Verify all 5 →</span>
+        </a>
+      </div>
     </div>
 
     <aside class="fact-card">
@@ -739,9 +867,18 @@ ul{margin:0;padding:0;list-style:none}
       <p class="lead" data-i18n="showcase.lead">Five listings from Korea — a 2026 Mercedes-AMG G63 MANUFAKTUR, a Brand-New Mercedes-AMG G63, a Brand-New Lexus LX 700h (7-Seater Hybrid), a Brand-New BMW 740i M Sport and a Brand-New 2026 BMW X5 xDrive40i M Sport. Tap any photo to view it larger.</p>
     </div>
 
+    <div class="sh-filter" id="shFilter" role="group" aria-label="Filter the showcase" data-i18n-aria="filter.aria">
+      <button class="filter-pill active" type="button" data-filter="all" aria-pressed="true" data-i18n="filter.all">All (5)</button>
+      <button class="filter-pill" type="button" data-filter="amg" aria-pressed="false" data-i18n="filter.amg">Mercedes-AMG</button>
+      <button class="filter-pill" type="button" data-filter="lexus" aria-pressed="false" data-i18n="filter.lexus">Lexus</button>
+      <button class="filter-pill" type="button" data-filter="bmw" aria-pressed="false" data-i18n="filter.bmw">BMW</button>
+      <button class="filter-pill" type="button" data-filter="vat" aria-pressed="false" data-i18n="filter.vat">VAT Included</button>
+      <span class="filter-status" id="filterStatus" role="status" aria-live="polite"></span>
+    </div>
+
     <div class="g63-listings">
       <!-- Card 1: 2026 MANUFAKTUR -->
-      <article class="g63-card" id="g63-manufaktur">
+      <article class="g63-card" id="g63-manufaktur" data-tags="amg">
         <div class="g63-spec">
           <div class="g63-spec-main">
             <p class="g63-spec-kicker" data-i18n="showcase.spec_kicker">Export offer from Korea</p>
@@ -803,7 +940,7 @@ ul{margin:0;padding:0;list-style:none}
       </article>
 
       <!-- Card 2: Brand-New G63 -->
-      <article class="g63-card" id="g63-brand-new">
+      <article class="g63-card" id="g63-brand-new" data-tags="amg">
         <div class="g63-spec">
           <div class="g63-spec-main">
             <p class="g63-spec-kicker" data-i18n="showcase.bn.kicker">Brand-new allocation from Korea</p>
@@ -866,7 +1003,7 @@ ul{margin:0;padding:0;list-style:none}
         </div>
       </article>
       <!-- Card 3: Brand-New Lexus LX 700h -->
-      <article class="g63-card" id="lx700h">
+      <article class="g63-card" id="lx700h" data-tags="lexus vat">
         <div class="g63-spec">
           <div class="g63-spec-main">
             <p class="g63-spec-kicker" data-i18n="showcase.lx.kicker">Brand-new hybrid SUV from Korea</p>
@@ -930,7 +1067,7 @@ ul{margin:0;padding:0;list-style:none}
       </article>
 
       <!-- Card 4: Brand-New BMW 740i M Sport -->
-      <article class="g63-card" id="bmw740i">
+      <article class="g63-card" id="bmw740i" data-tags="bmw">
         <div class="g63-spec">
           <div class="g63-spec-main">
             <p class="g63-spec-kicker" data-i18n="showcase.bmw.kicker">Brand-new flagship sedan from Korea</p>
@@ -995,7 +1132,7 @@ ul{margin:0;padding:0;list-style:none}
       </article>
 
       <!-- Card 5: Brand-New 2026 BMW X5 xDrive40i M Sport -->
-      <article class="g63-card" id="bmw-x5">
+      <article class="g63-card" id="bmw-x5" data-tags="bmw">
         <div class="g63-spec">
           <div class="g63-spec-main">
             <p class="g63-spec-kicker" data-i18n="showcase.x5.kicker">Brand-new luxury SUV from Korea</p>
@@ -1118,8 +1255,13 @@ ul{margin:0;padding:0;list-style:none}
             <option value="gh" data-i18n="mk.gh.name">GH</option>
             <option value="sa" data-i18n="mk.sa.name">SA</option>
             <option value="cl" data-i18n="mk.cl.name">CL</option>
+            <option value="do" data-i18n="mk.do.name">DO</option>
             <option value="other" data-i18n="mk.other.name">Other destination</option>
           </select>
+        </div>
+        <div class="qb-guide" id="qbGuide" hidden>
+          <p class="qb-guide-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.01"/></svg><span data-i18n="quote.guide_title">2027 destination guide</span> · <strong id="qbGuideName"></strong></p>
+          <div id="qbGuideRows"></div>
         </div>
         <div class="qb-field full">
           <label class="qb-label" for="qbBudget" data-i18n="quote.budget_label">Budget / model year (optional)</label>
@@ -1141,6 +1283,10 @@ ul{margin:0;padding:0;list-style:none}
         </p>
       </div>
     </div>
+    <p class="qb-disc">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 16H3z"/><path d="M12 10v4"/><path d="M12 17v.01"/></svg>
+      <span data-i18n="quote.disclaimer">Indicative 2026–2027 estimates — final freight, duty &amp; unit availability confirmed in writing before payment.</span>
+    </p>
   </div>
 </section>
 
@@ -1179,7 +1325,103 @@ ul{margin:0;padding:0;list-style:none}
 
 <!-- ================= VERIFY ================= -->
 <section class="section verify" id="verify">
-  <div class="wrap verify-grid">
+  <div class="wrap">
+    <div class="section-head vc-head">
+      <p class="eyebrow" data-i18n="vc.eyebrow">Official verification center</p>
+      <h2 data-i18n="vc.title">Verify who you are dealing with — in 30 seconds</h2>
+      <p class="lead" data-i18n="vc.lead">Our company is registered in Korea and present on public B2B platforms. Check every number below yourself before you send anything.</p>
+    </div>
+
+    <div class="vc-grid">
+      <article class="vc-card">
+        <div class="vc-top">
+          <span class="vc-shield"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.6l7.6 3.2v6.1c0 4.6-3.1 8-7.6 9.6-4.5-1.6-7.6-5-7.6-9.6V5.8z"/><path d="M8.7 12.1l2.3 2.3 4.3-4.6"/></svg></span>
+          <span class="vc-status vc-st-active" data-i18n="vc.status_active">ACTIVE</span>
+        </div>
+        <h3 data-i18n="vc.k1.name">Korean Business Registry (NTS / 국세청)</h3>
+        <p class="vc-sub" data-i18n="vc.k1.sub">Union Motors Group Co., Ltd. · (주)유니온모터스그룹</p>
+        <p class="vc-ids" data-i18n="vc.k1.ids">Biz Reg 848-86-02710 · Corp Reg 120111-1261966 · Est. 2022-09-23</p>
+        <div class="vc-links"><a class="vc-link" href="https://www.hometax.go.kr/" target="_blank" rel="noopener">hometax.go.kr ↗</a></div>
+      </article>
+      <article class="vc-card">
+        <div class="vc-top">
+          <span class="vc-shield"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.6l7.6 3.2v6.1c0 4.6-3.1 8-7.6 9.6-4.5-1.6-7.6-5-7.6-9.6V5.8z"/><path d="M8.7 12.1l2.3 2.3 4.3-4.6"/></svg></span>
+          <span class="vc-status vc-st-active" data-i18n="vc.status_seller">REGISTERED SELLER</span>
+        </div>
+        <h3 data-i18n="vc.k2.name">KOTRA buyKOREA</h3>
+        <p class="vc-sub" data-i18n="vc.k2.sub">Korea Trade-Investment Promotion Agency — official B2B marketplace</p>
+        <p class="vc-ids" data-i18n="vc.k2.ids">Seller account: koreaauto1 · product listings in review</p>
+        <div class="vc-links"><a class="vc-link" href="https://buykorea.org/" target="_blank" rel="noopener">buykorea.org ↗</a></div>
+      </article>
+      <article class="vc-card">
+        <div class="vc-top">
+          <span class="vc-shield"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.6l7.6 3.2v6.1c0 4.6-3.1 8-7.6 9.6-4.5-1.6-7.6-5-7.6-9.6V5.8z"/><path d="M8.7 12.1l2.3 2.3 4.3-4.6"/></svg></span>
+          <span class="vc-status vc-st-approved" data-i18n="vc.status_approved">APPROVED · 2027-01-01</span>
+        </div>
+        <h3 data-i18n="vc.k3.name">EC21 Global B2B Marketplace</h3>
+        <p class="vc-sub" data-i18n="vc.k3.sub">Approved company profile — koreaauto01 · Korea · Trading Company · Seller</p>
+        <p class="vc-ids" data-i18n="vc.k3.ids">Profile approved 2027-01-01</p>
+        <div class="vc-links"><a class="vc-link" href="https://www.ec21.com/" target="_blank" rel="noopener">ec21.com ↗</a><a class="vc-link vc-link-ghost" href="https://koreaauto01.en.ec21.com/" target="_blank" rel="noopener" data-i18n="vc.link_profile">Company profile ↗</a></div>
+      </article>
+      <article class="vc-card">
+        <div class="vc-top">
+          <span class="vc-shield"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.6l7.6 3.2v6.1c0 4.6-3.1 8-7.6 9.6-4.5-1.6-7.6-5-7.6-9.6V5.8z"/><path d="M8.7 12.1l2.3 2.3 4.3-4.6"/></svg></span>
+          <span class="vc-status vc-st-pending" data-i18n="vc.status_moderation">LISTED · UNDER MODERATION</span>
+        </div>
+        <h3 data-i18n="vc.k4.name">Kompass Global Directory</h3>
+        <p class="vc-sub" data-i18n="vc.k4.sub">Company listing — Union Motors Group Co., Ltd.</p>
+        <p class="vc-ids" data-i18n="vc.k4.ids">Company ID KR164625</p>
+        <div class="vc-links"><a class="vc-link" href="https://www.kompass.com/" target="_blank" rel="noopener">kompass.com ↗</a><a class="vc-link vc-link-ghost" href="https://kr.kompass.com/c/union-motors-group-co-ltd/kr164625/" target="_blank" rel="noopener" data-i18n="vc.link_profile">Company profile ↗</a></div>
+      </article>
+      <article class="vc-card">
+        <div class="vc-top">
+          <span class="vc-shield"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.6l7.6 3.2v6.1c0 4.6-3.1 8-7.6 9.6-4.5-1.6-7.6-5-7.6-9.6V5.8z"/><path d="M8.7 12.1l2.3 2.3 4.3-4.6"/></svg></span>
+          <span class="vc-status vc-st-pending" data-i18n="vc.status_review">SUBMITTED · IN REVIEW</span>
+        </div>
+        <h3 data-i18n="vc.k5.name">UNGM — United Nations Global Marketplace</h3>
+        <p class="vc-sub" data-i18n="vc.k5.sub">UN vendor registration — Union Motors Group Co., Ltd.</p>
+        <p class="vc-ids" data-i18n="vc.k5.ids">Registration ID #1330224</p>
+        <div class="vc-links"><a class="vc-link" href="https://www.ungm.org/" target="_blank" rel="noopener">ungm.org ↗</a></div>
+      </article>
+    </div>
+
+    <div class="vc-guide">
+      <h3 class="vc-guide-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.6l7.6 3.2v6.1c0 4.6-3.1 8-7.6 9.6-4.5-1.6-7.6-5-7.6-9.6V5.8z"/><path d="M8.7 12.1l2.3 2.3 4.3-4.6"/></svg><span data-i18n="vc.g.title">Verify us in 30 seconds</span></h3>
+      <div class="vc-steps">
+        <div class="vc-step">
+          <span class="vc-stepnum">1</span>
+          <h4 data-i18n="vc.g.step1.t">Copy our Business Reg. No.</h4>
+          <p data-i18n="vc.g.step1.d">Copy 848-86-02710 and check it on the Korean National Tax Service (NTS) Hometax portal.</p>
+          <div class="vc-copyrow">
+            <code id="vcRegNo">848-86-02710</code>
+            <button class="vc-copy" type="button" id="vcCopyBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 012-2h10"/></svg>
+              <span data-i18n="vc.g.copy">Copy</span>
+            </button>
+          </div>
+        </div>
+        <div class="vc-step">
+          <span class="vc-stepnum">2</span>
+          <h4 data-i18n="vc.g.step2.t">Check or ask for documents</h4>
+          <p data-i18n="vc.g.step2.d">Look up the number on hometax.go.kr, or request our official PDF Business Certificate (사업자등록증) and the 7-point inspection video on WhatsApp before any deposit.</p>
+          <div class="vc-step-links">
+            <a class="vc-outlink" href="https://www.hometax.go.kr/" target="_blank" rel="noopener" data-i18n="vc.g.nts_link">hometax.go.kr ↗</a>
+            <a class="btn btn-wa vc-wa" data-wa="verify" href="https://wa.me/821021530444" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+              <span data-i18n="vc.g.wa">Request certificate on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+        <div class="vc-step">
+          <span class="vc-stepnum">3</span>
+          <h4 data-i18n="vc.g.step3.t">Pay only to the company account</h4>
+          <p data-i18n="vc.g.step3.d">Escrow or T/T only to the corporate bank account in the name of Union Motors Group Co., Ltd. — never to a personal account.</p>
+          <p class="vc-acct"><span data-i18n="vc.g.acct_label">Account holder</span>: <strong>Union Motors Group Co., Ltd.</strong></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="verify-grid vc-beforepay">
     <div class="verify-copy">
       <div class="section-head">
         <p class="eyebrow" data-i18n="verify.eyebrow">Buyer protection</p>
@@ -1199,8 +1441,10 @@ ul{margin:0;padding:0;list-style:none}
       <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span data-i18n="verify.6">Export documents before loading</span></li>
       <li><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span><span data-i18n="verify.7">Price and terms confirmed in writing</span></li>
     </ul>
+    </div>
   </div>
 </section>
+<div class="vc-toast" id="vcToast" role="status" aria-live="polite"></div>
 
 <!-- ================= 7-POINT PROOF + REPLY EXPECTATION (V2) ================= -->
 <section class="section" id="proof">
@@ -1348,6 +1592,14 @@ ul{margin:0;padding:0;list-style:none}
           <li data-i18n="mk.cl.r2"></li>
         </ul>
         <p class="mk-fit"><strong data-i18n="mk.fit_label">Best fit from Korea</strong><span data-i18n="mk.cl.fit"></span></p>
+        <p class="mk-confirm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.01"/></svg><span data-i18n="mk.confirm">Confirm exact duties with your customs broker before buying.</span></p>
+      <article class="mk-card">
+        <div class="mk-head"><span class="mk-code">DO</span><h3 data-i18n="mk.do.name">Dominican Republic</h3></div>
+        <ul class="mk-rules">
+          <li data-i18n="mk.do.r1"></li>
+          <li data-i18n="mk.do.r2"></li>
+        </ul>
+        <p class="mk-fit"><strong data-i18n="mk.fit_label">Best fit from Korea</strong><span data-i18n="mk.do.fit"></span></p>
         <p class="mk-confirm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.01"/></svg><span data-i18n="mk.confirm">Confirm exact duties with your customs broker before buying.</span></p>
       </article>
     </div>
@@ -1534,7 +1786,7 @@ ul{margin:0;padding:0;list-style:none}
         <a href="#quote" data-i18n="nav.quote">Quote</a>
         <a href="#markets" data-i18n="nav.markets">Markets</a>
         <a href="#process" data-i18n="nav.process">How it works</a>
-        <a href="#verify" data-i18n="nav.verify">Before you pay</a>
+        <a href="#verify" data-i18n="nav.verify">Verify us</a>
         <a href="#terms" data-i18n="nav.terms">Terms</a>
         <a href="#faq" data-i18n="nav.faq">FAQ</a>
         <a href="#contact" data-i18n="nav.contact">Contact</a>
@@ -1548,11 +1800,29 @@ ul{margin:0;padding:0;list-style:none}
       <p><a href="tel:+821021530444">+82 10-2153-0444</a> · <a href="mailto:ssherxon568@gmail.com">ssherxon568@gmail.com</a></p>
     </div>
   </div>
+<div class="wrap footer-creds" aria-label="Verified credentials" data-i18n-aria="creds.aria">
+    <a class="cred" href="#verify"><span data-i18n="creds.lic">Licensed Korean Corp. · Est. 2022 · 848-86-02710</span></a>
+    <span class="cred"><span data-i18n="creds.buykorea">KOTRA buyKOREA Seller</span></span>
+    <a class="cred cred-approved" href="https://koreaauto01.en.ec21.com/" target="_blank" rel="noopener"><span data-i18n="creds.ec21">EC21 Approved Member ↗</span></a>
+    <a class="cred" href="https://kr.kompass.com/c/union-motors-group-co-ltd/kr164625/" target="_blank" rel="noopener"><span data-i18n="creds.kompass">Kompass KR164625 ↗</span></a>
+    <span class="cred cred-review"><span data-i18n="creds.ungm">UNGM #1330224 (In Review)</span></span>
+  </div>
   <div class="wrap footer-bottom">
     <span>© 2027 K-Union Export · Operated by Union Motors Group Co., Ltd. · <span data-i18n="footer.rights">All rights reserved.</span></span>
     <span data-i18n="footer.note">Images are representative catalog visuals. Prices are FOB Incheon / Busan, on request.</span>
   </div>
 </footer>
+
+<div class="mobile-bar" id="mobileBar" role="region" aria-label="Quick actions" data-i18n-aria="mbar.aria">
+  <a class="mb-btn mb-wa" data-wa="general" href="https://wa.me/821021530444" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    <span data-i18n="mbar.wa">WhatsApp · 60-Min Quote</span>
+  </a>
+  <a class="mb-btn mb-quote" href="#quote">
+    <span data-i18n="mbar.quote">Jump to Quote</span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+  </a>
+</div>
 
 <a class="wa-float" data-wa="general" href="https://wa.me/821021530444" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" data-i18n-aria="wa.aria">
   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
@@ -1568,7 +1838,7 @@ ul{margin:0;padding:0;list-style:none}
       "meta.desc": "K-Union Export is the export brand of Union Motors Group Co., Ltd. ((주)유니온모터스그룹), a Korean B2B export company in Incheon. Used Korean cars, OEM spare parts, excavators, buses, trucks, forklifts, tires and batteries — inspected with real photos, video and a report before payment. FOB Incheon / Busan, price on request.",
       "nav.categories": "Categories",
       "nav.process": "How it works",
-      "nav.verify": "Before you pay",
+      "nav.verify": "Verify us",
       "nav.terms": "Terms",
       "nav.faq": "FAQ",
       "nav.contact": "Contact",
@@ -1717,7 +1987,7 @@ ul{margin:0;padding:0;list-style:none}
       "quote.msg": "Hello K-Union Export! I would like a quote.\nCategory: {cat}\nDestination: {dest}\nBudget / model year: {budget}\nSent from k-union-export.github.io",
       "quote.msg_none": "not specified yet",
       "mk.eyebrow": "Destination guides",
-      "mk.title": "10-market quick rules",
+      "mk.title": "11-market quick rules",
       "mk.lead": "Short, honest highlights for the destinations we ship to most often. Rules change — always confirm the exact duties, taxes and age or emission limits with your customs broker before buying.",
       "mk.fit_label": "Best fit from Korea",
       "mk.confirm": "Confirm exact duties with your customs broker before buying.",
@@ -1762,6 +2032,91 @@ ul{margin:0;padding:0;list-style:none}
       "mk.cl.r1": "Mainland Chile is closed to used cars — used imports go only to the Iquique ZOFRI free zone or for re-export.",
       "mk.cl.r2": "Duty and VAT are suspended inside ZOFRI; the zone serves re-export to Bolivia, Paraguay and Peru.",
       "mk.cl.fit": "Palisade, Santa Fe and Sorento diesel for ZOFRI re-export.",
+      "creds.aria": "Verified credentials",
+      "creds.label": "Verified credentials",
+      "creds.lic": "Licensed Korean Corp. · Est. 2022 · 848-86-02710",
+      "creds.buykorea": "KOTRA buyKOREA Seller",
+      "creds.ec21": "EC21 Approved Member ↗",
+      "creds.kompass": "Kompass KR164625 ↗",
+      "creds.ungm": "UNGM #1330224 (In Review)",
+      "filter.aria": "Filter the showcase",
+      "filter.all": "All (5)",
+      "filter.amg": "Mercedes-AMG",
+      "filter.lexus": "Lexus",
+      "filter.bmw": "BMW",
+      "filter.vat": "VAT Included",
+      "filter.status_all": "Showing all 5 vehicles",
+      "filter.status": "Showing {n} of {total} vehicles",
+      "quote.guide_title": "2027 destination guide",
+      "quote.g_label_freight": "Freight",
+      "quote.g_label_tax": "Duty & tax",
+      "quote.g_label_trend": "Market",
+      "quote.g_label_rules": "Rules",
+      "quote.g_label_fit": "Best fit",
+      "quote.disclaimer": "Indicative 2026–2027 estimates — final freight, duty & unit availability confirmed in writing before payment.",
+      "mbar.aria": "Quick actions",
+      "mbar.wa": "WhatsApp · 60-Min Quote",
+      "mbar.quote": "Jump to Quote",
+      "mk.do.name": "Dominican Republic",
+      "mk.do.r1": "Only vehicles 5 years old or newer may be imported (Law 4-07): from 1 Jul 2026 to 30 Jun 2027, model year 2021 or newer.",
+      "mk.do.r2": "Duty 20% of CIF (0% with a US-origin DR-CAFTA certificate) + ITBIS 18% on CIF+duty + 17% first-plate tax + CO₂ 0–3% ≈ 60% of CIF; hybrids/EVs −50% (Law 103-13).",
+      "mk.do.fit": "2021+ Santa Fe / Tucson / Sportage petrol, Sonata — port Caucedo / Santo Domingo; confirm transit time on WhatsApp.",
+      "guide.al.freight": "Incheon → Durrës Ro-Ro: ~$2,040 (sedan) – $2,140 (SUV); 30–35 days (HYUN JIN) or 38–45 days (SSANCAR, about monthly).",
+      "guide.al.tax": "Duty 0% · no excise · VAT 21% from 1 Jan 2027 (used EVs the same); Euro-4 or higher, left-hand drive only.",
+      "guide.al.trend": "Albania is the #1 European buyer of Korean used cars — +31% in 2026.",
+      "guide.uz.freight": "Route Incheon → Tashkent by rail or truck, quoted per unit — the freight line is confirmed in writing.",
+      "guide.uz.tax": "EV duty 0% · hybrid 15% up to 1 year · petrol/diesel 15–40% + per-cc rate; VAT 12% + utilisation fee.",
+      "guide.uz.trend": "Premium / ≤3-year check: cars older than 3 years fall into the costliest duty band. Uzbekistan pays the highest average per unit (~$35,500) of any Korean used-car market.",
+      "guide.do.freight": "Incheon → Caucedo / Santo Domingo; freight quoted per unit. Also a hub for Panama Colón CFZ re-export.",
+      "guide.do.tax": "Age limit 5 years (2021+ models until 30 Jun 2027) · duty 20% of CIF (0% with US-origin DR-CAFTA certificate) · ITBIS 18% · first plate 17% · CO₂ 0–3% ≈ 60% of CIF; hybrids/EVs −50%.",
+      "guide.do.trend": "Korean used-car exports to the Dominican Republic +67% in 2026 ($56.2M) — average ~$6,200 per unit.",
+      "guide.sa.freight": "Incheon → Dammam / Jeddah, ~20–35 days; freight quoted per unit.",
+      "guide.sa.tax": "Duty 5% + VAT 15% ≈ 20.75% of CIF · no excise · model year within 5 years (2022+) · accident-free, no former taxi/rental.",
+      "guide.sa.trend": "Korean used-car exports to Saudi Arabia +18% in 2026 ($229.8M) — Korea's #1 Middle East market.",
+      "guide.ge.freight": "Incheon → Poti / Batumi; freight quoted per unit (Ro-Ro or container).",
+      "guide.ge.tax": "Excise 1.5 GEL/cc up to 6 years, 4.5 GEL/cc after 6 years; VAT-free for passenger cars (8703); Euro-5 needed to register since 2024.",
+      "guide.ge.trend": "Korean used-car exports to Georgia +20% in 2026 ($36.3M) — a steady mid-price market.",
+      "guide.az.freight": "Via Poti → Baku; freight quoted per unit (Ro-Ro to Poti + land leg).",
+      "guide.az.tax": "Used cars up to 10 years old, Euro-4 minimum, left-hand drive only; duty $0.7–1.2/cc + 18% VAT + engine-size excise.",
+      "guide.az.trend": "Steady left-hand-drive market served via Georgia — current import rules confirmed per unit.",
+      "vc.eyebrow": "Official verification center",
+      "vc.title": "Verify who you are dealing with — in 30 seconds",
+      "vc.lead": "Our company is registered in Korea and present on public B2B platforms. Check every number below yourself before you send anything.",
+      "vc.status_active": "ACTIVE",
+      "vc.status_seller": "REGISTERED SELLER",
+      "vc.status_approved": "APPROVED · 2027-01-01",
+      "vc.status_moderation": "LISTED · UNDER MODERATION",
+      "vc.status_review": "SUBMITTED · IN REVIEW",
+      "vc.k1.name": "Korean Business Registry (NTS / 국세청)",
+      "vc.k1.sub": "Union Motors Group Co., Ltd. · (주)유니온모터스그룹",
+      "vc.k1.ids": "Biz Reg 848-86-02710 · Corp Reg 120111-1261966 · Est. 2022-09-23",
+      "vc.k2.name": "KOTRA buyKOREA",
+      "vc.k2.sub": "Korea Trade-Investment Promotion Agency — official B2B marketplace",
+      "vc.k2.ids": "Seller account: koreaauto1 · product listings in review",
+      "vc.k3.name": "EC21 Global B2B Marketplace",
+      "vc.k3.sub": "Approved company profile — koreaauto01 · Korea · Trading Company · Seller",
+      "vc.k3.ids": "Profile approved 2027-01-01",
+      "vc.k4.name": "Kompass Global Directory",
+      "vc.k4.sub": "Company listing — Union Motors Group Co., Ltd.",
+      "vc.k4.ids": "Company ID KR164625",
+      "vc.k5.name": "UNGM — United Nations Global Marketplace",
+      "vc.k5.sub": "UN vendor registration — Union Motors Group Co., Ltd.",
+      "vc.k5.ids": "Registration ID #1330224",
+      "vc.link_profile": "Company profile ↗",
+      "vc.g.title": "Verify us in 30 seconds",
+      "vc.g.step1.t": "Copy our Business Reg. No.",
+      "vc.g.step1.d": "Copy 848-86-02710 and check it on the Korean National Tax Service (NTS) Hometax portal.",
+      "vc.g.copy": "Copy",
+      "vc.g.copied": "Copied: 848-86-02710 ✓",
+      "vc.g.step2.t": "Check or ask for documents",
+      "vc.g.step2.d": "Look up the number on hometax.go.kr, or request our official PDF Business Certificate (사업자등록증) and the 7-point inspection video on WhatsApp before any deposit.",
+      "vc.g.nts_link": "hometax.go.kr ↗",
+      "vc.g.wa": "Request certificate on WhatsApp",
+      "vc.g.step3.t": "Pay only to the company account",
+      "vc.g.step3.d": "Escrow or T/T only to the corporate bank account in the name of Union Motors Group Co., Ltd. — never to a personal account.",
+      "vc.g.acct_label": "Account holder",
+      "hero.verify": "Verified Corp. · Reg. 848-86-02710 · EC21 Approved · KOTRA buyKOREA · Verify all 5 →",
+      "wa.verify": "Hello K-Union Export, please send me the official Business Certificate (사업자등록증) and inspection documents so I can verify your company.",
       "inv.eyebrow": "Transparent quote",
       "inv.title": "Sample invoice structure",
       "inv.lead": "Every written quote we send follows the same line-by-line structure, so you can see exactly what you are paying for.",
@@ -1926,7 +2281,7 @@ ul{margin:0;padding:0;list-style:none}
       "meta.desc": "K-Union Export — экспортный бренд компании Union Motors Group Co., Ltd. ((주)유니온모터스그룹), корейской B2B-экспортной компании из Инчхона. Подержанные корейские автомобили, OEM-запчасти, экскаваторы, автобусы, грузовики, погрузчики, шины и аккумуляторы — проверка с реальными фото, видео и отчётом до оплаты. FOB Инчхон / Пусан, цена по запросу.",
       "nav.categories": "Категории",
       "nav.process": "Как мы работаем",
-      "nav.verify": "До оплаты",
+      "nav.verify": "Проверка",
       "nav.terms": "Условия",
       "nav.faq": "Вопросы",
       "nav.contact": "Контакты",
@@ -2075,7 +2430,7 @@ ul{margin:0;padding:0;list-style:none}
       "quote.msg": "Здравствуйте, K-Union Export! Хочу запросить расчёт.\nКатегория: {cat}\nНаправление: {dest}\nБюджет / год выпуска: {budget}\nОтправлено с k-union-export.github.io",
       "quote.msg_none": "пока не указано",
       "mk.eyebrow": "Справочник направлений",
-      "mk.title": "Короткие правила по 10 рынкам",
+      "mk.title": "Короткие правила по 11 рынкам",
       "mk.lead": "Честные короткие ориентиры по направлениям, куда мы отправляем чаще всего. Правила меняются — точные пошлины, налоги и ограничения по возрасту или экологии всегда уточняйте у своего таможенного брокера до покупки.",
       "mk.fit_label": "Что лучше подходит из Кореи",
       "mk.confirm": "Точные пошлины уточните у своего таможенного брокера до покупки.",
@@ -2120,6 +2475,91 @@ ul{margin:0;padding:0;list-style:none}
       "mk.cl.r1": "Материковая часть Чили закрыта для б/у машин — ввоз б/у только в свободную зону Икике (ZOFRI) или на реэкспорт.",
       "mk.cl.r2": "Внутри ZOFRI пошлина и НДС не взимаются; зона работает на реэкспорт в Боливию, Парагвай и Перу.",
       "mk.cl.fit": "Palisade, Santa Fe и Sorento дизель для реэкспорта из ZOFRI.",
+      "creds.aria": "Проверенные реквизиты",
+      "creds.label": "Проверенные реквизиты",
+      "creds.lic": "Лицензированная компания Кореи · осн. 2022 · 848-86-02710",
+      "creds.buykorea": "Продавец KOTRA buyKOREA",
+      "creds.ec21": "Одобренный участник EC21 ↗",
+      "creds.kompass": "Kompass KR164625 ↗",
+      "creds.ungm": "UNGM #1330224 (на проверке)",
+      "filter.aria": "Фильтр витрины",
+      "filter.all": "Все (5)",
+      "filter.amg": "Mercedes-AMG",
+      "filter.lexus": "Lexus",
+      "filter.bmw": "BMW",
+      "filter.vat": "С НДС",
+      "filter.status_all": "Показаны все 5 автомобилей",
+      "filter.status": "Показано {n} из {total} автомобилей",
+      "quote.guide_title": "Гид по направлению 2027",
+      "quote.g_label_freight": "Фрахт",
+      "quote.g_label_tax": "Пошлина и налог",
+      "quote.g_label_trend": "Рынок",
+      "quote.g_label_rules": "Правила",
+      "quote.g_label_fit": "Что подходит",
+      "quote.disclaimer": "Ориентировочные данные 2026–2027 — окончательный фрахт, пошлину и наличие автомобиля подтверждаем письменно до оплаты.",
+      "mbar.aria": "Быстрые действия",
+      "mbar.wa": "WhatsApp · ответ за 60 мин",
+      "mbar.quote": "К расчёту",
+      "mk.do.name": "Доминиканская Республика",
+      "mk.do.r1": "Ввоз разрешён только для автомобилей не старше 5 лет (Закон 4-07): с 1 июля 2026 по 30 июня 2027 — модельный год 2021 и новее.",
+      "mk.do.r2": "Пошлина 20% от CIF (0% с сертификатом DR-CAFTA для авто из США) + ITBIS 18% на CIF+пошлину + 17% за первую регистрацию + CO₂ 0–3% ≈ 60% CIF; гибриды/EV −50% (Закон 103-13).",
+      "mk.do.fit": "Santa Fe / Tucson / Sportage 2021+ бензин, Sonata — порт Кауседо / Санто-Доминго; срок доставки уточняйте в WhatsApp.",
+      "guide.al.freight": "Инчхон → Дуррес, Ro-Ro: ~$2 040 (седан) – $2 140 (SUV); 30–35 дней (HYUN JIN) или 38–45 дней (SSANCAR, примерно раз в месяц).",
+      "guide.al.tax": "Пошлина 0% · без акциза · НДС 21% с 1 января 2027 (для б/у EV тоже); Euro-4 и выше, только левый руль.",
+      "guide.al.trend": "Албания — №1 в Европе по импорту корейских б/у авто: +31% в 2026 году.",
+      "guide.uz.freight": "Маршрут Инчхон → Ташкент (ж/д или автотранспорт), фрахт считаем под конкретный автомобиль и фиксируем письменно.",
+      "guide.uz.tax": "EV пошлина 0% · гибрид 15% до 1 года · бензин/дизель 15–40% + ставка за см³; НДС 12% и утильсбор.",
+      "guide.uz.trend": "Премиум / проверка по ≤3 годам: авто старше 3 лет попадают в самую дорогую ставку. Узбекистан платит самую высокую среднюю цену за авто (~$35 500) среди рынков корейских б/у авто.",
+      "guide.do.freight": "Инчхон → Кауседо / Санто-Доминго; фрахт считаем под конкретный автомобиль. Также хаб для реэкспорта через Колон CFZ (Панама).",
+      "guide.do.tax": "Возраст до 5 лет (модели 2021+ до 30 июня 2027) · пошлина 20% CIF (0% с сертификатом DR-CAFTA из США) · ITBIS 18% · первая регистрация 17% · CO₂ 0–3% ≈ 60% CIF; гибриды/EV −50%.",
+      "guide.do.trend": "Экспорт корейских б/у авто в Доминикану +67% в 2026 ($56,2 млн) — в среднем ~$6 200 за авто.",
+      "guide.sa.freight": "Инчхон → Даммам / Джидда, ~20–35 дней; фрахт считаем под конкретный автомобиль.",
+      "guide.sa.tax": "Пошлина 5% + НДС 15% ≈ 20,75% CIF · без акциза · модельный год не старше 5 лет (2022+) · без аварий, не бывшее такси/прокат.",
+      "guide.sa.trend": "Экспорт корейских б/у авто в Саудовскую Аравию +18% в 2026 ($229,8 млн) — рынок №1 на Ближнем Востоке.",
+      "guide.ge.freight": "Инчхон → Поти / Батуми; фрахт считаем под конкретный автомобиль (Ro-Ro или контейнер).",
+      "guide.ge.tax": "Акциз 1,5 лари/см³ до 6 лет и 4,5 лари/см³ после 6 лет; НДС для легковых (8703) нет; с 2024 для регистрации нужен Euro-5.",
+      "guide.ge.trend": "Экспорт корейских б/у авто в Грузию +20% в 2026 ($36,3 млн) — стабильный рынок среднего ценового сегмента.",
+      "guide.az.freight": "Через Поти → Баку; фрахт считаем под конкретный автомобиль (Ro-Ro до Поти + наземный участок).",
+      "guide.az.tax": "Б/у авто не старше 10 лет, Euro-4 минимум, только левый руль; пошлина $0,7–1,2/см³ + НДС 18% + акциз по объёму двигателя.",
+      "guide.az.trend": "Стабильный рынок с левым рулём через Грузию — актуальные правила ввоза уточняем под конкретный автомобиль.",
+      "vc.eyebrow": "Официальный центр проверки",
+      "vc.title": "Проверьте, с кем вы имеете дело — за 30 секунд",
+      "vc.lead": "Наша компания зарегистрирована в Корее и представлена на публичных B2B-площадках. Проверьте каждый номер ниже сами, прежде чем что-либо переводить.",
+      "vc.status_active": "АКТИВНА",
+      "vc.status_seller": "ЗАРЕГИСТРИРОВАННЫЙ ПРОДАВЕЦ",
+      "vc.status_approved": "ОДОБРЕНО · 2027-01-01",
+      "vc.status_moderation": "В КАТАЛОГЕ · НА МОДЕРАЦИИ",
+      "vc.status_review": "ПОДАНО · НА РАССМОТРЕНИИ",
+      "vc.k1.name": "Реестр компаний Кореи (NTS / 국세청)",
+      "vc.k1.sub": "Union Motors Group Co., Ltd. · (주)유니온모터스그룹",
+      "vc.k1.ids": "Рег. № 848-86-02710 · Корп. рег. № 120111-1261966 · осн. 2022-09-23",
+      "vc.k2.name": "KOTRA buyKOREA",
+      "vc.k2.sub": "КОТРА (Korea Trade-Investment Promotion Agency) — официальная B2B-площадка Кореи",
+      "vc.k2.ids": "Аккаунт продавца: koreaauto1 · объявления на проверке",
+      "vc.k3.name": "EC21 Global B2B Marketplace",
+      "vc.k3.sub": "Одобренный профиль компании — koreaauto01 · Корея · торговая компания · продавец",
+      "vc.k3.ids": "Профиль одобрен 2027-01-01",
+      "vc.k4.name": "Kompass Global Directory",
+      "vc.k4.sub": "Карточка компании — Union Motors Group Co., Ltd.",
+      "vc.k4.ids": "ID компании KR164625",
+      "vc.k5.name": "UNGM — United Nations Global Marketplace",
+      "vc.k5.sub": "Регистрация поставщика ООН — Union Motors Group Co., Ltd.",
+      "vc.k5.ids": "Регистрационный номер #1330224",
+      "vc.link_profile": "Профиль компании ↗",
+      "vc.g.title": "Проверьте нас за 30 секунд",
+      "vc.g.step1.t": "Скопируйте наш рег. номер",
+      "vc.g.step1.d": "Скопируйте 848-86-02710 и проверьте его на портале Hometax Национальной налоговой службы Кореи (NTS).",
+      "vc.g.copy": "Копировать",
+      "vc.g.copied": "Скопировано: 848-86-02710 ✓",
+      "vc.g.step2.t": "Проверьте или запросите документы",
+      "vc.g.step2.d": "Проверьте номер на hometax.go.kr или запросите в WhatsApp официальный PDF сертификат бизнеса (사업자등록증) и видео 7-точечной проверки до любого депозита.",
+      "vc.g.nts_link": "hometax.go.kr ↗",
+      "vc.g.wa": "Запросить сертификат в WhatsApp",
+      "vc.g.step3.t": "Платите только на счёт компании",
+      "vc.g.step3.d": "Эскроу или T/T только на корпоративный банковский счёт на имя Union Motors Group Co., Ltd. — никогда на личный счёт.",
+      "vc.g.acct_label": "Получатель счёта",
+      "hero.verify": "Проверенная компания · Рег. 848-86-02710 · EC21 одобрен · KOTRA buyKOREA · Все 5 реестров →",
+      "wa.verify": "Здравствуйте, K-Union Export! Пришлите, пожалуйста, официальный сертификат бизнеса (사업자등록증) и документы проверки, чтобы я мог проверить компанию.",
       "inv.eyebrow": "Прозрачный расчёт",
       "inv.title": "Пример структуры инвойса",
       "inv.lead": "Каждое наше письменное предложение строится по одной и той же структуре — вы точно видите, за что платите.",
@@ -2284,7 +2724,7 @@ ul{margin:0;padding:0;list-style:none}
       "meta.desc": "K-Union Export는 (주)유니온모터스그룹(Union Motors Group Co., Ltd.)의 수출 브랜드로, 인천의 한국 B2B 수출 기업입니다. 중고 한국 차량, OEM 부품, 굴착기, 버스, 트럭, 지게차, 타이어, 배터리를 실제 사진·영상·검수 보고서와 함께 결제 전에 확인하세요. FOB 인천 / 부산, 가격 문의.",
       "nav.categories": "카테고리",
       "nav.process": "진행 절차",
-      "nav.verify": "결제 전 확인",
+      "nav.verify": "인증 확인",
       "nav.terms": "거래 조건",
       "nav.faq": "자주 묻는 질문",
       "nav.contact": "연락처",
@@ -2433,7 +2873,7 @@ ul{margin:0;padding:0;list-style:none}
       "quote.msg": "안녕하세요, K-Union Export입니다. 견적을 요청드립니다.\n카테고리: {cat}\n도착 국가: {dest}\n예산 / 연식: {budget}\n(k-union-export.github.io에서 작성)",
       "quote.msg_none": "아직 미정",
       "mk.eyebrow": "국가별 가이드",
-      "mk.title": "10개 시장 핵심 규칙",
+      "mk.title": "11개 시장 핵심 규칙",
       "mk.lead": "주요 수출 대상국의 핵심만 간단하고 정직하게 정리했습니다. 규정은 바뀌므로, 정확한 관세·세금·연식·배출 기준은 구매 전에 반드시 현지 관세사에게 확인하세요.",
       "mk.fit_label": "한국에서 추천 차종",
       "mk.confirm": "구매 전 정확한 관세는 현지 관세사에게 확인하세요.",
@@ -2478,6 +2918,91 @@ ul{margin:0;padding:0;list-style:none}
       "mk.cl.r1": "칠레 본토는 중고차 수입 불가 — 이키케 ZOFRI 자유무역지대 또는 재수출만 가능.",
       "mk.cl.r2": "ZOFRI 내에서는 관세·부가세가 유예되며, 볼리비아·파라과이·페루 재수출 중심입니다.",
       "mk.cl.fit": "ZOFRI 재수출용 Palisade, Santa Fe, Sorento 디젤.",
+      "creds.aria": "검증된 자격",
+      "creds.label": "검증된 자격",
+      "creds.lic": "한국 법인 등록 · 2022년 설립 · 848-86-02710",
+      "creds.buykorea": "KOTRA buyKOREA 판매자",
+      "creds.ec21": "EC21 승인 회원 ↗",
+      "creds.kompass": "Kompass KR164625 ↗",
+      "creds.ungm": "UNGM #1330224 (심사 중)",
+      "filter.aria": "쇼케이스 필터",
+      "filter.all": "전체 (5)",
+      "filter.amg": "Mercedes-AMG",
+      "filter.lexus": "Lexus",
+      "filter.bmw": "BMW",
+      "filter.vat": "부가세 포함",
+      "filter.status_all": "5대 전체 표시",
+      "filter.status": "{total}대 중 {n}대 표시",
+      "quote.guide_title": "2027 국가별 가이드",
+      "quote.g_label_freight": "운송",
+      "quote.g_label_tax": "관세·세금",
+      "quote.g_label_trend": "시장",
+      "quote.g_label_rules": "규정",
+      "quote.g_label_fit": "추천 차종",
+      "quote.disclaimer": "2026–2027 참고용 추정치입니다 — 최종 운송비, 관세 및 차량 재고는 결제 전에 서면으로 확인해 드립니다.",
+      "mbar.aria": "빠른 메뉴",
+      "mbar.wa": "WhatsApp · 60분 견적",
+      "mbar.quote": "견적 바로가기",
+      "mk.do.name": "도미니카 공화국",
+      "mk.do.r1": "5년 이하 차량만 수입 가능(법률 4-07): 2026년 7월 1일~2027년 6월 30일은 2021년식 이상.",
+      "mk.do.r2": "관세 CIF의 20%(미국산 DR-CAFTA 증명서 있으면 0%) + ITBIS 18%(CIF+관세 기준) + 첫 등록세 17% + CO₂ 0–3% ≈ CIF의 60%, 하이브리드·EV −50%(법률 103-13).",
+      "mk.do.fit": "2021년식 이상 Santa Fe·Tucson·Sportage 가솔린, Sonata — 카우세도 / 산토도밍고항, 운송 기간은 WhatsApp으로 확인.",
+      "guide.al.freight": "인천 → 두러스 Ro-Ro: 세단 ~$2,040, SUV ~$2,140; 30–35일(HYUN JIN) 또는 38–45일(SSANCAR, 월 약 1회).",
+      "guide.al.tax": "관세 0% · 소비세 없음 · 2027년 1월 1일부터 부가세 21%(중고 EV 동일); Euro-4 이상, 좌핸들만.",
+      "guide.al.trend": "알바니아는 한국 중고차 유럽 최대 수입국 — 2026년 +31%.",
+      "guide.uz.freight": "인천 → 타슈켄트 철도/트럭 운송, 차량별 견적 후 서면으로 확정합니다.",
+      "guide.uz.tax": "EV 관세 0% · 하이브리드 1년 이하 15% · 가솔린·디젤 15–40% + cc당 관세; 부가세 12%와 폐차처리비.",
+      "guide.uz.trend": "프리미엄 / 3년 이하 확인: 3년 초과 차량은 가장 비싼 관세 구간에 들어갑니다. 우즈베키스탄은 한국 중고차 시장 중 대당 평균 수출액이 가장 높습니다(~$35,500).",
+      "guide.do.freight": "인천 → 카우세도 / 산토도밍고; 차량별 견적. 파나마 콜론 CFZ 재수출 거점이기도 합니다.",
+      "guide.do.tax": "연식 5년 이하(2027년 6월 30일까지 2021년식 이상) · 관세 CIF 20%(미국산 DR-CAFTA 증명서 0%) · ITBIS 18% · 첫 등록세 17% · CO₂ 0–3% ≈ CIF의 60%; 하이브리드·EV −50%.",
+      "guide.do.trend": "2026년 도미니카 공화국 한국 중고차 수출 +67%($56.2M) — 대당 평균 ~$6,200.",
+      "guide.sa.freight": "인천 → 담맘 / 제다, 약 20–35일; 차량별 견적.",
+      "guide.sa.tax": "관세 5% + 부가세 15% ≈ CIF의 20.75% · 소비세 없음 · 모델 연식 5년 이내(2022+) · 사고 이력 없음, 과거 택시·렌터카 불가.",
+      "guide.sa.trend": "2026년 사우디아라비아 한국 중고차 수출 +18%($229.8M) — 중동 최대 시장.",
+      "guide.ge.freight": "인천 → 포티 / 바투미; 차량별 견적(Ro-Ro 또는 컨테이너).",
+      "guide.ge.tax": "소비세 6년 이하 1.5 라리/cc, 6년 초과 4.5 라리/cc; 승용차(8703) 부가세 면제; 2024년부터 등록에 Euro-5 필요.",
+      "guide.ge.trend": "2026년 조지아 한국 중고차 수출 +20%($36.3M) — 안정적인 중가 시장.",
+      "guide.az.freight": "포티 → 바쿠 경유; 차량별 견적(포티까지 Ro-Ro + 육상).",
+      "guide.az.tax": "중고차 10년 이하, Euro-4 이상, 좌핸들만; 관세 $0.7–1.2/cc + 부가세 18% + 배기량 소비세.",
+      "guide.az.trend": "조지아 경유 좌핸들 안정 시장 — 최신 수입 규정은 차량별로 확인합니다.",
+      "vc.eyebrow": "공식 인증 센터",
+      "vc.title": "30초면 확인됩니다 — 신뢰할 수 있는 거래처인지 확인하세요",
+      "vc.lead": "당사는 한국에 등록된 법인이며 공개 B2B 플랫폼에 등재되어 있습니다. 금액을 보내기 전에 아래 번호를 직접 확인하세요.",
+      "vc.status_active": "영업 중",
+      "vc.status_seller": "등록 판매자",
+      "vc.status_approved": "승인 · 2027-01-01",
+      "vc.status_moderation": "등재 · 검토 중",
+      "vc.status_review": "제출 · 심사 중",
+      "vc.k1.name": "한국 기업 등기 (국세청 / NTS)",
+      "vc.k1.sub": "Union Motors Group Co., Ltd. · (주)유니온모터스그룹",
+      "vc.k1.ids": "사업자등록번호 848-86-02710 · 법인등록번호 120111-1261966 · 설립 2022-09-23",
+      "vc.k2.name": "KOTRA buyKOREA",
+      "vc.k2.sub": "대한무역투자진흥공사(KOTRA) 공식 B2B 마켓플레이스",
+      "vc.k2.ids": "판매자 계정: koreaauto1 · 상품 등록 심사 중",
+      "vc.k3.name": "EC21 글로벌 B2B 마켓",
+      "vc.k3.sub": "승인된 회사 프로필 — koreaauto01 · 한국 · 무역회사 · 판매자",
+      "vc.k3.ids": "프로필 승인일 2027-01-01",
+      "vc.k4.name": "Kompass 글로벌 디렉터리",
+      "vc.k4.sub": "기업 등재 — Union Motors Group Co., Ltd.",
+      "vc.k4.ids": "기업 ID KR164625",
+      "vc.k5.name": "UNGM — 유엔 글로벌 마켓플레이스",
+      "vc.k5.sub": "UN 공급업체 등록 — Union Motors Group Co., Ltd.",
+      "vc.k5.ids": "등록 번호 #1330224",
+      "vc.link_profile": "회사 프로필 ↗",
+      "vc.g.title": "30초 만에 확인하기",
+      "vc.g.step1.t": "사업자등록번호 복사",
+      "vc.g.step1.d": "848-86-02710을 복사해 국세청 홈택스(Hometax)에서 조회하세요.",
+      "vc.g.copy": "복사",
+      "vc.g.copied": "복사됨: 848-86-02710 ✓",
+      "vc.g.step2.t": "조회하거나 서류 요청",
+      "vc.g.step2.d": "hometax.go.kr에서 번호를 조회하거나, 예치금 전에 WhatsApp으로 공식 PDF 사업자등록증과 7가지 검수 영상을 요청하세요.",
+      "vc.g.nts_link": "hometax.go.kr ↗",
+      "vc.g.wa": "WhatsApp으로 사업자등록증 요청",
+      "vc.g.step3.t": "회사 계좌로만 결제",
+      "vc.g.step3.d": "에스크로 또는 T/T는 Union Motors Group Co., Ltd. 명의의 법인 계좌로만 — 개인 계좌로는 절대 보내지 마세요.",
+      "vc.g.acct_label": "계좌 명의",
+      "hero.verify": "검증된 기업 · 사업자 848-86-02710 · EC21 승인 · KOTRA buyKOREA · 5개 등록처 확인 →",
+      "wa.verify": "안녕하세요, K-Union Export입니다. 회사 검증을 위해 공식 사업자등록증과 검수 서류를 보내 주세요.",
       "inv.eyebrow": "투명한 견적",
       "inv.title": "인보이스 구조 예시",
       "inv.lead": "모든 서면 견적은 같은 항목별 구조로 보내드립니다. 무엇에 얼마를 지불하는지 그대로 보입니다.",
@@ -2642,7 +3167,7 @@ ul{margin:0;padding:0;list-style:none}
       "meta.desc": "K-Union Export es la marca de exportación de Union Motors Group Co., Ltd. ((주)유니온모터스그룹), una empresa coreana de exportación B2B en Incheon. Autos usados coreanos, repuestos OEM, excavadoras, autobuses, camiones, montacargas, llantas y baterías — inspeccionados con fotos reales, video e informe antes del pago. FOB Incheon / Busan, precio bajo consulta.",
       "nav.categories": "Categorías",
       "nav.process": "Cómo funciona",
-      "nav.verify": "Antes de pagar",
+      "nav.verify": "Verifícanos",
       "nav.terms": "Condiciones",
       "nav.faq": "Preguntas",
       "nav.contact": "Contacto",
@@ -2791,7 +3316,7 @@ ul{margin:0;padding:0;list-style:none}
       "quote.msg": "¡Hola K-Union Export! Quisiera una cotización.\nCategoría: {cat}\nDestino: {dest}\nPresupuesto / año: {budget}\nEnviado desde k-union-export.github.io",
       "quote.msg_none": "por definir",
       "mk.eyebrow": "Guías por destino",
-      "mk.title": "Reglas rápidas de 10 mercados",
+      "mk.title": "Reglas rápidas de 11 mercados",
       "mk.lead": "Puntos breves y honestos de los destinos a los que más enviamos. Las normas cambian — confirme siempre los aranceles, impuestos y límites de antigüedad o emisiones exactos con su agente de aduanas antes de comprar.",
       "mk.fit_label": "Mejor opción desde Corea",
       "mk.confirm": "Confirme los aranceles exactos con su agente de aduanas antes de comprar.",
@@ -2836,6 +3361,91 @@ ul{margin:0;padding:0;list-style:none}
       "mk.cl.r1": "La parte continental de Chile está cerrada a los usados — solo entran a la zona franca ZOFRI de Iquique o para reexportación.",
       "mk.cl.r2": "Dentro de ZOFRI los aranceles e IVA quedan suspendidos; la zona sirve para reexportar a Bolivia, Paraguay y Perú.",
       "mk.cl.fit": "Palisade, Santa Fe y Sorento diésel para reexportación ZOFRI.",
+      "creds.aria": "Credenciales verificadas",
+      "creds.label": "Credenciales verificadas",
+      "creds.lic": "Empresa coreana registrada · desde 2022 · 848-86-02710",
+      "creds.buykorea": "Vendedor KOTRA buyKOREA",
+      "creds.ec21": "Miembro aprobado de EC21 ↗",
+      "creds.kompass": "Kompass KR164625 ↗",
+      "creds.ungm": "UNGM #1330224 (en revisión)",
+      "filter.aria": "Filtrar la vitrina",
+      "filter.all": "Todos (5)",
+      "filter.amg": "Mercedes-AMG",
+      "filter.lexus": "Lexus",
+      "filter.bmw": "BMW",
+      "filter.vat": "IVA incluido",
+      "filter.status_all": "Mostrando los 5 vehículos",
+      "filter.status": "Mostrando {n} de {total} vehículos",
+      "quote.guide_title": "Guía de destino 2027",
+      "quote.g_label_freight": "Flete",
+      "quote.g_label_tax": "Arancel e impuesto",
+      "quote.g_label_trend": "Mercado",
+      "quote.g_label_rules": "Reglas",
+      "quote.g_label_fit": "Mejor opción",
+      "quote.disclaimer": "Estimados indicativos 2026–2027 — el flete, los aranceles y la disponibilidad final se confirman por escrito antes del pago.",
+      "mbar.aria": "Acciones rápidas",
+      "mbar.wa": "WhatsApp · cotización en 60 min",
+      "mbar.quote": "Ir a cotizar",
+      "mk.do.name": "República Dominicana",
+      "mk.do.r1": "Solo se pueden importar vehículos de 5 años o menos (Ley 4-07): del 1 jul 2026 al 30 jun 2027, modelo 2021 o más nuevo.",
+      "mk.do.r2": "Arancel 20% del CIF (0% con certificado DR-CAFTA de origen EE. UU.) + ITBIS 18% sobre CIF+arancel + 17% primera placa + CO₂ 0–3% ≈ 60% del CIF; híbridos/EV −50% (Ley 103-13).",
+      "mk.do.fit": "Santa Fe / Tucson / Sportage 2021+ gasolina, Sonata — puerto Caucedo / Santo Domingo; confirme el tránsito por WhatsApp.",
+      "guide.al.freight": "Incheon → Durrës Ro-Ro: ~$2,040 (sedán) – $2,140 (SUV); 30–35 días (HYUN JIN) o 38–45 días (SSANCAR, ~1 vez al mes).",
+      "guide.al.tax": "Arancel 0% · sin impuesto especial · IVA 21% desde el 1 ene 2027 (EV usados también); Euro-4 o superior, solo volante a la izquierda.",
+      "guide.al.trend": "Albania es el mercado europeo nº 1 de autos usados coreanos — +31% en 2026.",
+      "guide.uz.freight": "Ruta Incheon → Taskent por ferrocarril/camión, cotizada por unidad — confirmamos el flete por escrito.",
+      "guide.uz.tax": "EV arancel 0% · híbrido 15% hasta 1 año · gasolina/diésel 15–40% + tarifa por cc; IVA 12% y tasa de utilización.",
+      "guide.uz.trend": "Enfoque premium / verificación ≤3 años: los autos de más de 3 años caen en la banda más cara. Uzbekistán paga el promedio más alto por unidad (~$35,500).",
+      "guide.do.freight": "Incheon → Caucedo / Santo Domingo; flete cotizado por unidad. También es base de reexportación vía Colón CFZ (Panamá).",
+      "guide.do.tax": "Antigüedad máx. 5 años (modelos 2021+ hasta el 30 jun 2027) · arancel 20% del CIF (0% con certificado DR-CAFTA de EE. UU.) · ITBIS 18% · primera placa 17% · CO₂ 0–3% ≈ 60% del CIF; híbridos/EV −50%.",
+      "guide.do.trend": "Exportaciones coreanas de usados a República Dominicana +67% en 2026 ($56.2M) — promedio ~$6,200 por unidad.",
+      "guide.sa.freight": "Incheon → Dammam / Yeda, ~20–35 días; flete cotizado por unidad.",
+      "guide.sa.tax": "Arancel 5% + IVA 15% ≈ 20.75% del CIF · sin impuesto especial · año modelo dentro de 5 años (2022+) · sin accidentes, no ex taxi/alquiler.",
+      "guide.sa.trend": "Exportaciones coreanas de usados a Arabia Saudita +18% en 2026 ($229.8M) — el mercado nº 1 de Oriente Medio.",
+      "guide.ge.freight": "Incheon → Poti / Batumi; flete cotizado por unidad (Ro-Ro o contenedor).",
+      "guide.ge.tax": "Impuesto especial 1.5 GEL/cc hasta 6 años y 4.5 GEL/cc después; sin IVA para turismos (8703); Euro-5 obligatorio para matricular desde 2024.",
+      "guide.ge.trend": "Exportaciones coreanas de usados a Georgia +20% en 2026 ($36.3M) — mercado estable de gama media.",
+      "guide.az.freight": "Vía Poti → Bakú; flete cotizado por unidad (Ro-Ro hasta Poti + tramo terrestre).",
+      "guide.az.tax": "Usados de hasta 10 años, mínimo Euro-4, solo volante a la izquierda; arancel $0.7–1.2/cc + IVA 18% + impuesto especial por cilindrada.",
+      "guide.az.trend": "Mercado estable de volante a la izquierda vía Georgia — confirmamos las reglas vigentes por unidad.",
+      "vc.eyebrow": "Centro oficial de verificación",
+      "vc.title": "Verifique con quién trata — en 30 segundos",
+      "vc.lead": "Nuestra empresa está registrada en Corea y presente en plataformas B2B públicas. Compruebe cada número usted mismo antes de enviar cualquier pago.",
+      "vc.status_active": "ACTIVA",
+      "vc.status_seller": "VENDEDOR REGISTRADO",
+      "vc.status_approved": "APROBADO · 2027-01-01",
+      "vc.status_moderation": "LISTADO · EN MODERACIÓN",
+      "vc.status_review": "ENVIADO · EN REVISIÓN",
+      "vc.k1.name": "Registro Mercantil de Corea (NTS / 국세청)",
+      "vc.k1.sub": "Union Motors Group Co., Ltd. · (주)유니온모터스그룹",
+      "vc.k1.ids": "Reg. comercial 848-86-02710 · Reg. corporativo 120111-1261966 · fundada 2022-09-23",
+      "vc.k2.name": "KOTRA buyKOREA",
+      "vc.k2.sub": "Agencia de Promoción Comercial e Inversiones de Corea — mercado B2B oficial",
+      "vc.k2.ids": "Cuenta de vendedor: koreaauto1 · anuncios en revisión",
+      "vc.k3.name": "EC21 Global B2B Marketplace",
+      "vc.k3.sub": "Perfil de empresa aprobado — koreaauto01 · Corea · empresa comercial · vendedor",
+      "vc.k3.ids": "Perfil aprobado el 2027-01-01",
+      "vc.k4.name": "Kompass Global Directory",
+      "vc.k4.sub": "Ficha de empresa — Union Motors Group Co., Ltd.",
+      "vc.k4.ids": "ID de empresa KR164625",
+      "vc.k5.name": "UNGM — United Nations Global Marketplace",
+      "vc.k5.sub": "Registro de proveedor de la ONU — Union Motors Group Co., Ltd.",
+      "vc.k5.ids": "ID de registro #1330224",
+      "vc.link_profile": "Perfil de la empresa ↗",
+      "vc.g.title": "Verifíquenos en 30 segundos",
+      "vc.g.step1.t": "Copie nuestro registro comercial",
+      "vc.g.step1.d": "Copie 848-86-02710 y compruébelo en el portal Hometax del Servicio Nacional de Impuestos de Corea (NTS).",
+      "vc.g.copy": "Copiar",
+      "vc.g.copied": "Copiado: 848-86-02710 ✓",
+      "vc.g.step2.t": "Compruebe o pida documentos",
+      "vc.g.step2.d": "Consulte el número en hometax.go.kr o pida por WhatsApp el Certificado de Registro Comercial oficial en PDF (사업자등록증) y el video de inspección de 7 puntos antes de cualquier depósito.",
+      "vc.g.nts_link": "hometax.go.kr ↗",
+      "vc.g.wa": "Pedir certificado por WhatsApp",
+      "vc.g.step3.t": "Pague solo a la cuenta de la empresa",
+      "vc.g.step3.d": "Escrow o T/T únicamente a la cuenta bancaria corporativa a nombre de Union Motors Group Co., Ltd. — nunca a una cuenta personal.",
+      "vc.g.acct_label": "Titular de la cuenta",
+      "hero.verify": "Empresa verificada · Reg. 848-86-02710 · EC21 aprobado · KOTRA buyKOREA · Ver los 5 →",
+      "wa.verify": "Hola K-Union Export, por favor envíenme el Certificado de Registro Comercial oficial (사업자등록증) y los documentos de inspección para verificar su empresa.",
       "inv.eyebrow": "Cotización transparente",
       "inv.title": "Estructura de factura — ejemplo",
       "inv.lead": "Cada cotización escrita sigue la misma estructura línea por línea, para que vea exactamente qué está pagando.",
@@ -3059,6 +3669,8 @@ ul{margin:0;padding:0;list-style:none}
       var msg;
       if (waKey === "general") {
         msg = t["wa.general"];
+      } else if (waKey === "verify") {
+        msg = t["wa.verify"];
       } else if (waKey === "g63") {
         msg = t["wa.g63"];
       } else if (waKey === "g63new") {
@@ -3091,6 +3703,7 @@ ul{margin:0;padding:0;list-style:none}
     try { window.localStorage.setItem(STORAGE_KEY, lang); } catch (e) { /* private mode */ }
 
     updateQuoteBuilder();
+    applyShowcaseFilter(currentFilter);
   }
 
   // Quote builder (V2): composes a pre-filled WhatsApp message in the active language
@@ -3100,6 +3713,39 @@ ul{margin:0;padding:0;list-style:none}
   var qbBudget = document.getElementById("qbBudget");
   var qbPreview = document.getElementById("qbPreview");
   var qbLink = document.getElementById("qbLink");
+  var qbGuide = document.getElementById("qbGuide");
+  var qbGuideName = document.getElementById("qbGuideName");
+  var qbGuideRows = document.getElementById("qbGuideRows");
+  var GUIDE_FEATURED = ["al", "uz", "do", "sa", "ge", "az"];
+  function guideRow(label, value) {
+    var row = document.createElement("div");
+    row.className = "qb-guide-row";
+    var k = document.createElement("span");
+    k.className = "qb-guide-k";
+    k.textContent = label;
+    var v = document.createElement("span");
+    v.className = "qb-guide-v";
+    v.textContent = value;
+    row.appendChild(k);
+    row.appendChild(v);
+    return row;
+  }
+  function updateDestinationGuide(destId, t) {
+    if (!qbGuide || !qbGuideRows) return;
+    qbGuideRows.textContent = "";
+    if (!destId || destId === "other") { qbGuide.hidden = true; return; }
+    if (qbGuideName) qbGuideName.textContent = t["mk." + destId + ".name"] || destId;
+    if (GUIDE_FEATURED.indexOf(destId) !== -1) {
+      qbGuideRows.appendChild(guideRow(t["quote.g_label_freight"] || "Freight", t["guide." + destId + ".freight"] || ""));
+      qbGuideRows.appendChild(guideRow(t["quote.g_label_tax"] || "Duty & tax", t["guide." + destId + ".tax"] || ""));
+      qbGuideRows.appendChild(guideRow(t["quote.g_label_trend"] || "Market", t["guide." + destId + ".trend"] || ""));
+    } else {
+      qbGuideRows.appendChild(guideRow(t["quote.g_label_rules"] || "Rules", t["mk." + destId + ".r1"] || ""));
+      qbGuideRows.appendChild(guideRow(t["quote.g_label_tax"] || "Duty & tax", t["mk." + destId + ".r2"] || ""));
+      qbGuideRows.appendChild(guideRow(t["quote.g_label_fit"] || "Best fit", t["mk." + destId + ".fit"] || ""));
+    }
+    qbGuide.hidden = false;
+  }
   function updateQuoteBuilder() {
     if (!qbCategory || !qbDestination || !qbPreview || !qbLink) return;
     var t = I18N[currentLang] || I18N.en;
@@ -3114,10 +3760,47 @@ ul{margin:0;padding:0;list-style:none}
       .replace("{budget}", budget || t["quote.msg_none"]);
     qbPreview.textContent = msg;
     qbLink.setAttribute("href", WA_BASE + encodeURIComponent(msg));
+    updateDestinationGuide(destId, t);
   }
   if (qbCategory) qbCategory.addEventListener("change", updateQuoteBuilder);
   if (qbDestination) qbDestination.addEventListener("change", updateQuoteBuilder);
   if (qbBudget) qbBudget.addEventListener("input", updateQuoteBuilder);
+
+  // Showcase quick filters (V5)
+  var currentFilter = "all";
+  var filterPills = document.querySelectorAll(".filter-pill");
+  var showcaseListings = document.querySelector(".g63-listings");
+  var showcaseCards = showcaseListings ? showcaseListings.querySelectorAll(".g63-card") : [];
+  var filterStatus = document.getElementById("filterStatus");
+  function applyShowcaseFilter(filter) {
+    if (!showcaseListings) return;
+    var t = I18N[currentLang] || I18N.en;
+    if (!filter) filter = "all";
+    currentFilter = filter;
+    var shown = 0;
+    for (var i = 0; i < showcaseCards.length; i++) {
+      var tags = (showcaseCards[i].getAttribute("data-tags") || "").split(/\s+/);
+      var match = filter === "all" || tags.indexOf(filter) !== -1;
+      showcaseCards[i].hidden = !match;
+      if (match) shown++;
+    }
+    showcaseListings.classList.toggle("is-filtered", filter !== "all");
+    for (var p = 0; p < filterPills.length; p++) {
+      var on = filterPills[p].getAttribute("data-filter") === filter;
+      filterPills[p].classList.toggle("active", on);
+      filterPills[p].setAttribute("aria-pressed", on ? "true" : "false");
+    }
+    if (filterStatus) {
+      filterStatus.textContent = filter === "all"
+        ? (t["filter.status_all"] || "Showing all 5 vehicles")
+        : (t["filter.status"] || "Showing {n} of {total} vehicles").replace("{n}", shown).replace("{total}", showcaseCards.length);
+    }
+  }
+  for (var fp = 0; fp < filterPills.length; fp++) {
+    filterPills[fp].addEventListener("click", function () {
+      applyShowcaseFilter(this.getAttribute("data-filter") || "all");
+    });
+  }
 
   // G63 & LX 700h export showcase lightbox (V3)
   var g63Galleries = {
@@ -3231,6 +3914,7 @@ ul{margin:0;padding:0;list-style:none}
     g63Index = i;
     g63Lightbox.hidden = false;
     document.documentElement.style.overflow = "hidden";
+    document.body.classList.add("lightbox-open");
     g63UpdateLightbox();
     if (g63LbClose) g63LbClose.focus();
   }
@@ -3239,6 +3923,7 @@ ul{margin:0;padding:0;list-style:none}
     if (!g63Lightbox || g63Lightbox.hidden) return;
     g63Lightbox.hidden = true;
     document.documentElement.style.overflow = "";
+    document.body.classList.remove("lightbox-open");
     if (g63LastFocus && g63LastFocus.focus) g63LastFocus.focus();
   }
 
@@ -3306,14 +3991,15 @@ ul{margin:0;padding:0;list-style:none}
     if (!menuBtn || !mobileNav) return;
     mobileNav.classList.remove("open");
     menuBtn.setAttribute("aria-expanded", "false");
+    document.body.classList.remove("menu-open");
     document.documentElement.style.removeProperty("overflow");
   }
   if (menuBtn && mobileNav) {
     menuBtn.addEventListener("click", function () {
       var open = mobileNav.classList.toggle("open");
       menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
-      if (open) document.documentElement.style.overflow = "hidden";
-      else document.documentElement.style.removeProperty("overflow");
+      if (open) { document.documentElement.style.overflow = "hidden"; document.body.classList.add("menu-open"); }
+      else { document.documentElement.style.removeProperty("overflow"); document.body.classList.remove("menu-open"); }
     });
     var mLinks = mobileNav.querySelectorAll("a");
     for (var ml = 0; ml < mLinks.length; ml++) mLinks[ml].addEventListener("click", closeMenu);
@@ -3330,6 +4016,41 @@ ul{margin:0;padding:0;list-style:none}
   }
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
+
+  // Verification center: copy the business registration number (V5b)
+  var vcCopyBtn = document.getElementById("vcCopyBtn");
+  var vcToast = document.getElementById("vcToast");
+  var vcToastTimer = null;
+  function showVcToast(text) {
+    if (!vcToast) return;
+    vcToast.textContent = text;
+    vcToast.classList.add("show");
+    if (vcToastTimer) clearTimeout(vcToastTimer);
+    vcToastTimer = setTimeout(function () { vcToast.classList.remove("show"); }, 2400);
+  }
+  function vcFallbackCopy(value) {
+    var ta = document.createElement("textarea");
+    ta.value = value;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "-1000px";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+  function vcCopyRegNo() {
+    var value = "848-86-02710";
+    var t = I18N[currentLang] || I18N.en;
+    var done = function () { showVcToast(t["vc.g.copied"] || "Copied: 848-86-02710"); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(value).then(done, function () { vcFallbackCopy(value); done(); });
+    } else {
+      vcFallbackCopy(value);
+      done();
+    }
+  }
+  if (vcCopyBtn) vcCopyBtn.addEventListener("click", vcCopyRegNo);
 
   // Init
   applyLang(detectLang());
