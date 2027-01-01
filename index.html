@@ -357,6 +357,53 @@ ul{margin:0;padding:0;list-style:none}
 .dl-txt strong{display:block;font-size:12.8px;font-weight:700;color:var(--navy);line-height:1.3}
 .dl-txt span{display:block;font-size:11.3px;color:var(--muted);line-height:1.35}
 
+/* ---------- V3: G63 export showcase + lightbox ---------- */
+.showcase{position:relative;background:radial-gradient(760px 420px at 88% 0%, rgba(245,165,36,.12), transparent 62%),radial-gradient(820px 460px at 0% 100%, rgba(111,183,255,.14), transparent 62%),linear-gradient(155deg,#07162B 0%,#0B1F3A 58%,#12305A 100%);color:#fff;overflow:hidden;border-top:1px solid rgba(245,165,36,.25)}
+.showcase::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.8),transparent 90%);mask-image:linear-gradient(180deg,rgba(0,0,0,.8),transparent 90%);pointer-events:none}
+.showcase .wrap{position:relative}
+.showcase .section-head{max-width:840px;margin-bottom:34px}
+.showcase .eyebrow{color:var(--amber)}
+.showcase h2{color:#fff}
+.showcase .lead{color:rgba(230,240,255,.84)}
+.g63-listings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.g63-card{display:flex;flex-direction:column;min-width:0;height:100%;background:linear-gradient(180deg,rgba(255,255,255,.065),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:18px;box-shadow:0 18px 42px rgba(2,10,22,.26)}
+.g63-spec{display:flex;flex-direction:column;gap:12px;margin-bottom:16px}
+.g63-spec-kicker{font-size:10.5px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--amber);margin-bottom:4px}
+.g63-spec-title{color:#fff;font-size:clamp(1.08rem,1.45vw,1.28rem);line-height:1.22;margin-bottom:9px}
+.g63-spec-tags{display:flex;flex-wrap:wrap;gap:7px}
+.g63-spec-tag{display:inline-flex;align-items:center;border-radius:999px;padding:5px 10px;font-size:11.8px;font-weight:800;line-height:1.4;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#EAF2FC}
+.g63-spec-tag-price{background:rgba(245,165,36,.16);border-color:rgba(245,165,36,.55);color:#FFD58A}
+.g63-spec-note{display:flex;gap:8px;align-items:flex-start;font-size:12.2px;line-height:1.5;color:rgba(230,240,255,.8);background:rgba(7,22,43,.32);border:1px solid rgba(255,255,255,.08);border-radius:10px;padding:10px 12px}
+.g63-spec-note svg{width:15px;height:15px;flex-shrink:0;margin-top:2px;color:var(--amber)}
+.g63-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.g63-grid--wide .g63-tile img{aspect-ratio:16/9;object-fit:contain;background:#08182E}
+.g63-grid--contain .g63-tile img{object-fit:contain;background:#08182E}
+.g63-tile{position:relative;display:block;width:100%;padding:0;border:1px solid rgba(255,255,255,.14);border-radius:14px;overflow:hidden;background:#0A1B33;cursor:zoom-in;box-shadow:0 12px 26px rgba(2,10,22,.24);transition:transform .2s,border-color .2s,box-shadow .2s;text-align:left;font:inherit;color:#fff}
+.g63-tile:hover{transform:translateY(-3px);border-color:rgba(245,165,36,.75);box-shadow:0 18px 36px rgba(2,10,22,.38)}
+.g63-tile img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .45s ease}
+.g63-tile:hover img{transform:scale(1.04)}
+.g63-tile:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.g63-tile-num{position:absolute;top:9px;left:9px;display:inline-flex;align-items:center;justify-content:center;min-width:30px;height:25px;padding:0 7px;border-radius:7px;background:rgba(7,22,43,.82);border:1px solid rgba(245,165,36,.65);color:var(--amber);font-size:10.5px;font-weight:800;letter-spacing:.07em;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.g63-tile-cap{position:absolute;left:0;right:0;bottom:0;padding:24px 10px 8px;font-size:11.3px;font-weight:700;line-height:1.3;color:#fff;background:linear-gradient(180deg,transparent,rgba(5,15,29,.9));text-shadow:0 1px 2px rgba(0,0,0,.4)}
+.g63-caption{display:flex;gap:10px;align-items:flex-start;margin-top:22px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.13);border-left:4px solid var(--amber);border-radius:12px;padding:14px 18px;font-size:13.2px;line-height:1.55;color:rgba(230,240,255,.86)}
+.g63-caption svg{width:18px;height:18px;flex-shrink:0;margin-top:2px;color:var(--amber)}
+.g63-ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:16px}
+.g63-ctas .btn{padding:12px 14px;font-size:13px}
+.g63-ctas .btn-amber{flex:1 1 auto;justify-content:center}
+.g63-lightbox{position:fixed;inset:0;z-index:300;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(3,10,20,.93);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.g63-lightbox[hidden]{display:none}
+.g63-lb-dialog{position:relative;width:min(1100px,100%);max-height:100%;display:flex;flex-direction:column;gap:12px}
+.g63-lb-frame{position:relative;background:#061426;border:1px solid rgba(255,255,255,.16);border-radius:16px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center}
+.g63-lb-frame img{width:auto;max-width:100%;max-height:78vh;height:auto;object-fit:contain;background:#061426}
+.g63-lb-close{position:absolute;top:-14px;right:-14px;z-index:2;width:42px;height:42px;border-radius:50%;border:1px solid rgba(245,165,36,.7);background:#0B1F3A;color:#fff;font-size:24px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.g63-lb-close:hover{background:var(--amber);color:#08182E}
+.g63-lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.22);background:rgba(7,22,43,.78);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:22px;line-height:1;transition:background .15s,border-color .15s,color .15s}
+.g63-lb-nav:hover{background:var(--amber);color:#08182E;border-color:var(--amber)}
+.g63-lb-prev{left:12px}.g63-lb-next{right:12px}
+.g63-lb-meta{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0 4px;color:#fff}
+.g63-lb-caption{font-size:13.5px;font-weight:600;color:rgba(235,243,255,.92)}
+.g63-lb-counter{font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--amber);white-space:nowrap}
+
 /* ---------- Responsive ---------- */
 @media (max-width:1059px){
   .main-nav{display:none}
@@ -408,6 +455,7 @@ ul{margin:0;padding:0;list-style:none}
 }
 /* ---------- V2 responsive ---------- */
 @media (max-width:1024px){
+  .g63-listings{grid-template-columns:1fr}
   .quote-card{grid-template-columns:1fr;padding:26px}
   .proof-grid{grid-template-columns:1fr;gap:22px}
   .mk-grid{grid-template-columns:1fr 1fr}
@@ -422,6 +470,22 @@ ul{margin:0;padding:0;list-style:none}
   .inv-num{width:34px;height:34px;font-size:11.5px;border-radius:10px}
 }
 @media (max-width:560px){
+  .g63-card{padding:16px;border-radius:16px}
+  .g63-spec-tag{font-size:11.2px}
+  .g63-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .g63-grid--wide{grid-template-columns:1fr}
+  .g63-tile{border-radius:12px}
+  .g63-tile-num{top:8px;left:8px;min-width:28px;height:24px;font-size:10px}
+  .g63-tile-cap{display:none}
+  .g63-grid--wide .g63-tile-cap{display:block}
+  .g63-ctas .btn{width:100%}
+  .g63-lightbox{padding:12px}
+  .g63-lb-dialog{gap:8px}
+  .g63-lb-close{top:-10px;right:-6px;width:38px;height:38px}
+  .g63-lb-nav{width:38px;height:38px;font-size:19px}
+  .g63-lb-prev{left:8px}.g63-lb-next{right:8px}
+  .g63-lb-frame img{max-height:70vh}
+  .g63-lb-caption{font-size:12.5px}
   .quote-card{padding:20px 16px;border-radius:16px}
   .qb-form{gap:12px}
   .proof-list{gap:10px}
@@ -662,6 +726,230 @@ ul{margin:0;padding:0;list-style:none}
     </p>
   </div>
 </section>
+
+<!-- ================= G63 EXPORT SHOWCASE (V3) ================= -->
+<section class="section showcase" id="showcase">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow" data-i18n="showcase.eyebrow">Featured export showcase</p>
+      <h2 data-i18n="showcase.title">Featured Export Showcase — Mercedes-AMG G63 &amp; Lexus LX 700h</h2>
+      <p class="lead" data-i18n="showcase.lead">Three listings from Korea — a 2026 Mercedes-AMG G63 MANUFAKTUR, a Brand-New Mercedes-AMG G63 and a Brand-New Lexus LX 700h (7-Seater Hybrid). Tap any photo to view it larger.</p>
+    </div>
+
+    <div class="g63-listings">
+      <!-- Card 1: 2026 MANUFAKTUR -->
+      <article class="g63-card" id="g63-manufaktur">
+        <div class="g63-spec">
+          <div class="g63-spec-main">
+            <p class="g63-spec-kicker" data-i18n="showcase.spec_kicker">Export offer from Korea</p>
+            <h3 class="g63-spec-title" data-i18n="showcase.unit_title">Mercedes-AMG G63 MANUFAKTUR</h3>
+            <div class="g63-spec-tags">
+              <span class="g63-spec-tag" data-i18n="showcase.unit_year">2026 Model</span>
+              <span class="g63-spec-tag g63-spec-tag-price" data-i18n="showcase.unit_price">₩280,000,000 KRW (0% export base)</span>
+            </div>
+          </div>
+          <p class="g63-spec-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.01"/></svg>
+            <span data-i18n="showcase.unit_note">Confirm final availability, shipping &amp; destination terms via WhatsApp; excludes ocean freight &amp; import duties.</span>
+          </p>
+        </div>
+
+        <div class="g63-grid" data-gallery="manufaktur">
+          <button class="g63-tile" type="button" data-gallery="manufaktur" data-g63-index="0" data-cap-key="showcase.p1.cap" aria-haspopup="dialog" aria-label="Open photo 1: Rear view with K-Union Export plate">
+            <img src="assets/g63/01-g63-rear-k-union.jpg" alt="Rear view of a grey Mercedes-AMG G63 with a K-Union Export plate, parked outside a warehouse in Korea" width="1200" height="900" loading="lazy" decoding="async" data-i18n-alt="showcase.p1.alt">
+            <span class="g63-tile-num">01</span>
+            <span class="g63-tile-cap" data-i18n="showcase.p1.cap">Rear view · K-Union Export plate</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="manufaktur" data-g63-index="1" data-cap-key="showcase.p2.cap" aria-haspopup="dialog" aria-label="Open photo 2: Front view with K-Union Export plate">
+            <img src="assets/g63/02-g63-front-k-union.jpg" alt="Front view of a grey Mercedes-AMG G63 with a K-Union Export plate, parked outside a warehouse in Korea" width="1200" height="900" loading="lazy" decoding="async" data-i18n-alt="showcase.p2.alt">
+            <span class="g63-tile-num">02</span>
+            <span class="g63-tile-cap" data-i18n="showcase.p2.cap">Front view · K-Union Export plate</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="manufaktur" data-g63-index="2" data-cap-key="showcase.p3.cap" aria-haspopup="dialog" aria-label="Open photo 3: Front seats and cabin">
+            <img src="assets/g63/03-g63-interior-front.jpg" alt="Red leather front seats and black cabin of a Mercedes-AMG G63" width="1200" height="900" loading="lazy" decoding="async" data-i18n-alt="showcase.p3.alt">
+            <span class="g63-tile-num">03</span>
+            <span class="g63-tile-cap" data-i18n="showcase.p3.cap">Front seats and cabin</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="manufaktur" data-g63-index="3" data-cap-key="showcase.p4.cap" aria-haspopup="dialog" aria-label="Open photo 4: AMG wheel and tire detail">
+            <img src="assets/g63/04-g63-amg-wheel.jpg" alt="Close-up of a silver AMG wheel, tire and brake on a grey Mercedes-AMG G63" width="1200" height="900" loading="lazy" decoding="async" data-i18n-alt="showcase.p4.alt">
+            <span class="g63-tile-num">04</span>
+            <span class="g63-tile-cap" data-i18n="showcase.p4.cap">AMG wheel and tire detail</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="manufaktur" data-g63-index="4" data-cap-key="showcase.p5.cap" aria-haspopup="dialog" aria-label="Open photo 5: Rear seats">
+            <img src="assets/g63/05-g63-interior-rear.jpg" alt="Red leather rear seats of a Mercedes-AMG G63" width="1200" height="900" loading="lazy" decoding="async" data-i18n-alt="showcase.p5.alt">
+            <span class="g63-tile-num">05</span>
+            <span class="g63-tile-cap" data-i18n="showcase.p5.cap">Rear seats</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="manufaktur" data-g63-index="5" data-cap-key="showcase.p6.cap" aria-haspopup="dialog" aria-label="Open photo 6: Cockpit and steering wheel">
+            <img src="assets/g63/06-g63-cockpit.jpg" alt="Black Mercedes-AMG steering wheel and digital cockpit with red leather trim" width="1200" height="900" loading="lazy" decoding="async" data-i18n-alt="showcase.p6.alt">
+            <span class="g63-tile-num">06</span>
+            <span class="g63-tile-cap" data-i18n="showcase.p6.cap">Cockpit and steering wheel</span>
+          </button>
+        </div>
+
+        <div class="g63-ctas">
+          <a class="btn btn-amber" data-wa="g63" href="https://wa.me/821021530444?text=Hello%20K-Union%20Export%2C%20I%20am%20interested%20in%20the%202026%20Mercedes-AMG%20G63%20MANUFAKTUR%20(KRW%20280%2C000%2C000).%20Please%20confirm%20final%20availability%2C%20shipping%20and%20destination%20terms." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            <span data-i18n="showcase.cta_whatsapp">Ask about the 2026 MANUFAKTUR on WhatsApp</span>
+          </a>
+          <a class="btn btn-ghost" href="#quote">
+            <span data-i18n="showcase.cta_quote">Build a quote</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Card 2: Brand-New G63 -->
+      <article class="g63-card" id="g63-brand-new">
+        <div class="g63-spec">
+          <div class="g63-spec-main">
+            <p class="g63-spec-kicker" data-i18n="showcase.bn.kicker">Brand-new allocation from Korea</p>
+            <h3 class="g63-spec-title" data-i18n="showcase.bn.title">Brand-New Mercedes-AMG G63</h3>
+            <div class="g63-spec-tags">
+              <span class="g63-spec-tag" data-i18n="showcase.bn.condition">Factory wrap · 26 km</span>
+              <span class="g63-spec-tag g63-spec-tag-price" data-i18n="showcase.bn.price">₩243,000,000 KRW (0% export base)</span>
+              <span class="g63-spec-tag" data-i18n="showcase.bn.allocation">6 units — Black/Brown ×2, Black/Red ×2, Black/Beige ×2</span>
+              <span class="g63-spec-tag" data-i18n="showcase.bn.docs">Export documents: 3 weeks (서류 3주)</span>
+            </div>
+          </div>
+          <p class="g63-spec-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.01"/></svg>
+            <span data-i18n="showcase.bn.note">Confirm current unit allocation, FX &amp; freight via WhatsApp; excludes ocean freight &amp; import duties.</span>
+          </p>
+        </div>
+
+        <div class="g63-grid g63-grid--wide" data-gallery="brandnew">
+          <button class="g63-tile" type="button" data-gallery="brandnew" data-g63-index="0" data-cap-key="showcase.bn1.cap" aria-haspopup="dialog" aria-label="Open photo 1: Front view with factory wrap">
+            <img src="assets/g63-new/01-front.jpg" alt="Front view of a black brand-new Mercedes-AMG G63 with white factory wrap on the hood, parked outside a dealer in Korea" width="1200" height="540" loading="lazy" decoding="async" data-i18n-alt="showcase.bn1.alt">
+            <span class="g63-tile-num">01</span>
+            <span class="g63-tile-cap" data-i18n="showcase.bn1.cap">Front view · factory wrap</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="brandnew" data-g63-index="1" data-cap-key="showcase.bn2.cap" aria-haspopup="dialog" aria-label="Open photo 2: Front three-quarter view">
+            <img src="assets/g63-new/02-front-3q.jpg" alt="Front three-quarter view of a black brand-new Mercedes-AMG G63 with factory wrap and AMG wheels" width="1200" height="540" loading="lazy" decoding="async" data-i18n-alt="showcase.bn2.alt">
+            <span class="g63-tile-num">02</span>
+            <span class="g63-tile-cap" data-i18n="showcase.bn2.cap">Front three-quarter view</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="brandnew" data-g63-index="2" data-cap-key="showcase.bn3.cap" aria-haspopup="dialog" aria-label="Open photo 3: Side profile">
+            <img src="assets/g63-new/03-side.jpg" alt="Side profile of a black brand-new Mercedes-AMG G63 with silver AMG wheels and red brake calipers" width="1200" height="540" loading="lazy" decoding="async" data-i18n-alt="showcase.bn3.alt">
+            <span class="g63-tile-num">03</span>
+            <span class="g63-tile-cap" data-i18n="showcase.bn3.cap">Side profile</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="brandnew" data-g63-index="3" data-cap-key="showcase.bn4.cap" aria-haspopup="dialog" aria-label="Open photo 4: Rear quarter and wheel detail">
+            <img src="assets/g63-new/04-rear.jpg" alt="Rear quarter panel and silver AMG rear wheel with red brake caliper on a black Mercedes-AMG G63" width="1200" height="540" loading="lazy" decoding="async" data-i18n-alt="showcase.bn4.alt">
+            <span class="g63-tile-num">04</span>
+            <span class="g63-tile-cap" data-i18n="showcase.bn4.cap">Rear quarter · wheel detail</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="brandnew" data-g63-index="4" data-cap-key="showcase.bn5.cap" aria-haspopup="dialog" aria-label="Open photo 5: Dashboard and infotainment">
+            <img src="assets/g63-new/05-cockpit.jpg" alt="Black dashboard, air vents and infotainment screen inside a brand-new Mercedes-AMG G63" width="1200" height="540" loading="lazy" decoding="async" data-i18n-alt="showcase.bn5.alt">
+            <span class="g63-tile-num">05</span>
+            <span class="g63-tile-cap" data-i18n="showcase.bn5.cap">Dashboard and infotainment</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="brandnew" data-g63-index="5" data-cap-key="showcase.bn6.cap" aria-haspopup="dialog" aria-label="Open photo 6: Odometer showing 26 km">
+            <img src="assets/g63-new/06-odometer-26km.jpg" alt="Digital instrument cluster of a brand-new Mercedes-AMG G63 showing 26 km on the odometer" width="1200" height="540" loading="lazy" decoding="async" data-i18n-alt="showcase.bn6.alt">
+            <span class="g63-tile-num">06</span>
+            <span class="g63-tile-cap" data-i18n="showcase.bn6.cap">Odometer · 26 km</span>
+          </button>
+        </div>
+
+        <div class="g63-ctas">
+          <a class="btn btn-amber" data-wa="g63new" href="https://wa.me/821021530444?text=Hello%20K-Union%20Export%2C%20I%20am%20interested%20in%20the%20Brand-New%20G63%20(KRW%20243%2C000%2C000).%20Please%20confirm%20current%20unit%20allocation%2C%20FX%20and%20freight." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            <span data-i18n="showcase.bn.cta">Ask about Brand-New G63 on WhatsApp</span>
+          </a>
+          <a class="btn btn-ghost" href="#quote">
+            <span data-i18n="showcase.cta_quote">Build a quote</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </article>
+      <!-- Card 3: Brand-New Lexus LX 700h -->
+      <article class="g63-card" id="lx700h">
+        <div class="g63-spec">
+          <div class="g63-spec-main">
+            <p class="g63-spec-kicker" data-i18n="showcase.lx.kicker">Brand-new hybrid SUV from Korea</p>
+            <h3 class="g63-spec-title" data-i18n="showcase.lx.title">Brand-New Lexus LX 700h (7-Seater Hybrid)</h3>
+            <div class="g63-spec-tags">
+              <span class="g63-spec-tag" data-i18n="showcase.lx.mfg">2025-12 Mfg · 4 km</span>
+              <span class="g63-spec-tag" data-i18n="showcase.lx.trim">Grey / Tan leather · factory wrap · Made in Japan</span>
+              <span class="g63-spec-tag g63-spec-tag-price" data-i18n="showcase.lx.price">₩190,000,000 KRW (VAT included)</span>
+              <span class="g63-spec-tag" data-i18n="showcase.lx.vin">VIN available on WhatsApp inquiry</span>
+            </div>
+          </div>
+          <p class="g63-spec-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.01"/></svg>
+            <span data-i18n="showcase.lx.note">Confirm current availability, FX &amp; freight via WhatsApp; excludes ocean freight &amp; import duties.</span>
+          </p>
+        </div>
+
+        <div class="g63-grid g63-grid--contain" data-gallery="lx700h">
+          <button class="g63-tile" type="button" data-gallery="lx700h" data-g63-index="0" data-cap-key="showcase.lx1.cap" aria-haspopup="dialog" aria-label="Open photo 1: Front three-quarter view">
+            <img src="assets/lx700h/01-front-3q.jpg" alt="Front three-quarter view of a grey Lexus LX 700h with factory wrap parked outdoors in Korea" width="1200" height="900" loading="lazy" decoding="async" data-i18n-alt="showcase.lx1.alt">
+            <span class="g63-tile-num">01</span>
+            <span class="g63-tile-cap" data-i18n="showcase.lx1.cap">Front three-quarter view</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="lx700h" data-g63-index="1" data-cap-key="showcase.lx2.cap" aria-haspopup="dialog" aria-label="Open photo 2: Rear view">
+            <img src="assets/lx700h/02-rear.jpg" alt="Rear view of a grey Lexus LX 700h with Lexus and LX 700h badges" width="1200" height="900" loading="lazy" decoding="async" data-i18n-alt="showcase.lx2.alt">
+            <span class="g63-tile-num">02</span>
+            <span class="g63-tile-cap" data-i18n="showcase.lx2.cap">Rear view</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="lx700h" data-g63-index="2" data-cap-key="showcase.lx3.cap" aria-haspopup="dialog" aria-label="Open photo 3: Rear seats with tan leather">
+            <img src="assets/lx700h/03-side.jpg" alt="Tan leather second-row seats with protective covers inside a Lexus LX 700h" width="1200" height="900" loading="lazy" decoding="async" data-i18n-alt="showcase.lx3.alt">
+            <span class="g63-tile-num">03</span>
+            <span class="g63-tile-cap" data-i18n="showcase.lx3.cap">Rear seats · tan leather</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="lx700h" data-g63-index="3" data-cap-key="showcase.lx4.cap" aria-haspopup="dialog" aria-label="Open photo 4: Door-jamb label with VIN on request">
+            <img src="assets/lx700h/04-engine.jpg" alt="Door-jamb manufacturer label with the VIN redacted on a grey Lexus LX 700h" width="1050" height="1400" loading="lazy" decoding="async" data-i18n-alt="showcase.lx4.alt">
+            <span class="g63-tile-num">04</span>
+            <span class="g63-tile-cap" data-i18n="showcase.lx4.cap">Door-jamb label · VIN on request</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="lx700h" data-g63-index="4" data-cap-key="showcase.lx5.cap" aria-haspopup="dialog" aria-label="Open photo 5: Odometer showing 4 km">
+            <img src="assets/lx700h/05-cockpit.jpg" alt="Digital instrument cluster of a Lexus LX 700h showing 4 km" width="1200" height="900" loading="lazy" decoding="async" data-i18n-alt="showcase.lx5.alt">
+            <span class="g63-tile-num">05</span>
+            <span class="g63-tile-cap" data-i18n="showcase.lx5.cap">Odometer · 4 km</span>
+          </button>
+          <button class="g63-tile" type="button" data-gallery="lx700h" data-g63-index="5" data-cap-key="showcase.lx6.cap" aria-haspopup="dialog" aria-label="Open photo 6: Overhead console and front cabin">
+            <img src="assets/lx700h/06-odometer-4km.jpg" alt="Overhead console, rear-view mirror and dashboard display inside a Lexus LX 700h" width="1050" height="1400" loading="lazy" decoding="async" data-i18n-alt="showcase.lx6.alt">
+            <span class="g63-tile-num">06</span>
+            <span class="g63-tile-cap" data-i18n="showcase.lx6.cap">Overhead console and front cabin</span>
+          </button>
+        </div>
+
+        <div class="g63-ctas">
+          <a class="btn btn-amber" data-wa="lx700h" href="https://wa.me/821021530444?text=Hello%20K-Union%20Export%2C%20I%20am%20interested%20in%20the%202025%20Lexus%20LX%20700h%20(KRW%20190%2C000%2C000).%20Please%20confirm%20current%20availability%2C%20FX%20and%20freight." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            <span data-i18n="showcase.lx.cta">Ask about LX 700h on WhatsApp</span>
+          </a>
+          <a class="btn btn-ghost" href="#quote">
+            <span data-i18n="showcase.cta_quote">Build a quote</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="g63-caption">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.01"/></svg>
+      <span data-i18n="showcase.caption">Reference export showcase from Korea — confirm actual unit availability, inspection report, and FOB/CIF quote via WhatsApp.</span>
+    </p>
+  </div>
+</section>
+
+<!-- G63 lightbox viewer -->
+<div class="g63-lightbox" id="g63Lightbox" role="dialog" aria-modal="true" aria-label="Mercedes-AMG G63 photo viewer" data-i18n-aria="showcase.lightbox_aria" hidden>
+  <div class="g63-lb-dialog">
+    <div class="g63-lb-frame">
+      <button class="g63-lb-close" id="g63LbClose" type="button" aria-label="Close image viewer" data-i18n-aria="showcase.close">×</button>
+      <button class="g63-lb-nav g63-lb-prev" id="g63LbPrev" type="button" aria-label="Previous photo" data-i18n-aria="showcase.prev">‹</button>
+      <img id="g63LbImg" src="assets/g63/01-g63-rear-k-union.jpg" alt="Rear view of a grey Mercedes-AMG G63 with a K-Union Export plate, parked outside a warehouse in Korea" width="1200" height="900">
+      <button class="g63-lb-nav g63-lb-next" id="g63LbNext" type="button" aria-label="Next photo" data-i18n-aria="showcase.next">›</button>
+    </div>
+    <div class="g63-lb-meta">
+      <span class="g63-lb-caption" id="g63LbCaption">Rear view · K-Union Export plate</span>
+      <span class="g63-lb-counter" id="g63LbCounter">1 / 6</span>
+    </div>
+  </div>
+</div>
 
 <!-- ================= QUOTE BUILDER (V2) ================= -->
 <section class="section quote" id="quote">
@@ -1383,7 +1671,79 @@ ul{margin:0;padding:0;list-style:none}
       "proof.sla_desc": "Every day, 08:00–22:00 KST (UTC+9), we aim to answer every WhatsApp message within 60 minutes. Messages sent outside these hours are answered from 08:00 the next morning.",
       "proof.sla_note": "We reply from Incheon, Korea — please note the KST time difference.",
       "dl.title": "Official company profile (PDF)",
-      "dl.desc": "Two-page company profile in four languages — company facts, export process and the six product lines. Send it to your team or your broker."
+      "dl.desc": "Two-page company profile in four languages — company facts, export process and the six product lines. Send it to your team or your broker.",
+      "showcase.eyebrow": "Featured export showcase",
+      "showcase.title": "Featured Export Showcase — Mercedes-AMG G63 & Lexus LX 700h",
+      "showcase.lead": "Three listings from Korea — a 2026 Mercedes-AMG G63 MANUFAKTUR, a Brand-New Mercedes-AMG G63 and a Brand-New Lexus LX 700h (7-Seater Hybrid). Tap any photo to view it larger.",
+      "showcase.spec_kicker": "Export offer from Korea",
+      "showcase.unit_title": "Mercedes-AMG G63 MANUFAKTUR",
+      "showcase.unit_year": "2026 Model",
+      "showcase.unit_price": "₩280,000,000 KRW (0% export base)",
+      "showcase.unit_note": "Confirm final availability, shipping & destination terms via WhatsApp; excludes ocean freight & import duties.",
+      "showcase.caption": "Reference export showcase from Korea — confirm actual unit availability, inspection report, and FOB/CIF quote via WhatsApp.",
+      "showcase.cta_whatsapp": "Ask about the 2026 MANUFAKTUR on WhatsApp",
+      "showcase.cta_quote": "Build a quote",
+      "showcase.open_photo": "Open photo {n}: {cap}",
+      "showcase.lightbox_aria": "Mercedes-AMG G63 photo viewer",
+      "showcase.close": "Close image viewer",
+      "showcase.prev": "Previous photo",
+      "showcase.next": "Next photo",
+      "showcase.counter": "{n} / {total}",
+      "showcase.p1.cap": "Rear view · K-Union Export plate",
+      "showcase.p1.alt": "Rear view of a grey Mercedes-AMG G63 with a K-Union Export plate, parked outside a warehouse in Korea",
+      "showcase.p2.cap": "Front view · K-Union Export plate",
+      "showcase.p2.alt": "Front view of a grey Mercedes-AMG G63 with a K-Union Export plate, parked outside a warehouse in Korea",
+      "showcase.p3.cap": "Front seats and cabin",
+      "showcase.p3.alt": "Red leather front seats and black cabin of a Mercedes-AMG G63",
+      "showcase.p4.cap": "AMG wheel and tire detail",
+      "showcase.p4.alt": "Close-up of a silver AMG wheel, tire and brake on a grey Mercedes-AMG G63",
+      "showcase.p5.cap": "Rear seats",
+      "showcase.p5.alt": "Red leather rear seats of a Mercedes-AMG G63",
+      "showcase.p6.cap": "Cockpit and steering wheel",
+      "showcase.p6.alt": "Black Mercedes-AMG steering wheel and digital cockpit with red leather trim",
+      "wa.g63": "Hello K-Union Export, I am interested in the 2026 Mercedes-AMG G63 MANUFAKTUR (KRW 280,000,000). Please confirm final availability, shipping and destination terms. Destination port: ... ",
+      "showcase.bn.kicker": "Brand-new allocation from Korea",
+      "showcase.bn.title": "Brand-New Mercedes-AMG G63",
+      "showcase.bn.condition": "Factory wrap · 26 km",
+      "showcase.bn.price": "₩243,000,000 KRW (0% export base)",
+      "showcase.bn.allocation": "6 units — Black/Brown ×2, Black/Red ×2, Black/Beige ×2",
+      "showcase.bn.docs": "Export documents: 3 weeks (서류 3주)",
+      "showcase.bn.note": "Confirm current unit allocation, FX & freight via WhatsApp; excludes ocean freight & import duties.",
+      "showcase.bn.cta": "Ask about Brand-New G63 on WhatsApp",
+      "showcase.bn1.cap": "Front view · factory wrap",
+      "showcase.bn1.alt": "Front view of a black brand-new Mercedes-AMG G63 with white factory wrap on the hood, parked outside a dealer in Korea",
+      "showcase.bn2.cap": "Front three-quarter view",
+      "showcase.bn2.alt": "Front three-quarter view of a black brand-new Mercedes-AMG G63 with factory wrap and AMG wheels",
+      "showcase.bn3.cap": "Side profile",
+      "showcase.bn3.alt": "Side profile of a black brand-new Mercedes-AMG G63 with silver AMG wheels and red brake calipers",
+      "showcase.bn4.cap": "Rear quarter · wheel detail",
+      "showcase.bn4.alt": "Rear quarter panel and silver AMG rear wheel with red brake caliper on a black Mercedes-AMG G63",
+      "showcase.bn5.cap": "Dashboard and infotainment",
+      "showcase.bn5.alt": "Black dashboard, air vents and infotainment screen inside a brand-new Mercedes-AMG G63",
+      "showcase.bn6.cap": "Odometer · 26 km",
+      "showcase.bn6.alt": "Digital instrument cluster of a brand-new Mercedes-AMG G63 showing 26 km on the odometer",
+      "wa.g63new": "Hello K-Union Export, I am interested in the Brand-New G63 (KRW 243,000,000). Please confirm current unit allocation, FX and freight. Destination port: ... ",
+      "showcase.lx.kicker": "Brand-new hybrid SUV from Korea",
+      "showcase.lx.title": "Brand-New Lexus LX 700h (7-Seater Hybrid)",
+      "showcase.lx.mfg": "2025-12 Mfg · 4 km",
+      "showcase.lx.trim": "Grey / Tan leather · factory wrap · Made in Japan",
+      "showcase.lx.price": "₩190,000,000 KRW (VAT included)",
+      "showcase.lx.vin": "VIN available on WhatsApp inquiry",
+      "showcase.lx.note": "Confirm current availability, FX & freight via WhatsApp; excludes ocean freight & import duties.",
+      "showcase.lx.cta": "Ask about LX 700h on WhatsApp",
+      "showcase.lx1.cap": "Front three-quarter view",
+      "showcase.lx1.alt": "Front three-quarter view of a grey Lexus LX 700h with factory wrap parked outdoors in Korea",
+      "showcase.lx2.cap": "Rear view",
+      "showcase.lx2.alt": "Rear view of a grey Lexus LX 700h with Lexus and LX 700h badges",
+      "showcase.lx3.cap": "Rear seats · tan leather",
+      "showcase.lx3.alt": "Tan leather second-row seats with protective covers inside a Lexus LX 700h",
+      "showcase.lx4.cap": "Door-jamb label · VIN on request",
+      "showcase.lx4.alt": "Door-jamb manufacturer label with the VIN redacted on a grey Lexus LX 700h",
+      "showcase.lx5.cap": "Odometer · 4 km",
+      "showcase.lx5.alt": "Digital instrument cluster of a Lexus LX 700h showing 4 km",
+      "showcase.lx6.cap": "Overhead console and front cabin",
+      "showcase.lx6.alt": "Overhead console, rear-view mirror and dashboard display inside a Lexus LX 700h",
+      "wa.lx700h": "Hello K-Union Export, I am interested in the 2025 Lexus LX 700h (KRW 190,000,000). Please confirm current availability, FX and freight. Destination port: ... "
     },
 
     ru: {
@@ -1626,7 +1986,79 @@ ul{margin:0;padding:0;list-style:none}
       "proof.sla_desc": "Ежедневно, 08:00–22:00 KST (UTC+9), мы стараемся ответить на каждое сообщение в WhatsApp в течение 60 минут. Сообщения, пришедшие вне этих часов, получают ответ с 08:00 следующего утра.",
       "proof.sla_note": "Отвечаем из Инчхона, Корея — учитывайте разницу часовых поясов.",
       "dl.title": "Официальный профиль компании (PDF)",
-      "dl.desc": "Профиль компании на 2 страницы на четырёх языках — факты о компании, процесс экспорта и шесть товарных линий. Можно отправить команде или брокеру."
+      "dl.desc": "Профиль компании на 2 страницы на четырёх языках — факты о компании, процесс экспорта и шесть товарных линий. Можно отправить команде или брокеру.",
+      "showcase.eyebrow": "Витрина экспорта",
+      "showcase.title": "Витрина экспорта — Mercedes-AMG G63 и Lexus LX 700h",
+      "showcase.lead": "Три предложения из Кореи — Mercedes-AMG G63 MANUFAKTUR 2026 года, новый Mercedes-AMG G63 и новый Lexus LX 700h (7-местный гибрид). Нажмите на любое фото, чтобы увеличить.",
+      "showcase.spec_kicker": "Экспортное предложение из Кореи",
+      "showcase.unit_title": "Mercedes-AMG G63 MANUFAKTUR",
+      "showcase.unit_year": "2026 модельный год",
+      "showcase.unit_price": "₩280,000,000 KRW (0% экспортная база)",
+      "showcase.unit_note": "Окончательное наличие, условия доставки и прибытия в страну назначения уточняйте в WhatsApp; океанский фрахт и импортные пошлины не включены.",
+      "showcase.caption": "Пример экспортной витрины из Кореи — уточните фактическое наличие конкретного автомобиля, отчёт о проверке и цену FOB/CIF в WhatsApp.",
+      "showcase.cta_whatsapp": "Узнать о MANUFAKTUR 2026 в WhatsApp",
+      "showcase.cta_quote": "Рассчитать запрос",
+      "showcase.open_photo": "Открыть фото {n}: {cap}",
+      "showcase.lightbox_aria": "Просмотр фото Mercedes-AMG G63",
+      "showcase.close": "Закрыть просмотр",
+      "showcase.prev": "Предыдущее фото",
+      "showcase.next": "Следующее фото",
+      "showcase.counter": "{n} / {total}",
+      "showcase.p1.cap": "Вид сзади · номер K-Union Export",
+      "showcase.p1.alt": "Вид сзади серого Mercedes-AMG G63 с номером K-Union Export на стоянке у склада в Корее",
+      "showcase.p2.cap": "Вид спереди · номер K-Union Export",
+      "showcase.p2.alt": "Вид спереди серого Mercedes-AMG G63 с номером K-Union Export на стоянке у склада в Корее",
+      "showcase.p3.cap": "Передние сиденья и салон",
+      "showcase.p3.alt": "Передние сиденья из красной кожи и чёрный салон Mercedes-AMG G63",
+      "showcase.p4.cap": "Деталь диска и шины AMG",
+      "showcase.p4.alt": "Крупный план серебристого диска AMG, шины и тормозного диска серого Mercedes-AMG G63",
+      "showcase.p5.cap": "Задние сиденья",
+      "showcase.p5.alt": "Задние сиденья из красной кожи в Mercedes-AMG G63",
+      "showcase.p6.cap": "Приборная панель и руль",
+      "showcase.p6.alt": "Чёрный руль Mercedes-AMG и цифровая приборная панель с красной кожаной отделкой",
+      "wa.g63": "Здравствуйте, K-Union Export! Меня интересует 2026 Mercedes-AMG G63 MANUFAKTUR (KRW 280,000,000). Пожалуйста, подтвердите окончательное наличие, условия доставки и прибытия в страну назначения. Порт назначения: ... ",
+      "showcase.bn.kicker": "Новое поступление из Кореи",
+      "showcase.bn.title": "Новый Mercedes-AMG G63",
+      "showcase.bn.condition": "Заводская плёнка · 26 км",
+      "showcase.bn.price": "₩243,000,000 KRW (0% экспортная база)",
+      "showcase.bn.allocation": "6 единиц — чёрный/коричневый ×2, чёрный/красный ×2, чёрный/бежевый ×2",
+      "showcase.bn.docs": "Экспортные документы: 3 недели (서류 3주)",
+      "showcase.bn.note": "Уточняйте текущее распределение автомобилей, курс валюты и фрахт в WhatsApp; океанский фрахт и импортные пошлины не включены.",
+      "showcase.bn.cta": "Узнать о новом G63 в WhatsApp",
+      "showcase.bn1.cap": "Вид спереди · заводская плёнка",
+      "showcase.bn1.alt": "Вид спереди нового чёрного Mercedes-AMG G63 с белой заводской плёнкой на капоте на стоянке у дилера в Корее",
+      "showcase.bn2.cap": "Вид спереди под углом",
+      "showcase.bn2.alt": "Вид спереди под углом на новый чёрный Mercedes-AMG G63 с заводской плёнкой и дисками AMG",
+      "showcase.bn3.cap": "Вид сбоку",
+      "showcase.bn3.alt": "Вид сбоку на новый чёрный Mercedes-AMG G63 с серебристыми дисками AMG и красными тормозными суппортами",
+      "showcase.bn4.cap": "Задняя часть · деталь колеса",
+      "showcase.bn4.alt": "Заднее крыло и заднее серебристое колесо AMG с красным суппортом на чёрном Mercedes-AMG G63",
+      "showcase.bn5.cap": "Приборная панель и мультимедиа",
+      "showcase.bn5.alt": "Чёрная приборная панель, дефлекторы и экран мультимедиа в новом Mercedes-AMG G63",
+      "showcase.bn6.cap": "Одометр · 26 км",
+      "showcase.bn6.alt": "Цифровая приборная панель нового Mercedes-AMG G63 с пробегом 26 км",
+      "wa.g63new": "Здравствуйте, K-Union Export! Меня интересует Brand-New G63 (KRW 243,000,000). Пожалуйста, уточните текущее распределение автомобилей, курс валюты и фрахт. Порт назначения: ... ",
+      "showcase.lx.kicker": "Новый гибридный SUV из Кореи",
+      "showcase.lx.title": "Новый Lexus LX 700h (7-местный гибрид)",
+      "showcase.lx.mfg": "Изготовлен 2025-12 · 4 км",
+      "showcase.lx.trim": "Серый / бежевая кожа · заводская плёнка · Сделано в Японии",
+      "showcase.lx.price": "₩190,000,000 KRW (НДС включён)",
+      "showcase.lx.vin": "VIN — по запросу в WhatsApp",
+      "showcase.lx.note": "Уточняйте текущее наличие, курс валюты и фрахт в WhatsApp; океанский фрахт и импортные пошлины не включены.",
+      "showcase.lx.cta": "Узнать о LX 700h в WhatsApp",
+      "showcase.lx1.cap": "Вид спереди под углом",
+      "showcase.lx1.alt": "Вид спереди под углом на серый Lexus LX 700h с заводской плёнкой на улице в Корее",
+      "showcase.lx2.cap": "Вид сзади",
+      "showcase.lx2.alt": "Вид сзади серого Lexus LX 700h с эмблемами Lexus и LX 700h",
+      "showcase.lx3.cap": "Задние сиденья · бежевая кожа",
+      "showcase.lx3.alt": "Задние сиденья второго ряда из бежевой кожи с защитными чехлами в Lexus LX 700h",
+      "showcase.lx4.cap": "Табличка на стойке · VIN по запросу",
+      "showcase.lx4.alt": "Заводская табличка на дверной стойке серого Lexus LX 700h с закрашенным VIN",
+      "showcase.lx5.cap": "Одометр · 4 км",
+      "showcase.lx5.alt": "Цифровая приборная панель Lexus LX 700h с пробегом 4 км",
+      "showcase.lx6.cap": "Потолочная консоль и передняя часть салона",
+      "showcase.lx6.alt": "Потолочная консоль, зеркало заднего вида и экран на передней панели Lexus LX 700h",
+      "wa.lx700h": "Здравствуйте, K-Union Export! Меня интересует 2025 Lexus LX 700h (KRW 190,000,000). Пожалуйста, уточните текущее наличие, курс валюты и фрахт. Порт назначения: ... "
     },
 
     ko: {
@@ -1869,7 +2301,79 @@ ul{margin:0;padding:0;list-style:none}
       "proof.sla_desc": "매일 08:00–22:00 KST(UTC+9)에는 모든 WhatsApp 메시지에 60분 이내로 답변드리기 위해 노력합니다. 업무 시간 외 메시지는 다음 날 08:00부터 답변드립니다.",
       "proof.sla_note": "인천에서 답변드립니다 — 한국 시간 기준입니다.",
       "dl.title": "공식 회사 프로필 (PDF)",
-      "dl.desc": "4개 언어로 된 2페이지 회사 프로필 — 회사 정보, 수출 절차, 6개 제품군. 팀이나 관세사에게 전달하기 좋습니다."
+      "dl.desc": "4개 언어로 된 2페이지 회사 프로필 — 회사 정보, 수출 절차, 6개 제품군. 팀이나 관세사에게 전달하기 좋습니다.",
+      "showcase.eyebrow": "수출 참고 갤러리",
+      "showcase.title": "수출 참고 갤러리 — Mercedes-AMG G63 & Lexus LX 700h",
+      "showcase.lead": "한국의 세 가지 리스팅 — 2026 Mercedes-AMG G63 MANUFAKTUR, 신차 Mercedes-AMG G63, 신차 Lexus LX 700h (7인승 하이브리드). 사진을 누르면 크게 볼 수 있습니다.",
+      "showcase.spec_kicker": "한국 수출 오퍼",
+      "showcase.unit_title": "Mercedes-AMG G63 MANUFAKTUR",
+      "showcase.unit_year": "2026년형",
+      "showcase.unit_price": "₩280,000,000 KRW (0% 수출 기준가)",
+      "showcase.unit_note": "최종 재고, 배송 및 도착지 조건은 WhatsApp으로 확인하세요. 해상 운임과 수입 관세는 별도입니다.",
+      "showcase.caption": "한국 수출 참고 갤러리입니다 — 실제 차량 재고, 검수 보고서, FOB/CIF 견적은 WhatsApp으로 확인하세요.",
+      "showcase.cta_whatsapp": "WhatsApp으로 2026 MANUFAKTUR 문의하기",
+      "showcase.cta_quote": "견적 요청하기",
+      "showcase.open_photo": "{n}번 사진 열기: {cap}",
+      "showcase.lightbox_aria": "Mercedes-AMG G63 사진 보기",
+      "showcase.close": "사진 보기 닫기",
+      "showcase.prev": "이전 사진",
+      "showcase.next": "다음 사진",
+      "showcase.counter": "{n} / {total}",
+      "showcase.p1.cap": "후면 · K-Union Export 번호판",
+      "showcase.p1.alt": "한국 창고 앞에 주차된 K-Union Export 번호판의 회색 Mercedes-AMG G63 후면",
+      "showcase.p2.cap": "전면 · K-Union Export 번호판",
+      "showcase.p2.alt": "한국 창고 앞에 주차된 K-Union Export 번호판의 회색 Mercedes-AMG G63 전면",
+      "showcase.p3.cap": "앞좌석과 실내",
+      "showcase.p3.alt": "빨간 가죽 앞좌석과 검은색 실내가 보이는 Mercedes-AMG G63",
+      "showcase.p4.cap": "AMG 휠과 타이어 디테일",
+      "showcase.p4.alt": "회색 Mercedes-AMG G63의 은색 AMG 휠, 타이어, 브레이크 클로즈업",
+      "showcase.p5.cap": "뒷좌석",
+      "showcase.p5.alt": "빨간 가죽 뒷좌석이 보이는 Mercedes-AMG G63",
+      "showcase.p6.cap": "운전석 대시보드와 핸들",
+      "showcase.p6.alt": "빨간 가죽 트림과 검은색 Mercedes-AMG 핸들, 디지털 계기판",
+      "wa.g63": "안녕하세요, K-Union Export입니다. 2026 Mercedes-AMG G63 MANUFAKTUR (KRW 280,000,000) 수출을 문의합니다. 최종 재고, 배송 및 도착지 조건을 확인해 주세요. 도착항: ... ",
+      "showcase.bn.kicker": "한국 신차 배정 물량",
+      "showcase.bn.title": "Brand-New Mercedes-AMG G63",
+      "showcase.bn.condition": "출고 랩핑 · 26 km",
+      "showcase.bn.price": "₩243,000,000 KRW (0% 수출 기준가)",
+      "showcase.bn.allocation": "6대 — 블랙/브라운 ×2, 블랙/레드 ×2, 블랙/베이지 ×2",
+      "showcase.bn.docs": "수출 서류: 3주 (서류 3주)",
+      "showcase.bn.note": "현재 배정 물량, 환율 및 운송비는 WhatsApp으로 확인하세요. 해상 운임과 수입 관세는 별도입니다.",
+      "showcase.bn.cta": "WhatsApp으로 신차 G63 문의하기",
+      "showcase.bn1.cap": "전면 · 출고 랩핑",
+      "showcase.bn1.alt": "한국 딜러 앞에 주차된, 보닛에 흰색 출고 랩핑이 있는 검은색 신차 Mercedes-AMG G63 전면",
+      "showcase.bn2.cap": "전면 3/4 각도",
+      "showcase.bn2.alt": "출고 랩핑과 AMG 휠이 있는 검은색 신차 Mercedes-AMG G63의 전면 3/4 각도",
+      "showcase.bn3.cap": "측면",
+      "showcase.bn3.alt": "은색 AMG 휠과 빨간 브레이크 캘리퍼가 있는 검은색 신차 Mercedes-AMG G63 측면",
+      "showcase.bn4.cap": "후면 쿼터 · 휠 디테일",
+      "showcase.bn4.alt": "검은색 Mercedes-AMG G63의 후면 쿼터 패널과 빨간 캘리퍼가 있는 은색 AMG 뒷바퀴",
+      "showcase.bn5.cap": "대시보드와 인포테인먼트",
+      "showcase.bn5.alt": "신차 Mercedes-AMG G63 실내의 검은색 대시보드, 에어벤트, 인포테인먼트 화면",
+      "showcase.bn6.cap": "주행거리계 · 26 km",
+      "showcase.bn6.alt": "주행거리 26 km가 표시된 신차 Mercedes-AMG G63 디지털 계기판",
+      "wa.g63new": "안녕하세요, K-Union Export입니다. Brand-New G63 (KRW 243,000,000) 문의합니다. 현재 배정 물량, 환율 및 운송비를 확인해 주세요. 도착항: ... ",
+      "showcase.lx.kicker": "한국 신형 하이브리드 SUV",
+      "showcase.lx.title": "Brand-New Lexus LX 700h (7인승 하이브리드)",
+      "showcase.lx.mfg": "2025-12년 생산 · 4 km",
+      "showcase.lx.trim": "그레이 / 탄 가죽 · 출고 랩핑 · 일본 생산",
+      "showcase.lx.price": "₩190,000,000 KRW (부가세 포함)",
+      "showcase.lx.vin": "VIN은 WhatsApp 문의 시 제공",
+      "showcase.lx.note": "현재 재고, 환율 및 운송비는 WhatsApp으로 확인하세요. 해상 운임과 수입 관세는 별도입니다.",
+      "showcase.lx.cta": "WhatsApp으로 LX 700h 문의하기",
+      "showcase.lx1.cap": "전면 3/4 각도",
+      "showcase.lx1.alt": "한국 야외에 주차된, 출고 랩핑이 있는 회색 Lexus LX 700h 전면 3/4 각도",
+      "showcase.lx2.cap": "후면",
+      "showcase.lx2.alt": "Lexus와 LX 700h 배지가 보이는 회색 Lexus LX 700h 후면",
+      "showcase.lx3.cap": "뒷좌석 · 탄 가죽",
+      "showcase.lx3.alt": "보호 커버가 덮인 탄색 가죽 2열 뒷좌석이 보이는 Lexus LX 700h",
+      "showcase.lx4.cap": "도어 재머 라벨 · VIN 문의",
+      "showcase.lx4.alt": "VIN이 가려진 회색 Lexus LX 700h의 도어 재머 제조사 라벨",
+      "showcase.lx5.cap": "주행거리계 · 4 km",
+      "showcase.lx5.alt": "주행거리 4 km가 표시된 Lexus LX 700h 디지털 계기판",
+      "showcase.lx6.cap": "오버헤드 콘솔과 앞좌석 실내",
+      "showcase.lx6.alt": "Lexus LX 700h의 오버헤드 콘솔, 룸미러, 전면 디스플레이",
+      "wa.lx700h": "안녕하세요, K-Union Export입니다. 2025 Lexus LX 700h (KRW 190,000,000) 문의합니다. 현재 재고, 환율 및 운송비를 확인해 주세요. 도착항: ... "
     },
 
     es: {
@@ -2112,7 +2616,79 @@ ul{margin:0;padding:0;list-style:none}
       "proof.sla_desc": "Todos los días, 08:00–22:00 KST (UTC+9), procuramos responder a cada mensaje de WhatsApp en 60 minutos. Los mensajes fuera de ese horario se responden a partir de las 08:00 de la mañana siguiente.",
       "proof.sla_note": "Respondemos desde Incheon, Corea — tenga en cuenta la diferencia horaria.",
       "dl.title": "Perfil oficial de la empresa (PDF)",
-      "dl.desc": "Perfil de dos páginas en cuatro idiomas — datos de la empresa, proceso de exportación y las seis líneas de producto. Ideal para enviar a su equipo o a su agente."
+      "dl.desc": "Perfil de dos páginas en cuatro idiomas — datos de la empresa, proceso de exportación y las seis líneas de producto. Ideal para enviar a su equipo o a su agente.",
+      "showcase.eyebrow": "Galería de exportación",
+      "showcase.title": "Galería de exportación — Mercedes-AMG G63 y Lexus LX 700h",
+      "showcase.lead": "Tres ofertas desde Corea — un Mercedes-AMG G63 MANUFAKTUR 2026, un Mercedes-AMG G63 nuevo y un Lexus LX 700h nuevo (híbrido de 7 plazas). Toque cualquier foto para ampliarla.",
+      "showcase.spec_kicker": "Oferta de exportación desde Corea",
+      "showcase.unit_title": "Mercedes-AMG G63 MANUFAKTUR",
+      "showcase.unit_year": "Modelo 2026",
+      "showcase.unit_price": "₩280,000,000 KRW (0% base de exportación)",
+      "showcase.unit_note": "Confirme disponibilidad final, condiciones de envío y destino por WhatsApp; no incluye flete marítimo ni aranceles de importación.",
+      "showcase.caption": "Galería de referencia de exportación desde Corea — confirme disponibilidad real de la unidad, informe de inspección y cotización FOB/CIF por WhatsApp.",
+      "showcase.cta_whatsapp": "Consultar por el MANUFAKTUR 2026 en WhatsApp",
+      "showcase.cta_quote": "Crear cotización",
+      "showcase.open_photo": "Abrir foto {n}: {cap}",
+      "showcase.lightbox_aria": "Visor de fotos del Mercedes-AMG G63",
+      "showcase.close": "Cerrar visor",
+      "showcase.prev": "Foto anterior",
+      "showcase.next": "Foto siguiente",
+      "showcase.counter": "{n} / {total}",
+      "showcase.p1.cap": "Vista trasera · placa K-Union Export",
+      "showcase.p1.alt": "Vista trasera de un Mercedes-AMG G63 gris con placa K-Union Export, estacionado frente a un almacén en Corea",
+      "showcase.p2.cap": "Vista frontal · placa K-Union Export",
+      "showcase.p2.alt": "Vista frontal de un Mercedes-AMG G63 gris con placa K-Union Export, estacionado frente a un almacén en Corea",
+      "showcase.p3.cap": "Asientos delanteros y cabina",
+      "showcase.p3.alt": "Asientos delanteros de cuero rojo y cabina negra de un Mercedes-AMG G63",
+      "showcase.p4.cap": "Detalle de rueda y neumático AMG",
+      "showcase.p4.alt": "Primer plano de la rueda AMG plateada, el neumático y el freno de un Mercedes-AMG G63 gris",
+      "showcase.p5.cap": "Asientos traseros",
+      "showcase.p5.alt": "Asientos traseros de cuero rojo de un Mercedes-AMG G63",
+      "showcase.p6.cap": "Cabina y volante",
+      "showcase.p6.alt": "Volante Mercedes-AMG negro y tablero digital con detalles de cuero rojo",
+      "wa.g63": "Hola K-Union Export, me interesa el 2026 Mercedes-AMG G63 MANUFAKTUR (KRW 280,000,000). Por favor confirmen disponibilidad final, condiciones de envío y destino. Puerto de destino: ... ",
+      "showcase.bn.kicker": "Asignación de unidad nueva desde Corea",
+      "showcase.bn.title": "Mercedes-AMG G63 nuevo",
+      "showcase.bn.condition": "Envoltura de fábrica · 26 km",
+      "showcase.bn.price": "₩243,000,000 KRW (0% base de exportación)",
+      "showcase.bn.allocation": "6 unidades — negro/marrón ×2, negro/rojo ×2, negro/beige ×2",
+      "showcase.bn.docs": "Documentos de exportación: 3 semanas (서류 3주)",
+      "showcase.bn.note": "Confirme asignación actual de unidades, tipo de cambio y flete por WhatsApp; no incluye flete marítimo ni aranceles de importación.",
+      "showcase.bn.cta": "Consultar por el G63 nuevo en WhatsApp",
+      "showcase.bn1.cap": "Vista frontal · envoltura de fábrica",
+      "showcase.bn1.alt": "Vista frontal de un Mercedes-AMG G63 negro nuevo con envoltura blanca de fábrica en el capó, estacionado frente a un concesionario en Corea",
+      "showcase.bn2.cap": "Vista frontal en tres cuartos",
+      "showcase.bn2.alt": "Vista frontal en tres cuartos de un Mercedes-AMG G63 negro nuevo con envoltura de fábrica y ruedas AMG",
+      "showcase.bn3.cap": "Perfil lateral",
+      "showcase.bn3.alt": "Perfil lateral de un Mercedes-AMG G63 negro nuevo con ruedas AMG plateadas y pinzas de freno rojas",
+      "showcase.bn4.cap": "Cuarto trasero · detalle de rueda",
+      "showcase.bn4.alt": "Panel del cuarto trasero y rueda trasera AMG plateada con pinza roja en un Mercedes-AMG G63 negro",
+      "showcase.bn5.cap": "Tablero e infoentretenimiento",
+      "showcase.bn5.alt": "Tablero negro, salidas de aire y pantalla de infoentretenimiento dentro de un Mercedes-AMG G63 nuevo",
+      "showcase.bn6.cap": "Odómetro · 26 km",
+      "showcase.bn6.alt": "Tablero digital de un Mercedes-AMG G63 nuevo con 26 km en el odómetro",
+      "wa.g63new": "Hola K-Union Export, me interesa el Brand-New G63 (KRW 243,000,000). Por favor confirmen asignación actual de unidades, tipo de cambio y flete. Puerto de destino: ... ",
+      "showcase.lx.kicker": "SUV híbrido nuevo desde Corea",
+      "showcase.lx.title": "Lexus LX 700h nuevo (híbrido de 7 plazas)",
+      "showcase.lx.mfg": "Fabricado 2025-12 · 4 km",
+      "showcase.lx.trim": "Gris / cuero beige · envoltura de fábrica · Hecho en Japón",
+      "showcase.lx.price": "₩190,000,000 KRW (IVA incluido)",
+      "showcase.lx.vin": "VIN disponible al consultar por WhatsApp",
+      "showcase.lx.note": "Confirme disponibilidad actual, tipo de cambio y flete por WhatsApp; no incluye flete marítimo ni aranceles de importación.",
+      "showcase.lx.cta": "Consultar por el LX 700h en WhatsApp",
+      "showcase.lx1.cap": "Vista frontal en tres cuartos",
+      "showcase.lx1.alt": "Vista frontal en tres cuartos de un Lexus LX 700h gris con envoltura de fábrica estacionado al aire libre en Corea",
+      "showcase.lx2.cap": "Vista trasera",
+      "showcase.lx2.alt": "Vista trasera de un Lexus LX 700h gris con emblemas Lexus y LX 700h",
+      "showcase.lx3.cap": "Asientos traseros · cuero beige",
+      "showcase.lx3.alt": "Asientos traseros de cuero beige con protectores dentro de un Lexus LX 700h",
+      "showcase.lx4.cap": "Etiqueta del marco · VIN por consulta",
+      "showcase.lx4.alt": "Etiqueta de fabricante en el marco de la puerta de un Lexus LX 700h gris con el VIN difuminado",
+      "showcase.lx5.cap": "Odómetro · 4 km",
+      "showcase.lx5.alt": "Tablero digital de un Lexus LX 700h con 4 km en el odómetro",
+      "showcase.lx6.cap": "Consola superior y cabina delantera",
+      "showcase.lx6.alt": "Consola superior, espejo retrovisor y pantalla del tablero dentro de un Lexus LX 700h",
+      "wa.lx700h": "Hola K-Union Export, me interesa el 2025 Lexus LX 700h (KRW 190,000,000). Por favor confirmen disponibilidad actual, tipo de cambio y flete. Puerto de destino: ... "
     }
   };
 
@@ -2165,6 +2741,8 @@ ul{margin:0;padding:0;list-style:none}
       if (Object.prototype.hasOwnProperty.call(t, rkey)) nodes[k].setAttribute("aria-label", t[rkey]);
     }
 
+    updateShowcaseLabels(t);
+
     nodes = document.querySelectorAll("[data-i18n-placeholder]");
     for (var p = 0; p < nodes.length; p++) {
       var pkey = nodes[p].getAttribute("data-i18n-placeholder");
@@ -2177,6 +2755,12 @@ ul{margin:0;padding:0;list-style:none}
       var msg;
       if (waKey === "general") {
         msg = t["wa.general"];
+      } else if (waKey === "g63") {
+        msg = t["wa.g63"];
+      } else if (waKey === "g63new") {
+        msg = t["wa.g63new"];
+      } else if (waKey === "lx700h") {
+        msg = t["wa.lx700h"];
       } else {
         var catTitle = t[waKey + ".title"] || waKey;
         msg = t["wa.cat"].replace("{cat}", catTitle);
@@ -2226,6 +2810,156 @@ ul{margin:0;padding:0;list-style:none}
   if (qbCategory) qbCategory.addEventListener("change", updateQuoteBuilder);
   if (qbDestination) qbDestination.addEventListener("change", updateQuoteBuilder);
   if (qbBudget) qbBudget.addEventListener("input", updateQuoteBuilder);
+
+  // G63 & LX 700h export showcase lightbox (V3)
+  var g63Galleries = {
+    manufaktur: {
+      prefix: "showcase.p",
+      photos: [
+        "assets/g63/01-g63-rear-k-union.jpg",
+        "assets/g63/02-g63-front-k-union.jpg",
+        "assets/g63/03-g63-interior-front.jpg",
+        "assets/g63/04-g63-amg-wheel.jpg",
+        "assets/g63/05-g63-interior-rear.jpg",
+        "assets/g63/06-g63-cockpit.jpg"
+      ]
+    },
+    brandnew: {
+      prefix: "showcase.bn",
+      photos: [
+        "assets/g63-new/01-front.jpg",
+        "assets/g63-new/02-front-3q.jpg",
+        "assets/g63-new/03-side.jpg",
+        "assets/g63-new/04-rear.jpg",
+        "assets/g63-new/05-cockpit.jpg",
+        "assets/g63-new/06-odometer-26km.jpg"
+      ]
+    },
+    lx700h: {
+      prefix: "showcase.lx",
+      photos: [
+        "assets/lx700h/01-front-3q.jpg",
+        "assets/lx700h/02-rear.jpg",
+        "assets/lx700h/03-side.jpg",
+        "assets/lx700h/04-engine.jpg",
+        "assets/lx700h/05-cockpit.jpg",
+        "assets/lx700h/06-odometer-4km.jpg"
+      ]
+    }
+  };
+  var g63Lightbox = document.getElementById("g63Lightbox");
+  var g63LbImg = document.getElementById("g63LbImg");
+  var g63LbCaption = document.getElementById("g63LbCaption");
+  var g63LbCounter = document.getElementById("g63LbCounter");
+  var g63LbClose = document.getElementById("g63LbClose");
+  var g63LbPrev = document.getElementById("g63LbPrev");
+  var g63LbNext = document.getElementById("g63LbNext");
+  var g63Tiles = document.querySelectorAll(".g63-tile");
+  var g63GalleryKey = "manufaktur";
+  var g63Index = 0;
+  var g63LastFocus = null;
+
+  function updateShowcaseLabels(t) {
+    for (var i = 0; i < g63Tiles.length; i++) {
+      var capKey = g63Tiles[i].getAttribute("data-cap-key");
+      var cap = (capKey && t[capKey]) || "";
+      var tileNum = parseInt(g63Tiles[i].getAttribute("data-g63-index"), 10);
+      if (isNaN(tileNum)) tileNum = i;
+      var label = (t["showcase.open_photo"] || "Open photo {n}: {cap}")
+        .replace("{n}", tileNum + 1)
+        .replace("{cap}", cap);
+      g63Tiles[i].setAttribute("aria-label", label);
+    }
+    if (g63Lightbox && !g63Lightbox.hidden) g63UpdateLightbox();
+  }
+
+  function currentG63Gallery() {
+    return g63Galleries[g63GalleryKey] || g63Galleries.manufaktur;
+  }
+
+  function g63UpdateLightbox() {
+    if (!g63Lightbox || !g63LbImg) return;
+    var t = I18N[currentLang] || I18N.en;
+    var gallery = currentG63Gallery();
+    var num = g63Index + 1;
+    var keyBase = gallery.prefix + num;
+    g63LbImg.src = gallery.photos[g63Index];
+    g63LbImg.alt = t[keyBase + ".alt"] || "";
+    if (g63LbCaption) g63LbCaption.textContent = t[keyBase + ".cap"] || "";
+    if (g63LbCounter) {
+      g63LbCounter.textContent = (t["showcase.counter"] || "{n} / {total}")
+        .replace("{n}", num)
+        .replace("{total}", gallery.photos.length);
+    }
+  }
+
+  function g63OpenLightbox(key, i) {
+    if (!g63Lightbox) return;
+    if (!g63Galleries[key]) key = "manufaktur";
+    g63LastFocus = document.activeElement;
+    g63GalleryKey = key;
+    g63Index = i;
+    g63Lightbox.hidden = false;
+    document.documentElement.style.overflow = "hidden";
+    g63UpdateLightbox();
+    if (g63LbClose) g63LbClose.focus();
+  }
+
+  function g63CloseLightbox() {
+    if (!g63Lightbox || g63Lightbox.hidden) return;
+    g63Lightbox.hidden = true;
+    document.documentElement.style.overflow = "";
+    if (g63LastFocus && g63LastFocus.focus) g63LastFocus.focus();
+  }
+
+  function g63StepLightbox(dir) {
+    if (!g63Lightbox || g63Lightbox.hidden) return;
+    var gallery = currentG63Gallery();
+    g63Index = (g63Index + dir + gallery.photos.length) % gallery.photos.length;
+    g63UpdateLightbox();
+  }
+
+  for (var gt = 0; gt < g63Tiles.length; gt++) {
+    g63Tiles[gt].addEventListener("click", function () {
+      g63OpenLightbox(
+        this.getAttribute("data-gallery") || "manufaktur",
+        parseInt(this.getAttribute("data-g63-index"), 10) || 0
+      );
+    });
+  }
+  if (g63LbClose) g63LbClose.addEventListener("click", g63CloseLightbox);
+  if (g63LbPrev) g63LbPrev.addEventListener("click", function () { g63StepLightbox(-1); });
+  if (g63LbNext) g63LbNext.addEventListener("click", function () { g63StepLightbox(1); });
+  if (g63Lightbox) {
+    g63Lightbox.addEventListener("click", function (ev) {
+      if (ev.target === g63Lightbox) g63CloseLightbox();
+    });
+  }
+  document.addEventListener("keydown", function (ev) {
+    if (!g63Lightbox || g63Lightbox.hidden) return;
+    if (ev.key === "Escape") {
+      ev.preventDefault();
+      g63CloseLightbox();
+    } else if (ev.key === "ArrowRight") {
+      ev.preventDefault();
+      g63StepLightbox(1);
+    } else if (ev.key === "ArrowLeft") {
+      ev.preventDefault();
+      g63StepLightbox(-1);
+    } else if (ev.key === "Tab") {
+      var focusables = [g63LbClose, g63LbPrev, g63LbNext].filter(Boolean);
+      if (!focusables.length) return;
+      var first = focusables[0];
+      var last = focusables[focusables.length - 1];
+      if (ev.shiftKey && document.activeElement === first) {
+        ev.preventDefault();
+        last.focus();
+      } else if (!ev.shiftKey && document.activeElement === last) {
+        ev.preventDefault();
+        first.focus();
+      }
+    }
+  });
 
   // Language switcher
   var langButtons = document.querySelectorAll(".lang-btn");
