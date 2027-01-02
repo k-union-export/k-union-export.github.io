@@ -28,6 +28,7 @@
 <meta property="og:locale:alternate" content="ru_RU">
 <meta property="og:locale:alternate" content="ko_KR">
 <meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="uz_UZ">
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
@@ -67,7 +68,7 @@
     "telephone": "+82-10-2153-0444",
     "email": "export@k-unionexport.kr",
     "contactType": "sales",
-    "availableLanguage": ["English", "Russian", "Korean", "Spanish"]
+    "availableLanguage": ["English", "Russian", "Uzbek", "Korean", "Spanish"]
   },
   "sameAs": [
     "https://kr.kompass.com/c/union-motors-group-co-ltd/kr164625/",
@@ -658,6 +659,63 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
   .vin-actions{grid-template-columns:1fr}
   .vin-card-head{flex-direction:column;gap:10px}
 }
+/* ---------- V8: 10-point inspection checklist (#inspection) ---------- */
+.inspection{background:linear-gradient(180deg,#FFFFFF 0%,#F4F8FC 100%);border-top:1px solid var(--line)}
+.insp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;list-style:none;margin:0;padding:0}
+.insp-item{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:0 2px 6px rgba(11,31,58,.04);min-width:0}
+.insp-num{flex-shrink:0;width:38px;height:38px;border-radius:11px;background:var(--navy);color:var(--amber);font-size:12.5px;font-weight:800;letter-spacing:.04em;display:flex;align-items:center;justify-content:center;line-height:1}
+.insp-body{min-width:0}
+.insp-item h3{font-size:14.2px;line-height:1.32;margin:2px 0 4px}
+.insp-item p{font-size:12.9px;line-height:1.5;color:var(--muted)}
+.insp-item.insp-key{background:linear-gradient(135deg,#FFF7E8,#FFFFFF);border-color:#F3D6A2}
+.insp-item.insp-key .insp-num{background:var(--amber);color:#08182E}
+.insp-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 18px;margin-top:20px;background:radial-gradient(600px 240px at 100% 0%, rgba(111,183,255,.18), transparent 62%),linear-gradient(135deg,#0B1F3A 0%,#12305A 100%);border-radius:16px;padding:18px 22px;color:#fff;box-shadow:0 18px 38px rgba(11,31,58,.16)}
+.insp-approve{display:flex;gap:11px;align-items:center;font-size:14.5px;font-weight:700;line-height:1.35;color:#fff;min-width:0}
+.insp-tick{flex-shrink:0;width:30px;height:30px;border-radius:50%;background:rgba(245,165,36,.2);border:1px solid rgba(245,165,36,.6);color:var(--amber);display:flex;align-items:center;justify-content:center}
+.insp-tick svg{width:15px;height:15px}
+.insp-badge{display:inline-flex;align-items:center;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#FFD58A;border:1px solid rgba(245,165,36,.5);background:rgba(245,165,36,.12);border-radius:999px;padding:7px 12px;line-height:1.25;text-align:center}
+.insp-note{display:flex;gap:9px;align-items:flex-start;margin-top:14px;font-size:12.8px;line-height:1.52;color:var(--muted)}
+.insp-note svg{width:15px;height:15px;flex-shrink:0;margin-top:2px;color:var(--steel)}
+
+/* ---------- V8: 4-step process timeline (#process) ---------- */
+.tl-card{margin-top:30px;background:radial-gradient(700px 300px at 100% 0%, rgba(111,183,255,.14), transparent 62%),linear-gradient(155deg,#07162B 0%,#0B1F3A 60%,#12305A 100%);border-radius:20px;padding:26px 28px 22px;color:#fff;box-shadow:0 22px 46px rgba(11,31,58,.2)}
+.tl-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:10px 18px;margin-bottom:16px}
+.tl-eyebrow{font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:var(--amber);margin-bottom:6px}
+.tl-title{color:#fff;font-size:1.22rem;line-height:1.25}
+.tl-badge{display:inline-flex;align-items:center;font-size:10.8px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#FFD58A;border:1px solid rgba(245,165,36,.5);background:rgba(245,165,36,.12);border-radius:999px;padding:6px 11px;line-height:1.25}
+.tl-row{display:grid;grid-template-columns:1.55fr 1fr .74fr;gap:14px;align-items:center;padding:12px 14px;border-top:1px solid rgba(255,255,255,.1);font-size:13.2px;line-height:1.45}
+.tl-row-head{border-top:0;padding:0 14px 8px;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#9DC2E8}
+.tl-route{font-weight:700;color:#EAF2FC}
+.tl-mode{color:rgba(220,235,250,.84)}
+.tl-time{justify-self:end;white-space:nowrap;font-weight:800;color:#FFD58A;background:rgba(245,165,36,.12);border:1px solid rgba(245,165,36,.4);border-radius:999px;padding:5px 10px;font-size:12px;line-height:1.2}
+.tl-note{display:flex;gap:9px;align-items:flex-start;margin-top:14px;padding-top:13px;border-top:1px dashed rgba(255,255,255,.18);font-size:12.3px;line-height:1.5;color:rgba(200,220,244,.78)}
+.tl-note svg{width:15px;height:15px;flex-shrink:0;margin-top:2px;color:var(--amber)}
+/* V8: keep the 5-button language switcher + 9-link nav inside 1060-1440px */
+@media (max-width:1499px){
+  .header-inner{gap:12px}
+  .main-nav{gap:9px}
+  .main-nav a{font-size:12.2px}
+  .lang-btn{padding:6px 6px;font-size:11px}
+}
+@media (min-width:1220px) and (max-width:1499px){
+  .btn.header-cta{padding:8px 11px;font-size:12px}
+}
+@media (max-width:1199px){
+  .header-inner{gap:9px}
+  .main-nav{gap:7px}
+  .main-nav a{font-size:11.4px}
+  .lang-switcher{padding:2px;gap:1px}
+  .lang-btn{padding:5px 5px;font-size:10.2px}
+  .brand-name{font-size:13px}
+}
+@media (max-width:720px){
+  .insp-grid{grid-template-columns:1fr}
+  .insp-bar{padding:16px 16px}
+  .tl-card{padding:20px 16px 18px;border-radius:16px}
+  .tl-row{grid-template-columns:1fr;gap:3px;padding:12px 12px}
+  .tl-row-head{display:none}
+  .tl-time{justify-self:start;margin-top:5px}
+}
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important;animation:none!important}
   html{scroll-behavior:auto}
@@ -694,6 +752,7 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       <div class="lang-switcher" role="group" aria-label="Language" data-i18n-aria="lang.aria">
         <button class="lang-btn active" type="button" data-lang="en" aria-pressed="true" title="English">EN</button>
         <button class="lang-btn" type="button" data-lang="ru" aria-pressed="false" title="Русский">RU</button>
+        <button class="lang-btn" type="button" data-lang="uz" aria-pressed="false" title="O'zbekcha">UZ</button>
         <button class="lang-btn" type="button" data-lang="ko" aria-pressed="false" title="한국어">KO</button>
         <button class="lang-btn" type="button" data-lang="es" aria-pressed="false" title="Español">ES</button>
       </div>
@@ -1431,35 +1490,123 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
   </div>
 </section>
 
-<!-- ================= STEPS ================= -->
-<section class="section" id="process">
+<!-- ================= 10-POINT INSPECTION CHECKLIST (V8) ================= -->
+<section class="section inspection" id="inspection" aria-labelledby="inspTitle">
   <div class="wrap">
     <div class="section-head">
-      <p class="eyebrow" data-i18n="steps.eyebrow">How it works</p>
-      <h2 data-i18n="steps.title">Export in 4 steps</h2>
-      <p class="lead" data-i18n="steps.lead">A clear process with written confirmation at every stage.</p>
+      <p class="eyebrow" data-i18n="insp.eyebrow">10-point inspection</p>
+      <h2 id="inspTitle" data-i18n="insp.title">10-Point Vehicle Inspection Checklist</h2>
+      <p class="lead" data-i18n="insp.lead">Every unit we source — car, truck, bus or machine — is checked on these 10 points before you pay. The full photo and video report comes with your quote.</p>
+    </div>
+    <ol class="insp-grid">
+      <li class="insp-item">
+        <span class="insp-num">01</span>
+        <div class="insp-body"><h3 data-i18n="insp.i1.t">Computer diagnostics (OBD/ECU)</h3><p data-i18n="insp.i1.d">Fault codes read on the diagnostic scanner; ECU, emission and warning systems checked for stored errors.</p></div>
+      </li>
+      <li class="insp-item">
+        <span class="insp-num">02</span>
+        <div class="insp-body"><h3 data-i18n="insp.i2.t">Engine &amp; transmission check</h3><p data-i18n="insp.i2.d">Cold start, idle, oil and coolant condition and leaks; the gearbox is shifted through all gears on the road test.</p></div>
+      </li>
+      <li class="insp-item">
+        <span class="insp-num">03</span>
+        <div class="insp-body"><h3 data-i18n="insp.i3.t">Suspension &amp; braking system</h3><p data-i18n="insp.i3.d">Shock absorbers, joints, steering play, brake pads, discs and brake fluid checked.</p></div>
+      </li>
+      <li class="insp-item">
+        <span class="insp-num">04</span>
+        <div class="insp-body"><h3 data-i18n="insp.i4.t">Electronics &amp; control modules</h3><p data-i18n="insp.i4.d">Battery, charging, lighting, cameras, sensors, windows, climate and infotainment functions tested.</p></div>
+      </li>
+      <li class="insp-item">
+        <span class="insp-num">05</span>
+        <div class="insp-body"><h3 data-i18n="insp.i5.t">Paintwork thickness gauge (repaint / filler check)</h3><p data-i18n="insp.i5.d">Every panel measured with a paint thickness gauge to detect repaint, filler or accident repair.</p></div>
+      </li>
+      <li class="insp-item">
+        <span class="insp-num">06</span>
+        <div class="insp-body"><h3 data-i18n="insp.i6.t">VIN, stickers &amp; factory markings match</h3><p data-i18n="insp.i6.d">Chassis VIN compared with door, windshield and engine-bay stickers, the VIN plate and registration records.</p></div>
+      </li>
+      <li class="insp-item">
+        <span class="insp-num">07</span>
+        <div class="insp-body"><h3 data-i18n="insp.i7.t">Interior &amp; all buttons/functions</h3><p data-i18n="insp.i7.d">Seats, trim, dashboard, seat belts, keys/remote and every cabin button and function tested.</p></div>
+      </li>
+      <li class="insp-item">
+        <span class="insp-num">08</span>
+        <div class="insp-body"><h3 data-i18n="insp.i8.t">Underbody, mounts &amp; rust inspection</h3><p data-i18n="insp.i8.d">Frame, engine and transmission mounts, exhaust, suspension arms and rust checked on the lift.</p></div>
+      </li>
+      <li class="insp-item">
+        <span class="insp-num">09</span>
+        <div class="insp-body"><h3 data-i18n="insp.i9.t">Legal/document verification (export deregistration)</h3><p data-i18n="insp.i9.d">Ownership, lien, theft and accident records checked; Korean export deregistration (말소) confirmed before shipping.</p></div>
+      </li>
+      <li class="insp-item insp-key">
+        <span class="insp-num">10</span>
+        <div class="insp-body"><h3 data-i18n="insp.i10.t">Full photo &amp; video report before payment</h3><p data-i18n="insp.i10.d">Photos from every angle, paint gauge readings, odometer and a video walk-around sent before any payment.</p></div>
+      </li>
+    </ol>
+    <div class="insp-bar">
+      <div class="insp-approve">
+        <span class="insp-tick" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+        <span data-i18n="insp.approve">Buyer approves after photo/video inspection before payment.</span>
+      </div>
+      <span class="insp-badge" data-i18n="insp.badge">Same checklist for every unit</span>
+    </div>
+    <p class="insp-note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.01"/></svg>
+      <span data-i18n="insp.note">The checklist is completed on the exact unit you are quoted. Photos, gauge readings and video are sent to you in writing before payment.</span>
+    </p>
+  </div>
+</section>
+
+<!-- ================= STEPS ================= -->
+<section class="section" id="process" aria-labelledby="procTitle">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow" data-i18n="steps.eyebrow">Export process</p>
+      <h2 id="procTitle" data-i18n="steps.title">4-Step Export Process &amp; Estimated Timelines</h2>
+      <p class="lead" data-i18n="steps.lead">From request to Busan shipping — a clear process with written confirmation at every stage.</p>
     </div>
     <div class="steps-grid">
       <article class="step-card">
         <div class="step-num">01</div>
-        <h3 data-i18n="step1.title">Send your request</h3>
-        <p data-i18n="step1.desc">Tell us the model or item, year, quantity, budget and destination port on WhatsApp or email. We reply with what is realistic — no invented stock or prices.</p>
+        <h3 data-i18n="step1.title">Request</h3>
+        <p data-i18n="step1.desc">Share the model, VIN or OEM part list and your destination port. We reply with what is realistic — no invented stock or prices.</p>
       </article>
       <article class="step-card">
         <div class="step-num">02</div>
-        <h3 data-i18n="step2.title">We source and inspect</h3>
-        <p data-i18n="step2.desc">We search the Korean market for your exact requirement and inspect the unit in person. You receive real photos, video, an inspection report and insurance history where available — before any payment.</p>
+        <h3 data-i18n="step2.title">Source &amp; inspect</h3>
+        <p data-i18n="step2.desc">We source through Korean auctions, dealers and factories and complete the 10-point inspection with a photo and video report before payment.</p>
       </article>
       <article class="step-card">
         <div class="step-num">03</div>
-        <h3 data-i18n="step3.title">Contract and proforma invoice</h3>
-        <p data-i18n="step3.desc">We fix the specifications, price and payment terms in writing. Payment is made by T/T or L/C only to our corporate bank account, under the signed contract.</p>
+        <h3 data-i18n="step3.title">Paperwork &amp; payment</h3>
+        <p data-i18n="step3.desc">You receive the invoice and contract: T/T 30–50% advance or L/C at sight. We complete the Korean export deregistration (말소) and export documents.</p>
       </article>
       <article class="step-card">
         <div class="step-num">04</div>
-        <h3 data-i18n="step4.title">Export and documents</h3>
-        <p data-i18n="step4.desc">We load at the Incheon or Busan FOB port and prepare the Korean export documents for your broker. Import clearance, duties and taxes in your country are handled by you or your local broker.</p>
+        <h3 data-i18n="step4.title">Busan shipping</h3>
+        <p data-i18n="step4.desc">We load LCL, FCL or Ro-Ro at Busan (Incheon where scheduled) and send the B/L and tracking details to you and your broker.</p>
       </article>
+    </div>
+    <div class="tl-card">
+      <div class="tl-head">
+        <div>
+          <p class="tl-eyebrow" data-i18n="tl.eyebrow">Estimated timelines</p>
+          <h3 class="tl-title" data-i18n="tl.title">Estimated transit times from Busan</h3>
+        </div>
+        <span class="tl-badge" data-i18n="tl.badge">Estimated — exact ETA confirmed per route</span>
+      </div>
+      <div class="tl-table" role="table" aria-label="Estimated transit times from Busan">
+        <div class="tl-row tl-row-head" role="row">
+          <span role="columnheader" data-i18n="tl.col_route">Route from Busan</span>
+          <span role="columnheader" data-i18n="tl.col_mode">Mode</span>
+          <span role="columnheader" data-i18n="tl.col_time" style="justify-self:end">Estimated transit</span>
+        </div>
+        <div class="tl-row" role="row"><span class="tl-route" role="cell" data-i18n="tl.r1.route">Central Asia — Uzbekistan, Kazakhstan, Kyrgyzstan, Tajikistan</span><span class="tl-mode" role="cell" data-i18n="tl.r1.mode">Rail / sea–rail / truck to border</span><span class="tl-time" role="cell" data-i18n="tl.r1.time">est. 30–60 days</span></div>
+        <div class="tl-row" role="row"><span class="tl-route" role="cell" data-i18n="tl.r2.route">GCC / Middle East — UAE, Saudi Arabia, Qatar, Kuwait, Oman, Iraq, Jordan</span><span class="tl-mode" role="cell" data-i18n="tl.r2.mode">Container (FCL / LCL) or Ro-Ro</span><span class="tl-time" role="cell" data-i18n="tl.r2.time">est. 20–35 days</span></div>
+        <div class="tl-row" role="row"><span class="tl-route" role="cell" data-i18n="tl.r3.route">Africa — Mombasa, Matadi, Lagos, Dar es Salaam, Durban</span><span class="tl-mode" role="cell" data-i18n="tl.r3.mode">Container or Ro-Ro</span><span class="tl-time" role="cell" data-i18n="tl.r3.time">est. 30–55 days</span></div>
+        <div class="tl-row" role="row"><span class="tl-route" role="cell" data-i18n="tl.r4.route">Europe &amp; Latin America — Durrës, Piraeus, Constanța, ZOFRI, Caucedo, Callao</span><span class="tl-mode" role="cell" data-i18n="tl.r4.mode">Container or Ro-Ro</span><span class="tl-time" role="cell" data-i18n="tl.r4.time">est. 30–55 days</span></div>
+      </div>
+      <p class="tl-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.5v.01"/></svg>
+        <span data-i18n="tl.note">Transit times are estimates from Busan and depend on line schedule, transshipment and port congestion. The exact vessel and ETA are confirmed per route in the proforma invoice before payment.</span>
+      </p>
     </div>
   </div>
 </section>
@@ -2033,17 +2180,17 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       "cat6.title": "Korean Tires & Automotive Batteries",
       "cat6.desc": "Truck and bus radial (TBR) tires and automotive batteries — consolidated and shipped together with other items on request.",
       "cat6.alt": "Stacked truck tires and three automotive batteries on white — Korean tires and batteries for export",
-      "steps.eyebrow": "How it works",
-      "steps.title": "Export in 4 steps",
-      "steps.lead": "A clear process with written confirmation at every stage.",
-      "step1.title": "Send your request",
-      "step1.desc": "Tell us the model or item, year, quantity, budget and destination port on WhatsApp or email. We reply with what is realistic — no invented stock or prices.",
-      "step2.title": "We source and inspect",
-      "step2.desc": "We search the Korean market for your exact requirement and inspect the unit in person. You receive real photos, video, an inspection report and insurance history where available — before any payment.",
-      "step3.title": "Contract and proforma invoice",
-      "step3.desc": "We fix the specifications, price and payment terms in writing. Payment is made by T/T or L/C only to our corporate bank account, under the signed contract.",
-      "step4.title": "Export and documents",
-      "step4.desc": "We load at the Incheon or Busan FOB port and prepare the Korean export documents for your broker. Import clearance, duties and taxes in your country are handled by you or your local broker.",
+      "steps.eyebrow": "Export process",
+      "steps.title": "4-Step Export Process & Estimated Timelines",
+      "steps.lead": "From request to Busan shipping — a clear process with written confirmation at every stage.",
+      "step1.title": "Request",
+      "step1.desc": "Share the model, VIN or OEM part list and your destination port. We reply with what is realistic — no invented stock or prices.",
+      "step2.title": "Source & inspect",
+      "step2.desc": "We source through Korean auctions, dealers and factories and complete the 10-point inspection with a photo and video report before payment.",
+      "step3.title": "Paperwork & payment",
+      "step3.desc": "You receive the invoice and contract: T/T 30–50% advance or L/C at sight. We complete the Korean export deregistration (말소) and export documents.",
+      "step4.title": "Busan shipping",
+      "step4.desc": "We load LCL, FCL or Ro-Ro at Busan (Incheon where scheduled) and send the B/L and tracking details to you and your broker.",
       "verify.eyebrow": "Buyer protection",
       "verify.title": "Before you pay, you receive",
       "verify.lead": "You do not pay before you see the unit. Every item below is sent to you in writing before any payment:",
@@ -2486,7 +2633,52 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       "mk.pe.name": "Peru",
       "mk.mx.name": "Mexico",
       "mk.mn.name": "Mongolia",
-      "mk.pk.name": "Pakistan"
+      "mk.pk.name": "Pakistan",
+      "insp.eyebrow": "10-point inspection",
+      "insp.title": "10-Point Vehicle Inspection Checklist",
+      "insp.lead": "Every unit we source — car, truck, bus or machine — is checked on these 10 points before you pay. The full photo and video report comes with your quote.",
+      "insp.badge": "Same checklist for every unit",
+      "insp.i1.t": "Computer diagnostics (OBD/ECU)",
+      "insp.i1.d": "Fault codes read on the diagnostic scanner; ECU, emission and warning systems checked for stored errors.",
+      "insp.i2.t": "Engine & transmission check",
+      "insp.i2.d": "Cold start, idle, oil and coolant condition and leaks; the gearbox is shifted through all gears on the road test.",
+      "insp.i3.t": "Suspension & braking system",
+      "insp.i3.d": "Shock absorbers, joints, steering play, brake pads, discs and brake fluid checked.",
+      "insp.i4.t": "Electronics & control modules",
+      "insp.i4.d": "Battery, charging, lighting, cameras, sensors, windows, climate and infotainment functions tested.",
+      "insp.i5.t": "Paintwork thickness gauge (repaint / filler check)",
+      "insp.i5.d": "Every panel measured with a paint thickness gauge to detect repaint, filler or accident repair.",
+      "insp.i6.t": "VIN, stickers & factory markings match",
+      "insp.i6.d": "Chassis VIN compared with door, windshield and engine-bay stickers, the VIN plate and registration records.",
+      "insp.i7.t": "Interior & all buttons/functions",
+      "insp.i7.d": "Seats, trim, dashboard, seat belts, keys/remote and every cabin button and function tested.",
+      "insp.i8.t": "Underbody, mounts & rust inspection",
+      "insp.i8.d": "Frame, engine and transmission mounts, exhaust, suspension arms and rust checked on the lift.",
+      "insp.i9.t": "Legal/document verification (export deregistration)",
+      "insp.i9.d": "Ownership, lien, theft and accident records checked; Korean export deregistration (말소) confirmed before shipping.",
+      "insp.i10.t": "Full photo & video report before payment",
+      "insp.i10.d": "Photos from every angle, paint gauge readings, odometer and a video walk-around sent before any payment.",
+      "insp.approve": "Buyer approves after photo/video inspection before payment.",
+      "insp.note": "The checklist is completed on the exact unit you are quoted. Photos, gauge readings and video are sent to you in writing before payment.",
+      "tl.eyebrow": "Estimated timelines",
+      "tl.title": "Estimated transit times from Busan",
+      "tl.badge": "Estimated — exact ETA confirmed per route",
+      "tl.col_route": "Route from Busan",
+      "tl.col_mode": "Mode",
+      "tl.col_time": "Estimated transit",
+      "tl.r1.route": "Central Asia — Uzbekistan, Kazakhstan, Kyrgyzstan, Tajikistan",
+      "tl.r1.mode": "Rail / sea–rail / truck to border",
+      "tl.r1.time": "est. 30–60 days",
+      "tl.r2.route": "GCC / Middle East — UAE, Saudi Arabia, Qatar, Kuwait, Oman, Iraq, Jordan",
+      "tl.r2.mode": "Container (FCL / LCL) or Ro-Ro",
+      "tl.r2.time": "est. 20–35 days",
+      "tl.r3.route": "Africa — Mombasa, Matadi, Lagos, Dar es Salaam, Durban",
+      "tl.r3.mode": "Container or Ro-Ro",
+      "tl.r3.time": "est. 30–55 days",
+      "tl.r4.route": "Europe & Latin America — Durrës, Piraeus, Constanța, ZOFRI, Caucedo, Callao",
+      "tl.r4.mode": "Container or Ro-Ro",
+      "tl.r4.time": "est. 30–55 days",
+      "tl.note": "Transit times are estimates from Busan and depend on line schedule, transshipment and port congestion. The exact vessel and ETA are confirmed per route in the proforma invoice before payment."
     },
 
     ru: {
@@ -2546,17 +2738,17 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       "cat6.title": "Корейские шины и автомобильные аккумуляторы",
       "cat6.desc": "Грузовые и автобусные шины (TBR) и автомобильные аккумуляторы — консолидируем и отправляем вместе с другими позициями по запросу.",
       "cat6.alt": "Стопка грузовых шин и три автомобильных аккумулятора на белом фоне — корейские шины и аккумуляторы на экспорт",
-      "steps.eyebrow": "Как мы работаем",
-      "steps.title": "Экспорт в 4 шага",
-      "steps.lead": "Понятный процесс с письменным подтверждением на каждом этапе.",
-      "step1.title": "Отправьте запрос",
-      "step1.desc": "Напишите модель или позицию, год, количество, бюджет и порт назначения в WhatsApp или на почту. Ответим честно — без выдуманного наличия и цен.",
-      "step2.title": "Подбираем и проверяем",
-      "step2.desc": "Ищем на корейском рынке под ваше требование и проверяем единицу лично. До оплаты вы получаете реальные фото, видео, отчёт проверки и страховую историю (если доступна).",
-      "step3.title": "Договор и проформа-инвойс",
-      "step3.desc": "Фиксируем спецификацию, цену и условия оплаты в письменном виде. Оплата — только T/T или L/C на корпоративный банковский счёт по подписанному договору.",
-      "step4.title": "Экспорт и документы",
-      "step4.desc": "Отгружаем на условиях FOB Инчхон или Пусан и готовим корейские экспортные документы для вашего брокера. Импортное оформление, пошлины и налоги в вашей стране — на вас или вашем местном брокере.",
+      "steps.eyebrow": "Экспортный процесс",
+      "steps.title": "Экспортный процесс из 4 шагов и ориентировочные сроки",
+      "steps.lead": "От запроса до отправки из Пусана — понятный процесс с письменным подтверждением на каждом этапе.",
+      "step1.title": "Запрос",
+      "step1.desc": "Пришлите модель, VIN или список OEM-запчастей и порт назначения. Мы отвечаем реалистично — без выдуманных остатков и цен.",
+      "step2.title": "Подбор и проверка",
+      "step2.desc": "Мы ищем через корейские аукционы, дилеров и заводы и проводим проверку по 10 пунктам с фото- и видеоотчётом до оплаты.",
+      "step3.title": "Документы и оплата",
+      "step3.desc": "Вы получаете инвойс и контракт: аванс T/T 30–50% или L/C по предъявлении. Мы оформляем корейское экспортное снятие с учёта (말소) и экспортные документы.",
+      "step4.title": "Отправка из Пусана",
+      "step4.desc": "Мы грузим LCL, FCL или Ro-Ro в Пусане (в Инчхоне — по расписанию) и отправляем вам и вашему брокеру B/L и данные для отслеживания.",
       "verify.eyebrow": "Защита покупателя",
       "verify.title": "До оплаты вы получаете",
       "verify.lead": "Вы не платите, пока не увидите единицу. Всё перечисленное присылаем в письменном виде до любой оплаты:",
@@ -2999,7 +3191,610 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       "mk.pe.name": "Перу",
       "mk.mx.name": "Мексика",
       "mk.mn.name": "Монголия",
-      "mk.pk.name": "Пакистан"
+      "mk.pk.name": "Пакистан",
+      "insp.eyebrow": "Проверка по 10 пунктам",
+      "insp.title": "Чек-лист проверки автомобиля из 10 пунктов",
+      "insp.lead": "Каждая единица, которую мы подбираем — автомобиль, грузовик, автобус или техника — проверяется по этим 10 пунктам до оплаты. Полный фото- и видеоотчёт приходит вместе с предложением.",
+      "insp.badge": "Один и тот же чек-лист для каждой единицы",
+      "insp.i1.t": "Компьютерная диагностика (OBD/ECU)",
+      "insp.i1.d": "Коды ошибок считываются сканером; ECU, система выхлопа и предупреждения проверяются на сохранённые ошибки.",
+      "insp.i2.t": "Проверка двигателя и коробки передач",
+      "insp.i2.d": "Холодный запуск, холостой ход, состояние масла и антифриза, утечки; коробка передач переключается на всех передачах во время тест-драйва.",
+      "insp.i3.t": "Подвеска и тормозная система",
+      "insp.i3.d": "Проверяются амортизаторы, шарниры, люфт рулевого управления, тормозные колодки, диски и жидкость.",
+      "insp.i4.t": "Электроника и блоки управления",
+      "insp.i4.d": "Проверяются аккумулятор, зарядка, освещение, камеры, датчики, стёкла, климат и мультимедиа.",
+      "insp.i5.t": "Толщиномер краски (проверка перекраса / шпатлёвки)",
+      "insp.i5.d": "Каждая панель измеряется толщиномером, чтобы выявить перекрас, шпатлёвку или кузовной ремонт.",
+      "insp.i6.t": "Совпадение VIN, наклеек и заводской маркировки",
+      "insp.i6.d": "VIN на кузове сверяется с наклейками на дверях, стекле и в подкапотном пространстве, табличкой VIN и документами.",
+      "insp.i7.t": "Салон и все кнопки/функции",
+      "insp.i7.d": "Проверяются сиденья, отделка, панель приборов, ремни, ключи/пульт и каждая кнопка и функция салона.",
+      "insp.i8.t": "Осмотр днища, опор и коррозии",
+      "insp.i8.d": "На подъёмнике проверяются рама, опоры двигателя и коробки передач, выхлоп, рычаги подвески и коррозия.",
+      "insp.i9.t": "Юридическая и документальная проверка (экспортное снятие с учёта)",
+      "insp.i9.d": "Проверяются владение, обременения, угон и аварии; корейское снятие с учёта (말소) подтверждается до отправки.",
+      "insp.i10.t": "Полный фото- и видеоотчёт до оплаты",
+      "insp.i10.d": "Фото со всех сторон, показания толщиномера, одометр и видео-обход отправляются до любой оплаты.",
+      "insp.approve": "Покупатель утверждает после фото/видео осмотра, до оплаты.",
+      "insp.note": "Чек-лист заполняется по именно той единице, по которой выставлено предложение. Фото, показания толщиномера и видео отправляются вам в письменном виде до оплаты.",
+      "tl.eyebrow": "Ориентировочные сроки",
+      "tl.title": "Ориентировочные сроки транзита из Пусана",
+      "tl.badge": "Ориентировочно — точный ETA подтверждается по маршруту",
+      "tl.col_route": "Маршрут из Пусана",
+      "tl.col_mode": "Способ",
+      "tl.col_time": "Ориентировочный транзит",
+      "tl.r1.route": "Центральная Азия — Узбекистан, Казахстан, Кыргызстан, Таджикистан",
+      "tl.r1.mode": "Ж/д / море–ж/д / автотранспорт до границы",
+      "tl.r1.time": "ориент. 30–60 дней",
+      "tl.r2.route": "GCC / Ближний Восток — ОАЭ, Саудовская Аравия, Катар, Кувейт, Оман, Ирак, Иордания",
+      "tl.r2.mode": "Контейнер (FCL / LCL) или Ro-Ro",
+      "tl.r2.time": "ориент. 20–35 дней",
+      "tl.r3.route": "Африка — Момбаса, Матади, Лагос, Дар-эс-Салам, Дурбан",
+      "tl.r3.mode": "Контейнер или Ro-Ro",
+      "tl.r3.time": "ориент. 30–55 дней",
+      "tl.r4.route": "Европа и Латинская Америка — Дуррес, Пирей, Констанца, ZOFRI, Кауседо, Кальяо",
+      "tl.r4.mode": "Контейнер или Ro-Ro",
+      "tl.r4.time": "ориент. 30–55 дней",
+      "tl.note": "Сроки транзита — ориентировочные из Пусана и зависят от расписания линии, перевалки и загруженности портов. Точное судно и ETA подтверждаются по маршруту в проформе-инвойсе до оплаты."
+    },
+
+    uz: {
+      "meta.title": "K-Union Export — Koreya avtomobillari, texnikasi va ehtiyot qismlari eksporti",
+      "meta.desc": "K-Union Export — Incheonda (Janubiy Koreya) joylashgan koreys B2B eksport kompaniyasi Union Motors Group Co., Ltd. ((주)유니온모터스그룹)ning eksport brendi. Ishlatilgan koreys avtomobillari, OEM ehtiyot qismlari, ekskavatorlar, avtobuslar, yuk mashinalari, forkliftlar, shinalar va akkumulyatorlar — to'lovdan oldin haqiqiy foto, video va tekshiruv hisoboti bilan. FOB Incheon / Busan, narx so'rov bo'yicha.",
+      "nav.categories": "Kategoriyalar",
+      "nav.process": "Qanday ishlaydi",
+      "nav.verify": "Bizni tekshiring",
+      "nav.terms": "Shartlar",
+      "nav.faq": "Savol-javob",
+      "nav.contact": "Aloqa",
+      "lang.aria": "Til",
+      "menu.aria": "Menyuni ochish",
+      "wa.aria": "WhatsApp orqali yozish",
+      "hero.eyebrow": "Koreys B2B eksport kompaniyasi · Incheon, Koreya Respublikasi",
+      "hero.title_a": "Koreya avtomobillari, texnikasi va ehtiyot qismlari",
+      "hero.title_b": "— to'lovdan oldin tekshirilgan.",
+      "hero.lead": "K-Union Export — Incheonda (Janubiy Koreya) joylashgan Union Motors Group Co., Ltd. ((주)유니온모터스그룹) B2B eksport kompaniyasining brendi. Biz sizning buyurtmangizga ko'ra ishlatilgan koreys yengil avtomobillari, OEM ehtiyot qismlari, ekskavatorlar, avtobuslar, yuk mashinalari, forkliftlar, shinalar va akkumulyatorlarni topamiz — har qanday to'lovdan oldin haqiqiy foto, video va tekshiruv hisoboti bilan.",
+      "hero.cta_whatsapp": "WhatsApp orqali narx olish",
+      "hero.cta_categories": "Eksport kategoriyalarini ko'rish",
+      "hero.chip1": "FOB Incheon / Busan",
+      "hero.chip2": "Narx so'rov bo'yicha",
+      "hero.chip3": "To'lovdan oldin tekshiruv",
+      "hero.card_title": "Kompaniya bir qarashda",
+      "fact.founded": "Tashkil etilgan",
+      "fact.founded_val": "23-sentabr 2022",
+      "fact.reg": "Biznes reyestr raqami",
+      "fact.corp": "Korporativ reyestr raqami",
+      "fact.hq": "Manzil",
+      "fact.hq_val": "Yeonsu-gu, Incheon, Koreya",
+      "fact.profiles": "Tasdiqlangan profillar",
+      "trust.1": "Koreyada qonuniy ro'yxatdan o'tgan kompaniya",
+      "trust.2": "To'lovdan oldin haqiqiy foto va video",
+      "trust.3": "Yozma shartnoma va proforma hisob-faktura",
+      "trust.4": "To'lov faqat kompaniya bank hisobiga",
+      "cat.eyebrow": "Eksport kategoriyalari",
+      "cat.title": "Koreyadan nima eksport qilamiz",
+      "cat.lead": "Oltita asosiy mahsulot yo'nalishi — buyurtmangizga ko'ra topiladi va tekshiriladi. Barcha takliflar FOB Incheon yoki Busan, narx so'rov bo'yicha.",
+      "cat.tag": "FOB Incheon / Busan · Narx so'rov bo'yicha",
+      "cat.ask": "WhatsApp orqali so'rash",
+      "cat.note": "Bu sahifadagi rasmlar — katalog uchun namunaviy ko'rinishlar, aniq bir birlikning fotolari emas. Har bir taklif uchun to'lovdan oldin aynan o'sha birlikning haqiqiy fotolari, videosi va tekshiruv hisobotini yuboramiz.",
+      "cat1.title": "Ishlatilgan koreys yengil avtomobillari va avtoparklar",
+      "cat1.desc": "Hyundai, Kia va boshqa koreys SUV, sedan, mikroavtobus va avtopark avtomobillari — modelingiz, yili, budjetingiz va manzil portingizga ko'ra topiladi.",
+      "cat1.alt": "Oq SUV, kumush sedan va qora mikroavtobusning studiyadagi fotosi — eksportga ishlatilgan koreys yengil avtomobillari",
+      "cat2.title": "Original koreys OEM ehtiyot qismlari va moylar",
+      "cat2.desc": "Yog', havo va yoqilg'i filtrlari, tormoz kolodkalari va disklari, shamlar, kamarlar va koreys moylari — eksportga qadoqlangan original OEM ehtiyot qismlar va sarf materiallari.",
+      "cat2.alt": "Yog' va havo filtrlari, tormoz kolodkalari va disklari, shamlar, kamarlar va moylarning studiyadagi fotosi — koreys OEM ehtiyot qismlari",
+      "cat3.title": "Koreys ekskavatorlari va og'ir qurilish texnikasi",
+      "cat3.desc": "Ishlatilgan koreys ekskavatorlari va og'ir texnika; gidromolotlar, kovshlar, gusenitsalar va yurish qismlari so'rov bo'yicha mavjud.",
+      "cat3.alt": "Sariq gidravlik ekskavator — molot, kovsh, gusenitsalar va roliki bilan — koreys og'ir qurilish texnikasi",
+      "cat4.title": "Koreys tijorat avtobuslari, mikroavtobuslari va yuk mashinalari",
+      "cat4.desc": "Shahar va shaharlararo avtobuslar, mikroavtobuslar va yuk mashinalari, jumladan samosvallar — yo'nalishingiz, sig'imi va talabingizga ko'ra tanlanadi.",
+      "cat4.alt": "Samosval va oq shaharlararo avtobus neytral studiyada — koreys tijorat avtobuslari va yuk mashinalari",
+      "cat5.title": "Koreys forkliftlari va ekskavatorlari",
+      "cat5.desc": "Ishlatilgan koreys forkliftlari va ekskavatorlari — ombor yuk ko'tarish uskunalari va gusenitsali ekskavatorlar Incheon yoki Busanda eksportga tekshirilib, tayyorlanadi.",
+      "cat5.alt": "Yorqin omborda yonma-yon turgan sariq gusenitsali ekskavator va sariq forklift — eksportga koreys forkliftlari va ekskavatorlari",
+      "cat6.title": "Koreys shinalari va avtomobil akkumulyatorlari",
+      "cat6.desc": "Yuk va avtobus shinalari (TBR) hamda avtomobil akkumulyatorlari — so'rov bo'yicha boshqa tovarlar bilan birga yig'ilib jo'natiladi.",
+      "cat6.alt": "Ustma-ust taxlangan yuk shinalari va oq fonda uchta avtomobil akkumulyatori — eksportga koreys shinalari va akkumulyatorlari",
+      "steps.eyebrow": "Eksport jarayoni",
+      "steps.title": "4 bosqichli eksport jarayoni va taxminiy muddatlar",
+      "steps.lead": "So'rovdan Busan orqali jo'natishgacha — har bosqichda yozma tasdiqlanadigan aniq jarayon.",
+      "step1.title": "So'rov",
+      "step1.desc": "Model, VIN yoki OEM ehtiyot qismlari ro'yxati va manzil portingizni yuboring. Biz haqiqiy taklif bilan javob beramiz — o'ylab topilgan ombor yoki narx yo'q.",
+      "step2.title": "Topish va tekshirish",
+      "step2.desc": "Biz koreys auksionlari, dilerlari va zavodlaridan qidiramiz va to'lovdan oldin 10 bandli tekshiruvni foto va video hisobot bilan yakunlaymiz.",
+      "step3.title": "Hujjatlar va to'lov",
+      "step3.desc": "Siz hisob-faktura va shartnoma olasiz: T/T orqali 30–50% avans yoki ko'rishda L/C. Biz koreys eksport hisobdan chiqarishini (말소) va eksport hujjatlarini rasmiylashtiramiz.",
+      "step4.title": "Busan orqali jo'natish",
+      "step4.desc": "Biz Busan (yoki jadval bo'yicha Incheon) portida LCL, FCL yoki Ro-Ro orqali yuklaymiz va B/L hamda kuzatuv ma'lumotlarini sizga va brokeringizga yuboramiz.",
+      "verify.eyebrow": "Xaridor himoyasi",
+      "verify.title": "To'lovdan oldin siz oladigan hujjatlar",
+      "verify.lead": "Birlikni ko'rmasdan to'lov qilmaysiz. Quyidagilarning har biri har qanday to'lovdan oldin yozma ravishda sizga yuboriladi:",
+      "verify.1": "Aynan shu birlikning haqiqiy fotolari",
+      "verify.2": "Birlikning videosi",
+      "verify.3": "Tekshiruv hisoboti",
+      "verify.4": "Sug'urta tarixi (mavjud bo'lsa)",
+      "verify.5": "Yozma shartnoma va proforma hisob-faktura",
+      "verify.6": "Yuklashdan oldin eksport hujjatlari",
+      "verify.7": "Narx va shartlar yozma tasdiqlangan",
+      "verify.note": "Biz chet elda ishlatilgan tovarlarga zavod kafolatini va'da qilmaymiz; shartnoma jo'natilgan birlik sizga ko'rsatilgan foto, video, hisobot va hujjatlarga mos kelishini kafolatlaydi.",
+      "terms.eyebrow": "Halol shartlar",
+      "terms.title": "Sotib olishdan oldin bilishingiz kerak bo'lgan narsalar",
+      "terms.lead": "Ikkala tomonni himoya qiladigan aniq qoidalar. Yashirin to'lovlar yo'q va bajara olmaydigan va'dalar yo'q.",
+      "terms.1.title": "Import qoidalari, bojlar va soliqlar — xaridor zimmasida",
+      "terms.1.desc": "Bojxona rasmiylashtiruvi, import bojlari, QQS hamda yosh yoki ekologik cheklovlar sizning davlatingizda xaridor yoki uning mahalliy brokeri tomonidan bajariladi va to'lanadi. Biz koreys eksport hujjatlarini tayyorlab, to'liq to'plamni topshiramiz.",
+      "terms.2.title": "To'lov faqat kompaniya bank hisobiga",
+      "terms.2.desc": "To'lov shartlari shartnomada kelishiladi va Union Motors Group Co., Ltd.ning korporativ bank hisobiga T/T yoki L/C orqali to'lanadi. Biz naqd pul yoki shaxsiy hamyonlarga o'tkazmani qabul qilmaymiz.",
+      "terms.3.title": "FOB Incheon / Busan · Narx so'rov bo'yicha",
+      "terms.3.desc": "Barcha narxlar FOB Incheon yoki Busan shartida, aniq model, yil, miqdor va manzil uchun so'rov bo'yicha aytiladi. Yozma tasdiqlanmaguncha narx, ombor, yurgan masofa yoki muddat va'da qilinmaydi.",
+      "terms.4.title": "Holat tekshirilgan va hujjatlashtirilganidek kafolatlanadi",
+      "terms.4.desc": "Ishlatilgan avtomobillar, texnika va ehtiyot qismlar tekshirilgan holatda sotiladi. Biz chet elda zavod kafolatini va'da qilmaymiz, chunki sizning davlatingizda servis markazimiz yo'q. Shartnoma jo'natilgan birlik olgan foto, video, hisobot va hujjatlaringizga mos kelishini kafolatlaydi.",
+      "terms.5.title": "Namunaviy rasmlar",
+      "terms.5.desc": "Bu veb-saytdagi rasmlar — katalog uchun namunaviy ko'rinishlar, aniq bir birlikning fotolari emas. Aynan o'sha birlikning haqiqiy fotolari, videosi va tekshiruv hisoboti har bir taklif bo'yicha to'lovdan oldin yuboriladi.",
+      "terms.6.title": "Ma'lumotlaringiz maxfiy qoladi",
+      "terms.6.desc": "Kompaniya nomingiz, kontaktlaringiz va hujjatlaringiz imzolangan shartnomadan oldin ta'minotchilar yoki uchinchi shaxslar bilan bo'lishilmaydi; barcha hisob-fakturalar va to'lovlar Union Motors Group Co., Ltd. orqali o'tadi.",
+      "faq.eyebrow": "Savol-javob",
+      "faq.title": "Ko'p beriladigan savollar",
+      "faq.q1": "Sizda avtomobil yoki texnika omborda bormi?",
+      "faq.a1": "Biz doimiy ombor saqlamaymiz. Har bir birlikni so'rovingizdan keyin topamiz va tekshiramiz, shuning uchun mavjudligi aniq model va yil uchun to'lovdan oldin haqiqiy foto va video bilan tasdiqlanadi.",
+      "faq.q2": "Qanday to'lashim mumkin?",
+      "faq.a2": "Imzolangan shartnoma va proforma hisob-fakturada ko'rsatilganidek, Union Motors Group Co., Ltd.ning korporativ bank hisobiga T/T yoki L/C orqali. Biz hech qachon shaxsiy hisob yoki hamyonlarga to'lovni so'ramaymiz.",
+      "faq.q3": "To'lovdan oldin birlikni tekshirsam bo'ladimi?",
+      "faq.a3": "Ha. Har qanday to'lovdan oldin aynan shu birlikning haqiqiy fotolari, videosi, tekshiruv hisoboti va mavjud bo'lsa sug'urta tarixini olasiz. Shuningdek, o'z agentingiz orqali Koreyada mustaqil tekshiruv tashkil qilishingiz mumkin.",
+      "faq.q4": "Mening davlatimda bojxona rasmiylashtiruvini kim qiladi?",
+      "faq.a4": "Siz yoki mahalliy bojxona brokeringiz. Faqat mahalliy broker boj, soliq va import qoidalaringizni yozma tarzda tasdiqlay oladi. Biz jo'natishdan oldin to'liq koreys eksport hujjatlarini tayyorlab, brokeringizga topshiramiz.",
+      "faq.q5": "Kafolat berasizmi?",
+      "faq.a5": "Biz chet elda ishlatilgan tovarlarga zavod kafolatini va'da qilmaymiz, chunki sizning davlatingizda servis markazimiz yo'q. Shartnomada kafolatlaydigan narsamiz — jo'natilgan birlik biz ko'rsatgan foto, video, tekshiruv hisoboti va hujjatlarga mos kelishi.",
+      "faq.q6": "Jo'natish qancha vaqt oladi?",
+      "faq.a6": "Yo'l vaqti kema liniyasi va manzil portingizga bog'liq. Depositingizni to'lashdan oldin proforma hisob-fakturada kema jadvalini va taxminiy yo'l vaqtini yozma tasdiqlaymiz; liniya tasdiqlamagan yetib kelish sanasini va'da qilmaymiz.",
+      "contact.eyebrow": "Aloqa",
+      "contact.title": "Biz bilan to'g'ridan-to'g'ri gaplashing",
+      "contact.lead": "So'rovingizni WhatsApp yoki email orqali yuboring. Biz Incheon, Janubiy Koreyadan javob beramiz.",
+      "contact.whatsapp_title": "WhatsApp / Telefon",
+      "contact.email_title": "Elektron pochta",
+      "contact.whatsapp_btn": "WhatsApp orqali yozish",
+      "contact.email_btn": "Email yuborish",
+      "vin.eyebrow": "Bepul 24 soatlik narx tekshiruvi",
+      "vin.title": "VIN yoki OEM detal raqamini yuboring — 24 soat ichida haqiqiy Koreya narxini oling (bepul)",
+      "vin.lead": "Bitta VIN, OEM detal raqami yoki model nomi kifoya. Incheondagi jamoamiz Koreya bozorini tekshirib, 24 soat ichida (KST) haqiqiy narx, foto va jo'natish shartlari bilan javob beradi. Akkaunt, to'lov yoki majburiyat yo'q.",
+      "vin.point1": "VIN, OEM raqami yoki modelni yozing — 10 soniya, ro'yxatdan o'tishsiz",
+      "vin.point2": "Biz koreys dilerlari, avtoqismlar do'konlari va OEM ta'minotchilarini to'g'ridan-to'g'ri tekshiramiz",
+      "vin.point3": "24 soat ichida yozma narx, haqiqiy foto va FOB / CIF variantlarini olasiz",
+      "vin.card_title": "Bepul narx tekshiruvingiz",
+      "vin.badge": "24 soat ichida javob",
+      "vin.f1_label": "VIN / OEM detal raqami / Avtomobil modeli",
+      "vin.f1_ph": "masalan, KNAPH81BB… · 26300-35505 · 2022 Kia Sportage",
+      "vin.f2_label": "Miqdor va manzil porti",
+      "vin.f2_ph": "masalan, 2 dona → Matadi, Mombasa yoki Toshkent",
+      "vin.f3_label": "Email yoki WhatsApp",
+      "vin.f3_ph": "you@company.com yoki +82 10-0000-0000",
+      "vin.btn_wa": "24 soatlik narxni WhatsApp orqali olish",
+      "vin.btn_mail": "Email orqali yuborish",
+      "vin.err_item": "Avval VIN, OEM detal raqami yoki avtomobil modelini kiriting, so'ng yana bosing.",
+      "vin.trust": "0 yashirin to'lov · Janubiy Koreyadan to'g'ridan-to'g'ri · BRN 848-86-02710 · T/T 30–50% yoki ko'rishda L/C",
+      "vin.dash": "—",
+      "wa.vin": "Salom, K-Union Export! Men bepul 24 soatlik narx tekshiruvini xohlayman.\nVIN / OEM / model: {item}\nMiqdor va manzil porti: {qty}\nEmail / WhatsApp: {contact}\nManba: k-unionexport.kr",
+      "mail.vin_subject": "Bepul 24 soatlik VIN/OEM narx tekshiruvi — K-Union Export",
+      "mail.vin_body": "Salom, K-Union Export,\n\nMen bepul 24 soatlik narx tekshiruvini xohlayman.\n\nVIN / OEM detal raqami / Avtomobil modeli: {item}\nMiqdor va manzil porti: {qty}\nEmail yoki WhatsApp: {contact}\n\nManba: k-unionexport.kr",
+      "company.title": "Kompaniya ma'lumotlari",
+      "label.brand": "Brend",
+      "label.name": "Yuridik nomi",
+      "label.krname": "Koreyscha nomi",
+      "label.ceo": "Direktor",
+      "label.founded": "Tashkil etilgan",
+      "label.bizreg": "Biznes reyestr raqami",
+      "label.corpreg": "Korporativ reyestr raqami",
+      "label.address": "Manzil",
+      "label.profiles": "Tasdiqlangan B2B profillar",
+      "label.website": "Veb-sayt",
+      "address.value": "14 Woninjae-ro, Yeonsu-gu, Incheon 21977, Koreya Respublikasi",
+      "cta.title": "Koreyadan manba topishga tayyormisiz?",
+      "cta.desc": "Model, yil, miqdor va manzil portini yuboring. Biz har qanday to'lovdan oldin haqiqiy taklif va tekshiruv materiallari bilan javob beramiz.",
+      "cta.btn": "So'rovni WhatsApp orqali yuborish",
+      "footer.tagline": "Koreya avtomobillari, texnikasi va ehtiyot qismlari eksporti — Incheon, Koreya Respublikasi.",
+      "footer.links": "Tezkor havolalar",
+      "footer.contact_h": "Aloqa",
+      "footer.rights": "Barcha huquqlar himoyalangan.",
+      "footer.note": "Rasmlar katalog uchun namunaviy ko'rinishlar. Narxlar FOB Incheon / Busan, so'rov bo'yicha.",
+      "wa.general": "Salom, K-Union Export, koreys eksport tovarlari uchun narx so'ramoqchiman. Mahsulot: ... Manzil porti: ... Miqdor: ...",
+      "wa.cat": "Salom, K-Union Export, meni {cat} qiziqtiradi. Iltimos, narx va tafsilotlarni yuboring (FOB Incheon / Busan). Manzil porti va miqdor: ",
+      "mail.subject": "Eksport so'rovi — K-Union Export",
+      "nav.quote": "Narx so'rash",
+      "nav.vin": "VIN tekshiruv",
+      "nav.markets": "Bozorlar",
+      "quote.eyebrow": "Tezkor so'rov paneli",
+      "quote.title": "10 soniyada narx so'rang",
+      "quote.lead": "Kategoriya, manzil va ixtiyoriy budjetni tanlang. WhatsApp sizning tilingizda tayyor xabar bilan ochiladi — yuborishdan oldin tahrirlashingiz mumkin.",
+      "quote.cat_label": "Kategoriya",
+      "quote.dest_label": "Manzil",
+      "quote.dest_ph": "Manzilni tanlang",
+      "quote.budget_label": "Budjet / model yili (ixtiyoriy)",
+      "quote.budget_ph": "masalan, 2022 Santa Fe dizel, budjet $15,000",
+      "quote.preview_label": "Xabar ko'rinishi",
+      "quote.btn": "WhatsApp'ni shu xabar bilan ochish",
+      "quote.note": "WhatsApp'da yuborish tugmasini bosmaguningizcha hech narsa jo'natilmaydi. Biz Incheon, Koreyadan (KST) javob beramiz.",
+      "quote.msg": "Salom, K-Union Export! Men narx so'ramoqchiman.\nKategoriya: {cat}\nManzil: {dest}\nBudjet / model yili: {budget}\nk-unionexport.kr dan yuborildi",
+      "quote.msg_none": "hali ko'rsatilmagan",
+      "mk.eyebrow": "Manzil bo'yicha yo'riqnoma",
+      "mk.title": "11 bozor bo'yicha qisqa qoidalar",
+      "mk.lead": "Eng ko'p jo'natadigan manzillarimiz uchun qisqa va halol ma'lumot. Qoidalar o'zgaradi — sotib olishdan oldin aniq boj, soliq va yosh yoki ekologik cheklovlarni bojxona brokeringiz bilan doim tasdiqlang.",
+      "mk.fit_label": "Koreyadan eng mos variant",
+      "mk.confirm": "Sotib olishdan oldin aniq bojlarni bojxona brokeringiz bilan tasdiqlang.",
+      "mk.other.name": "Boshqa manzil / port",
+      "mk.ge.name": "Gruziya",
+      "mk.ge.r1": "Importda yosh chegarasi yo'q, ammo 2024 yildan ro'yxatga olish uchun Euro-5 talab qilinadi; eski avtomobillar xavfli.",
+      "mk.ge.r2": "Aksiz: 6 yilgacha 1.5 GEL/cc, 6 yildan keyin 4.5 GEL/cc; yengil avtomobillar (8703) uchun QQS yo'q; chap rul.",
+      "mk.ge.fit": "Palisade 2021–22 2.2 dizel, Carnival, Santa Fe gibrid — Poti / Batumi porti.",
+      "mk.az.name": "Ozarbayjon",
+      "mk.az.r1": "Ishlatilgan avtomobillar 10 yoshgacha; kamida Euro-4; faqat chap rul.",
+      "mk.az.r2": "Boj $0.7–1.2/cc (ishlatilgan) + 18% QQS + dvigatel hajmi aksizi; EV boj 0%, 3 yilgacha, QQS 18%.",
+      "mk.az.fit": "Carnival va Palisade 2.2 dizel, Sorento 1.6 gibrid — Poti → Baku orqali.",
+      "mk.kg.name": "Qirg'iziston",
+      "mk.kg.r1": "Faqat chap rul; qonunda aniq yosh chegarasi yo'q — amaldagi tartibni brokeringiz bilan tasdiqlang.",
+      "mk.kg.r2": "Tijorat (GTD) rasmiylashtirish: boj 20% + QQS 12% + ~0.4% yig'im; 2027 yilda EV boj 15%, kvota yo'q.",
+      "mk.kg.fit": "Carnival 2022–23, Tucson va Sportage 2023 — Incheon → Bishkek yo'nalishi.",
+      "mk.tj.name": "Tojikiston",
+      "mk.tj.r1": "Taxminan 2027 yil 17 iyundan boshlab 10 yildan eski avtomobillar taqiqlanadi (Hukumat qarori № 801).",
+      "mk.tj.r2": "5 yildan eski avtomobillar uchun utilizatsiya to'lovi ikki barobar (802-son qaror, taxminan 2027 yil 17 yanvardan); boj 10% + aksiz 14% + QQS 13%, kamida Euro-4.",
+      "mk.tj.fit": "Eng xavfsiz yil: 2022 (ikkinchi yarmi) yoki yangiroq — Sorento, Santa Fe, Tucson.",
+      "mk.al.name": "Albaniya",
+      "mk.al.r1": "Yosh chegarasi yo'q; ishlatilgan import uchun Euro 4 yoki yuqori; faqat chap rul.",
+      "mk.al.r2": "Boj 0% va aksiz yo'q; 2027 yil 1 yanvardan QQS 21% — ishlatilgan EV ham xuddi shu 21% to'laydi, EV imtiyozi yo'q.",
+      "mk.al.fit": "2018–2020 dizel Tucson / Santa Fe / Sportage, LPG Sonata va K5 — Durres porti (Ro-Ro ~30–35 kun).",
+      "mk.kz.name": "Qozog'iston",
+      "mk.kz.r1": "Jismoniy shaxs importi: avtomobil 5 yoshdan oshmagan va Euro-5 yoki yuqori bo'lishi shart (2026 yil 30 dekabrdan).",
+      "mk.kz.r2": "Yagona stavka 48–54% (3 yilgacha) yoki €1.5–3.6/cc (3–5 yil) + 2027 yilda 1–2 L uchun utilizatsiya 821,275 KZT.",
+      "mk.kz.fit": "Carnival 2023–24, Sonata / K5 2024, Tucson / Sportage 2024 — temir yo'l yoki Poti → Almaty orqali (~40–60 kun).",
+      "mk.uz.name": "O'zbekiston",
+      "mk.uz.r1": "Qattiq yosh taqiqi yo'q, ammo 3 yildan eski avtomobillar eng qimmat boj toifasiga tushadi.",
+      "mk.uz.r2": "EV boj 0%; gibrid 15%, 1 yilgacha; benzin/dizel 15–40% + cc uchun stavka; QQS 12% va katta utilizatsiya to'lovi.",
+      "mk.uz.fit": "EV va gibridga e'tibor — Ioniq 5 / EV6 (3 yilgacha), Sorento / Santa Fe 1.6 gibrid 2024+, Carnival dizel.",
+      "mk.gh.name": "Gana",
+      "mk.gh.r1": "Faqat chap rul; asosiy port Tema, Incheondan Ro-Ro bilan taxminan 40–50 kun.",
+      "mk.gh.r2": "Boj va soliqlar dvigatel hajmi va yoshga bog'liq — sotib olishdan oldin brokeringizdan yozma hisob-kitobni so'rang.",
+      "mk.gh.fit": "Santa Fe 2022 va Elantra 2017–2020 benzin — LPG'siz.",
+      "mk.sa.name": "Saudiya Arabistoni",
+      "mk.sa.r1": "Model yili 5 yil ichida bo'lishi shart (2027: 2022 yoki yangiroq); faqat chap rul.",
+      "mk.sa.r2": "Boj 5% + QQS 15% ≈ CIF qiymatining 20.75%; aksiz va utilizatsiya to'lovi yo'q; avariyaga uchragan, suv bosgan, sobiq taksi/ijara avtomobillari taqiqlanadi.",
+      "mk.sa.fit": "Santa Fe 2022–23 benzin, Sonata, Tucson, Sportage — Dammam / Jeddah portlari (~20–35 kun).",
+      "mk.cl.name": "Chili (ZOFRI)",
+      "mk.cl.r1": "Chili materigi ishlatilgan avtomobillar uchun yopiq — ishlatilgan import faqat Iquique ZOFRI erkin zonasiga yoki qayta eksport uchun.",
+      "mk.cl.r2": "ZOFRI ichida boj va QQS to'xtatilgan; zona Boliviya, Paragvay va Peruga qayta eksportga xizmat qiladi.",
+      "mk.cl.fit": "ZOFRI qayta eksporti uchun Palisade, Santa Fe va Sorento dizel.",
+      "creds.aria": "Tasdiqlangan ma'lumotlar",
+      "creds.label": "Tasdiqlangan ma'lumotlar",
+      "creds.lic": "Litsenziyalangan koreys korporatsiyasi · 2022-yildan · 848-86-02710",
+      "creds.buykorea": "KOTRA buyKOREA sotuvchisi",
+      "creds.ec21": "EC21 tasdiqlangan a'zo ↗",
+      "creds.kompass": "Kompass KR164625 ↗",
+      "creds.ungm": "UNGM #1330224 (ko'rib chiqilmoqda)",
+      "filter.aria": "Vitrinani filtrlash",
+      "filter.all": "Barchasi (5)",
+      "filter.amg": "Mercedes-AMG",
+      "filter.lexus": "Lexus",
+      "filter.bmw": "BMW",
+      "filter.vat": "QQS kiritilgan",
+      "filter.status_all": "Barcha 5 ta avtomobil ko'rsatilgan",
+      "filter.status": "{total} tadan {n} tasi ko'rsatilgan",
+      "quote.guide_title": "2027 manzil yo'riqnomasi",
+      "quote.g_label_freight": "Yuk tashish",
+      "quote.g_label_tax": "Boj va soliq",
+      "quote.g_label_trend": "Bozor",
+      "quote.g_label_rules": "Qoidalar",
+      "quote.g_label_fit": "Eng mos variant",
+      "quote.disclaimer": "2026–2027 yillar uchun indikativ hisob-kitoblar — yakuniy fraxt, boj va birlik mavjudligi to'lovdan oldin yozma tasdiqlanadi.",
+      "mbar.aria": "Tezkor amallar",
+      "mbar.wa": "WhatsApp · 60 daqiqada narx",
+      "mbar.quote": "Narx so'rash",
+      "mk.do.name": "Dominikan Respublikasi",
+      "mk.do.r1": "Faqat 5 yoki undan yangi avtomobillarni import qilish mumkin (4-07-son qonun): 2026 yil 1 iyuldan 2027 yil 30 iyungacha model yili 2021 yoki yangiroq.",
+      "mk.do.r2": "Boj CIF ning 20% (AQSh kelib chiqishi DR-CAFTA sertifikati bilan 0%) + CIF+boj uchun ITBIS 18% + birinchi raqam solig'i 17% + CO₂ 0–3% ≈ CIF ning 60%; gibrid/EV −50% (103-13-son qonun).",
+      "mk.do.fit": "2021+ Santa Fe / Tucson / Sportage benzin, Sonata — Caucedo / Santo Domingo porti; yo'l vaqtini WhatsApp'da tasdiqlang.",
+      "guide.al.freight": "Incheon → Durrës Ro-Ro: ~$2,040 (sedan) – $2,140 (SUV); 30–35 kun (HYUN JIN) yoki 38–45 kun (SSANCAR, taxminan har oyda).",
+      "guide.al.tax": "Boj 0% · aksiz yo'q · 2027 yil 1 yanvardan QQS 21% (ishlatilgan EV ham xuddi shunday); kamida Euro-4, faqat chap rul.",
+      "guide.al.trend": "Albaniya — Koreya ishlatilgan avtomobillarining Yevropadagi №1 xaridori — 2026 yilda +31%.",
+      "guide.uz.freight": "Incheon → Toshkent temir yo'l yoki yuk mashinasi orqali, har bir birlik uchun narx aytiladi — fraxt liniyasi yozma tasdiqlanadi.",
+      "guide.uz.tax": "EV boj 0% · gibrid 15% (1 yilgacha) · benzin/dizel 15–40% + cc uchun stavka; QQS 12% + utilizatsiya to'lovi.",
+      "guide.uz.trend": "Premium / ≤3 yil tekshiruvi: 3 yildan eski avtomobillar eng qimmat boj toifasiga tushadi. O'zbekiston har bir birlik uchun o'rtacha (~$35,500) to'lovda barcha koreys ishlatilgan avtomobil bozorlaridan eng yuqori.",
+      "guide.do.freight": "Incheon → Caucedo / Santo Domingo; fraxt har bir birlik uchun aytiladi. Panama Colón CFZ qayta eksporti uchun ham markaz.",
+      "guide.do.tax": "Yosh chegarasi 5 yil (2027 yil 30 iyungacha 2021+ modellar) · boj CIF ning 20% (AQSh kelib chiqishi DR-CAFTA sertifikati bilan 0%) · ITBIS 18% · birinchi raqam 17% · CO₂ 0–3% ≈ CIF ning 60%; gibrid/EV −50%.",
+      "guide.do.trend": "Koreyadan Dominikan Respublikasiga ishlatilgan avtomobil eksporti 2026 yilda +67% ($56.2M) — bir birlik uchun o'rtacha ~$6,200.",
+      "guide.sa.freight": "Incheon → Dammam / Jeddah, ~20–35 kun; fraxt har bir birlik uchun aytiladi.",
+      "guide.sa.tax": "Boj 5% + QQS 15% ≈ CIF ning 20.75% · aksiz yo'q · model yili 5 yil ichida (2022+) · avariyasiz, sobiq taksi/ijara emas.",
+      "guide.sa.trend": "Koreyadan Saudiya Arabistoniga ishlatilgan avtomobil eksporti 2026 yilda +18% ($229.8M) — Koreyaning Yaqin Sharqdagi №1 bozori.",
+      "guide.ge.freight": "Incheon → Poti / Batumi; fraxt har bir birlik uchun aytiladi (Ro-Ro yoki konteyner).",
+      "guide.ge.tax": "Aksiz: 6 yilgacha 1.5 GEL/cc, 6 yildan keyin 4.5 GEL/cc; yengil avtomobillar (8703) uchun QQS yo'q; 2024 yildan ro'yxatga olish uchun Euro-5 kerak.",
+      "guide.ge.trend": "Koreyadan Gruziyaga ishlatilgan avtomobil eksporti 2026 yilda +20% ($36.3M) — barqaror o'rta narxli bozor.",
+      "guide.az.freight": "Poti → Baku orqali; fraxt har bir birlik uchun aytiladi (Potigacha Ro-Ro + quruqlik yo'li).",
+      "guide.az.tax": "Ishlatilgan avtomobillar 10 yoshgacha, kamida Euro-4, faqat chap rul; boj $0.7–1.2/cc + 18% QQS + dvigatel hajmi aksizi.",
+      "guide.az.trend": "Gruziya orqali xizmat ko'rsatiladigan barqaror chap rul bozori — amaldagi import qoidalari har bir birlik uchun tasdiqlanadi.",
+      "vc.eyebrow": "Rasmiy tekshiruv markazi",
+      "vc.title": "Kim bilan ishlayotganingizni 30 soniyada tekshiring",
+      "vc.lead": "Kompaniyamiz Koreyada ro'yxatdan o'tgan va ommaviy B2B platformalarda mavjud. Biror narsa yuborishdan oldin quyidagi har bir raqamni o'zingiz tekshiring.",
+      "vc.status_active": "FAOL",
+      "vc.status_seller": "RO'YXATDAN O'TGAN SOTUVCHI",
+      "vc.status_approved": "TASDIQLANGAN · 2027-01-01",
+      "vc.status_moderation": "JOYLASHTIRILGAN · MODERATSIYADA",
+      "vc.status_review": "TOPSHIRILGAN · KO'RIB CHIQILMOQDA",
+      "vc.k1.name": "Koreya biznes reyestri (NTS / 국세청)",
+      "vc.k1.sub": "Union Motors Group Co., Ltd. · (주)유니온모터스그룹",
+      "vc.k1.ids": "Biznes reyestr 848-86-02710 · Korporativ reyestr 120111-1261966 · Tashkil etilgan 2022-09-23",
+      "vc.k2.name": "KOTRA buyKOREA",
+      "vc.k2.sub": "Koreya savdo-investitsiya targ'ibot agentligi — rasmiy B2B bozori",
+      "vc.k2.ids": "Sotuvchi akkaunti: koreaauto1 · mahsulot e'lonlari ko'rib chiqilmoqda",
+      "vc.k3.name": "EC21 global B2B bozori",
+      "vc.k3.sub": "Tasdiqlangan kompaniya profili — koreaauto01 · Koreya · Savdo kompaniyasi · Sotuvchi",
+      "vc.k3.ids": "Profil 2027-01-01 da tasdiqlangan",
+      "vc.k4.name": "Kompass global katalogi",
+      "vc.k4.sub": "Kompaniya e'loni — Union Motors Group Co., Ltd.",
+      "vc.k4.ids": "Kompaniya ID KR164625",
+      "vc.k5.name": "UNGM — Birlashgan Millatlar global bozori",
+      "vc.k5.sub": "BMT ta'minotchisi ro'yxati — Union Motors Group Co., Ltd.",
+      "vc.k5.ids": "Ro'yxat ID #1330224",
+      "vc.link_profile": "Kompaniya profili ↗",
+      "vc.g.title": "Bizni 30 soniyada tekshiring",
+      "vc.g.step1.t": "Biznes reyestr raqamimizni nusxalang",
+      "vc.g.step1.d": "848-86-02710 raqamini nusxalab, Koreya Milliy soliq xizmati (NTS) Hometax portalida tekshiring.",
+      "vc.g.copy": "Nusxalash",
+      "vc.g.copied": "Nusxalandi: 848-86-02710 ✓",
+      "vc.g.step2.t": "Hujjatlarni tekshiring yoki so'rang",
+      "vc.g.step2.d": "Raqamni hometax.go.kr da qidiring yoki har qanday depozitdan oldin rasmiy PDF biznes guvohnomasi (사업자등록증) va 7 bandli tekshiruv videosini WhatsApp'da so'rang.",
+      "vc.g.nts_link": "hometax.go.kr ↗",
+      "vc.g.wa": "Guvohnomani WhatsApp orqali so'rash",
+      "vc.g.step3.t": "Faqat kompaniya hisobiga to'lang",
+      "vc.g.step3.d": "Eskrou yoki T/T faqat Union Motors Group Co., Ltd. nomidagi korporativ bank hisobiga — hech qachon shaxsiy hisobga emas.",
+      "vc.g.acct_label": "Hisob egasi",
+      "hero.verify": "Tasdiqlangan korporatsiya · Reyestr 848-86-02710 · EC21 tasdiqlangan · KOTRA buyKOREA · Barcha 5 tasini tekshirish →",
+      "wa.verify": "Salom, K-Union Export, kompaniyangizni tekshirishim uchun rasmiy biznes guvohnomasi (사업자등록증) va tekshiruv hujjatlarini yuboring.",
+      "inv.eyebrow": "Shaffof taklif",
+      "inv.title": "Hisob-fakturaning namunaviy tuzilishi",
+      "inv.lead": "Yuboradigan har bir yozma taklifimiz bir xil bandma-band tuzilishga ega, shunda nimaga to'layotganingizni aniq ko'rasiz.",
+      "inv.badge": "Faqat namunaviy tuzilish — qat'iy narxlar yo'q; har bir taklif aniq birlik uchun haqiqiy yozma taklifdir",
+      "inv.1.t": "Manbadagi avtomobil narxi",
+      "inv.1.d": "Siz tanlagan aynan o'sha birlikning Koreyadagi narxi, shu VIN uchun yozma tasdiqlangan.",
+      "inv.2.t": "Tekshiruv va tarix tekshiruvi",
+      "inv.2.d": "VIN va odometr tekshiruvi, bo'yoq qalinligi o'lchagichi, CarHistory hisoboti, foto va video.",
+      "inv.3.t": "Incheongacha ichki tashish",
+      "inv.3.d": "Birlikni sotuvchidan Incheon yoki Busan portiga / konteyner maydonchasiga olib borish.",
+      "inv.4.t": "Hisobdan chiqarish va eksport hujjatlari",
+      "inv.4.d": "말소증명서 (hisobdan chiqarish guvohnomasi), eksport deklaratsiyasi, hisob-faktura va packing list.",
+      "inv.5.t": "Dengiz fraxti / Ro-Ro",
+      "inv.5.d": "Portingizgacha har bir birlik uchun Ro-Ro yoki konteyner ulushi, ekspeditorning yozma tarifi bo'yicha.",
+      "inv.6.t": "Import bojlari va soliqlar (xaridor davlati)",
+      "inv.6.d": "Boj, QQS, aksiz va utilizatsiya to'lovi sizning davlatingizda brokeringiz orqali belgilanadi va to'lanadi — alohida ko'rsatiladi, hech qachon narximiz ichida yashirilmaydi.",
+      "inv.tag_quoted": "Yozma taklif qilingan",
+      "inv.tag_buyer": "Xaridor tomoni",
+      "inv.note": "Bu yerda raqamlar qat'iy emas: har bir band sizning aniq birligingiz uchun hisoblanadi va to'lovdan oldin proforma hisob-fakturada qat'iylashtiriladi.",
+      "proof.eyebrow": "Tekshiruv dalillari",
+      "proof.title": "7 bandli tekshiruv va hujjat nazorati",
+      "proof.lead": "Har bir taklif har qanday to'lovdan oldin quyidagi yetti dalilni yozma ravishda o'z ichiga oladi:",
+      "proof.1.t": "VIN tekshiruvi",
+      "proof.1.d": "Aynan shu VIN bo'yicha identifikatsiya, o'g'irlik va import yozuvlari.",
+      "proof.2.t": "Odometr fotosi",
+      "proof.2.d": "Panelidagi ko'rsatkich, hisobot va videoda ko'rsatiladi.",
+      "proof.3.t": "Bo'yoq qalinligi o'lchagichi",
+      "proof.3.d": "Har bir panel bo'yicha o'lchovlar, qayta bo'yalgan joylar ko'rinadi.",
+      "proof.4.t": "CarHistory hisoboti",
+      "proof.4.d": "Avariya, sug'urta va egalik tarixi, mavjud bo'lsa.",
+      "proof.5.t": "말소증명서",
+      "proof.5.d": "Birlik uchun koreys hisobdan chiqarish guvohnomasi.",
+      "proof.6.t": "Eksport hujjatlari",
+      "proof.6.d": "Brokeringiz uchun tayyorlangan eksport deklaratsiyasi, hisob-faktura va packing list.",
+      "proof.7.t": "Konteyner / Ro-Ro plombasi fotosi",
+      "proof.7.d": "Plomba raqami yuklash paytida suratga olinib, sizga yuboriladi.",
+      "proof.sla_badge": "Javob vaqti",
+      "proof.sla_title": "Ish vaqtida 60 daqiqa",
+      "proof.sla_desc": "Har kuni 08:00–22:00 KST (UTC+9) oralig'ida har bir WhatsApp xabariga 60 daqiqa ichida javob berishga intilamiz. Bu vaqtdan tashqari yuborilgan xabarlarga ertasi kuni 08:00 dan javob beramiz.",
+      "proof.sla_note": "Biz Incheon, Koreyadan javob beramiz — KST vaqt farqiga e'tibor bering.",
+      "dl.title": "Rasmiy kompaniya profili (PDF)",
+      "dl.desc": "To'rt tilda ikki betlik kompaniya profili — kompaniya faktlari, eksport jarayoni va oltita mahsulot yo'nalishi. Jamoangiz yoki brokeringizga yuboring.",
+      "showcase.eyebrow": "Tanlangan eksport vitrinasi",
+      "showcase.title": "Tanlangan eksport vitrinasi — G63, LX 700h, BMW 740i va X5",
+      "showcase.lead": "Koreyadan beshta e'lon — 2026 Mercedes-AMG G63 MANUFAKTUR, yangi Mercedes-AMG G63, yangi Lexus LX 700h (7 o'rinli gibrid), yangi BMW 740i M Sport va yangi 2026 BMW X5 xDrive40i M Sport. Kattaroq ko'rish uchun istalgan fotoni bosing.",
+      "showcase.spec_kicker": "Koreyadan eksport taklifi",
+      "showcase.unit_title": "Mercedes-AMG G63 MANUFAKTUR",
+      "showcase.unit_year": "2026 model",
+      "showcase.unit_price": "₩280,000,000 KRW (0% eksport bazasi)",
+      "showcase.unit_note": "Yakuniy mavjudlik, jo'natish va manzil shartlarini WhatsApp'da tasdiqlang; dengiz fraxti va import bojlari kiritilmagan.",
+      "showcase.caption": "Koreyadan namunaviy eksport vitrinasi — haqiqiy birlik mavjudligi, tekshiruv hisoboti va FOB/CIF taklifini WhatsApp'da tasdiqlang.",
+      "showcase.cta_whatsapp": "2026 MANUFAKTUR haqida WhatsApp'da so'rash",
+      "showcase.cta_quote": "Taklif tuzish",
+      "showcase.open_photo": "{n}-fotoni ochish: {cap}",
+      "showcase.lightbox_aria": "Avtomobil fotolari ko'rinishi",
+      "showcase.close": "Rasm ko'rinishini yopish",
+      "showcase.prev": "Oldingi foto",
+      "showcase.next": "Keyingi foto",
+      "showcase.counter": "{n} / {total}",
+      "showcase.p1.cap": "Orqa ko'rinish · K-Union Export raqami",
+      "showcase.p1.alt": "K-Union Export raqamli kulrang Mercedes-AMG G63 ning orqa ko'rinishi, Koreyadagi ombor tashqarisida",
+      "showcase.p2.cap": "Old ko'rinish · K-Union Export raqami",
+      "showcase.p2.alt": "K-Union Export raqamli kulrang Mercedes-AMG G63 ning old ko'rinishi, Koreyadagi ombor tashqarisida",
+      "showcase.p3.cap": "Old o'rindiqlar va salon",
+      "showcase.p3.alt": "Mercedes-AMG G63 ning qizil charm old o'rindiqlari va qora saloni",
+      "showcase.p4.cap": "AMG g'ildiragi va shinasi detali",
+      "showcase.p4.alt": "Kulrang Mercedes-AMG G63 dagi kumush AMG g'ildiragi, shinasi va tormozi yaqindan",
+      "showcase.p5.cap": "Orqa o'rindiqlar",
+      "showcase.p5.alt": "Mercedes-AMG G63 ning qizil charm orqa o'rindiqlari",
+      "showcase.p6.cap": "Kokpit va rul",
+      "showcase.p6.alt": "Qizil charm bezakli qora Mercedes-AMG rul va raqamli kokpit",
+      "wa.g63": "Salom, K-Union Export, meni 2026 Mercedes-AMG G63 MANUFAKTUR (KRW 280,000,000) qiziqtiradi. Iltimos, yakuniy mavjudlik, jo'natish va manzil shartlarini tasdiqlang. Manzil porti: ... ",
+      "showcase.bn.kicker": "Koreyadan yangi ajratma",
+      "showcase.bn.title": "Yangi Mercedes-AMG G63",
+      "showcase.bn.condition": "Zavod o'ramida · 26 km",
+      "showcase.bn.price": "₩243,000,000 KRW (0% eksport bazasi)",
+      "showcase.bn.allocation": "6 dona — Qora/jigarrang ×2, Qora/qizil ×2, Qora/bej ×2",
+      "showcase.bn.docs": "Eksport hujjatlari: 3 hafta (서류 3주)",
+      "showcase.bn.note": "Joriy ajratma, valyuta kursi va fraxtni WhatsApp'da tasdiqlang; dengiz fraxti va import bojlari kiritilmagan.",
+      "showcase.bn.cta": "Yangi G63 haqida WhatsApp'da so'rash",
+      "showcase.bn1.cap": "Old ko'rinish · zavod o'rami",
+      "showcase.bn1.alt": "Kapoti oq zavod o'ramida bo'lgan qora yangi Mercedes-AMG G63 ning old ko'rinishi, Koreyadagi diler tashqarisida",
+      "showcase.bn2.cap": "Old uchdan to'rt ko'rinish",
+      "showcase.bn2.alt": "Zavod o'rami va AMG g'ildiraklari bilan qora yangi Mercedes-AMG G63 ning old uchdan to'rt ko'rinishi",
+      "showcase.bn3.cap": "Yon ko'rinish",
+      "showcase.bn3.alt": "Kumush AMG g'ildiraklari va qizil tormoz suportlari bilan qora yangi Mercedes-AMG G63 ning yon ko'rinishi",
+      "showcase.bn4.cap": "Orqa kvartal · g'ildirak detali",
+      "showcase.bn4.alt": "Qora Mercedes-AMG G63 ning orqa qanoti va qizil tormoz suportli kumush AMG orqa g'ildiragi",
+      "showcase.bn5.cap": "Boshqaruv paneli va multimedia",
+      "showcase.bn5.alt": "Yangi Mercedes-AMG G63 ichidagi qora boshqaruv paneli, havo deflektorlari va multimedia ekrani",
+      "showcase.bn6.cap": "Odometr · 26 km",
+      "showcase.bn6.alt": "Odometrda 26 km ni ko'rsatayotgan yangi Mercedes-AMG G63 ning raqamli asboblar paneli",
+      "wa.g63new": "Salom, K-Union Export, meni yangi G63 (KRW 243,000,000) qiziqtiradi. Iltimos, joriy ajratma, valyuta kursi va fraxtni tasdiqlang. Manzil porti: ... ",
+      "showcase.lx.kicker": "Koreyadan yangi gibrid SUV",
+      "showcase.lx.title": "Yangi Lexus LX 700h (7 o'rinli gibrid)",
+      "showcase.lx.mfg": "2025-12 ishlab chiqarilgan · 4 km",
+      "showcase.lx.trim": "Kulrang / tan rangli charm · zavod o'rami · Yaponiyada ishlab chiqarilgan",
+      "showcase.lx.price": "₩190,000,000 KRW (QQS kiritilgan)",
+      "showcase.lx.vin": "VIN WhatsApp so'rovida beriladi",
+      "showcase.lx.note": "Joriy mavjudlik, valyuta kursi va fraxtni WhatsApp'da tasdiqlang; dengiz fraxti va import bojlari kiritilmagan.",
+      "showcase.lx.cta": "LX 700h haqida WhatsApp'da so'rash",
+      "showcase.lx1.cap": "Old uchdan to'rt ko'rinish",
+      "showcase.lx1.alt": "Koreyada tashqarida zavod o'ramida turgan kulrang Lexus LX 700h ning old uchdan to'rt ko'rinishi",
+      "showcase.lx2.cap": "Orqa ko'rinish",
+      "showcase.lx2.alt": "Lexus va LX 700h belgilariga ega kulrang Lexus LX 700h ning orqa ko'rinishi",
+      "showcase.lx3.cap": "Orqa o'rindiqlar · tan rangli charm",
+      "showcase.lx3.alt": "Lexus LX 700h ichidagi himoya qoplari bilan tan rangli charm ikkinchi qator o'rindiqlari",
+      "showcase.lx4.cap": "Eshik ustuni yorlig'i · VIN so'rov bo'yicha",
+      "showcase.lx4.alt": "Kulrang Lexus LX 700h ning VIN yopilgan eshik ustuni ishlab chiqaruvchi yorlig'i",
+      "showcase.lx5.cap": "Odometr · 4 km",
+      "showcase.lx5.alt": "4 km ni ko'rsatayotgan Lexus LX 700h ning raqamli asboblar paneli",
+      "showcase.lx6.cap": "Yuqori konsol va old salon",
+      "showcase.lx6.alt": "Lexus LX 700h ichidagi yuqori konsol, orqa ko'rinish oynasi va boshqaruv paneli ekrani",
+      "wa.lx700h": "Salom, K-Union Export, meni 2025 Lexus LX 700h (KRW 190,000,000) qiziqtiradi. Iltimos, joriy mavjudlik, valyuta kursi va fraxtni tasdiqlang. Manzil porti: ... ",
+      "showcase.bmw.kicker": "Koreyadan yangi flagman sedan",
+      "showcase.bmw.title": "Yangi BMW 740i M Sport",
+      "showcase.bmw.condition": "2026-12-28 da topshirilgan · Zavod o'rindiq qoplari",
+      "showcase.bmw.price": "₩186,000,000 KRW (0% eksport bazasi)",
+      "showcase.bmw.trim": "Qora tashqi ko'rinish · Bowers & Wilkins · Orqa teatr ekrani",
+      "showcase.bmw.interior": "Kviltli Merino charm · orqa eshik sensor ekranlari",
+      "showcase.bmw.docs": "Eksport hujjatlari: 1 oy (서류 1달)",
+      "showcase.bmw.note": "Joriy mavjudlik, valyuta kursi va fraxtni WhatsApp'da tasdiqlang; dengiz fraxti va import bojlari kiritilmagan.",
+      "showcase.bmw.cta": "BMW 740i M Sport haqida WhatsApp'da so'rash",
+      "showcase.bmw1.cap": "Orqa salon · ochiq eshik va zavod qoplari",
+      "showcase.bmw1.alt": "Eshik sensor ekrani va zavod himoya qoplaridagi orqa o'rindiqlari bilan qora BMW 740i ning ochiq orqa eshigi",
+      "showcase.bmw2.cap": "Old ko'rinish · yonib turgan buyrak panjarasi",
+      "showcase.bmw2.alt": "Yopiq parkingda yonib turgan buyrak panjarasi va ajratilgan faralari bilan qora BMW 740i M Sport ning old ko'rinishi",
+      "showcase.bmw3.cap": "Orqa ko'rinish · 740i belgisi",
+      "showcase.bmw3.alt": "Yopiq parkingda to'liq kenglikdagi LED orqa chiroqlari va 740i belgisi bilan qora BMW 740i ning orqa ko'rinishi",
+      "showcase.bmw4.cap": "Kokpit · egri displey",
+      "showcase.bmw4.alt": "Rul, egri displey, ichki yoritish va markaziy konsolga ega BMW 740i kokpiti",
+      "showcase.bmw5.cap": "Orqa o'rindiqlar · markaziy sensor ekran",
+      "showcase.bmw5.alt": "Markaziy qo'l tayanchidagi sensor ekran va tomga o'rnatilgan orqa teatr ekrani bilan kviltli charm orqa o'rindiqlar",
+      "showcase.bmw6.cap": "Orqa eshik sensor ekrani boshqaruvi",
+      "showcase.bmw6.alt": "BMW 740i dagi sensor ekranli boshqaruv paneliga ega orqa eshik qo'l tayanchi",
+      "wa.bmw740i": "Salom, K-Union Export, meni BMW 740i M Sport (KRW 186,000,000) qiziqtiradi. Iltimos, joriy mavjudlik, valyuta kursi va fraxtni tasdiqlang. Manzil porti: ... ",
+      "showcase.x5.kicker": "Koreyadan yangi lyuks SUV",
+      "showcase.x5.title": "Yangi 2026 BMW X5 xDrive40i M Sport",
+      "showcase.x5.condition": "3 dona — Oq / qora charm (13 km) va kulrang / jigarrang charm",
+      "showcase.x5.price": "₩114,000,000 KRW (0% eksport bazasi)",
+      "showcase.x5.mfg": "Kulrang birlik: 2026-04 ishlab chiqarilgan · zavod o'rindiq qoplari",
+      "showcase.x5.vin": "VIN WhatsApp so'rovida beriladi",
+      "showcase.x5.note": "Joriy ajratma, valyuta kursi va fraxtni WhatsApp'da tasdiqlang; dengiz fraxti va import bojlari kiritilmagan.",
+      "showcase.x5.cta": "BMW X5 xDrive40i haqida WhatsApp'da so'rash",
+      "showcase.x51.cap": "Oq · old uchdan to'rt ko'rinish",
+      "showcase.x51.alt": "Yopiq parkingda oq 2026 BMW X5 xDrive40i M Sport ning old uchdan to'rt ko'rinishi",
+      "showcase.x52.cap": "Oq · orqa uchdan to'rt ko'rinish",
+      "showcase.x52.alt": "Yopiq parkingda X5 belgisi va LED orqa chiroqlari bilan oq 2026 BMW X5 ning orqa uchdan to'rt ko'rinishi",
+      "showcase.x53.cap": "Oq / qora charm kokpit",
+      "showcase.x53.alt": "Egri displey, rul va markaziy konsolga ega oq BMW X5 ning qora charm kokpiti",
+      "showcase.x54.cap": "Kulrang · old uchdan to'rt ko'rinish",
+      "showcase.x54.alt": "Yopiq parkingda kulrang 2026 BMW X5 xDrive40i M Sport ning old uchdan to'rt ko'rinishi",
+      "showcase.x55.cap": "Kulrang · orqa uchdan to'rt ko'rinish",
+      "showcase.x55.alt": "Yopiq parkingda X5 belgisi va LED orqa chiroqlari bilan kulrang 2026 BMW X5 ning orqa uchdan to'rt ko'rinishi",
+      "showcase.x56.cap": "Kulrang / jigarrang charm kokpit",
+      "showcase.x56.alt": "Egri displey va rulga ega kulrang BMW X5 ning konyak-jigarrang charm o'rindiqlari va boshqaruv paneli",
+      "wa.bmwx5": "Salom, K-Union Export, meni 2026 BMW X5 xDrive40i M Sport (KRW 114,000,000) qiziqtiradi. Iltimos, joriy ajratma, valyuta kursi va fraxtni tasdiqlang. Manzil porti: ... ",
+      "cat1.opt": "Ishlatilgan avtomobillar va avtoparklar",
+      "cat2.opt": "Original OEM qismlar va moylar",
+      "cat3.opt": "Ekskavatorlar va qurilish texnikasi",
+      "cat4.opt": "Avtobuslar, mikroavtobus va yuk mashinalari",
+      "cat5.opt": "Forkliftlar va yuk ko'targichlar",
+      "cat6.opt": "Shinalar va akkumulyatorlar",
+      "cat7.opt": "Lyuks va VIP avtomobillar",
+      "cat8.opt": "EV va gibrid avtomobillar",
+      "cat9.opt": "Pikap va SUV'lar",
+      "cat10.opt": "Tez yordam va maxsus transport",
+      "cat11.opt": "Traktorlar va qishloq texnikasi",
+      "cat12.opt": "Generatorlar va energiya uskunalari",
+      "cat13.opt": "Analog: filtrlar, tormoz, shamlar",
+      "quote.og_cis": "MDH va Markaziy Osiyo",
+      "quote.og_me": "Yaqin Sharq va GCC",
+      "quote.og_af": "Afrika",
+      "quote.og_eu": "Yevropa",
+      "quote.og_la": "Lotin Amerikasi va Osiyo",
+      "quote.g_label_note": "Eslatma",
+      "mk.am.name": "Armaniston",
+      "mk.md.name": "Moldova",
+      "mk.ru.name": "Rossiya",
+      "mk.ae.name": "BAA (Jebel Ali)",
+      "mk.om.name": "Ummon",
+      "mk.qa.name": "Qatar",
+      "mk.kw.name": "Quvayt",
+      "mk.jo.name": "Iordaniya",
+      "mk.iq.name": "Iroq",
+      "mk.eg.name": "Misr",
+      "mk.ke.name": "Keniya (Mombasa)",
+      "mk.cd.name": "DR Kongo (Matadi)",
+      "mk.ng.name": "Nigeriya (Lagos)",
+      "mk.za.name": "Janubiy Afrika (Durban)",
+      "mk.tz.name": "Tanzaniya (Dar es Salaam)",
+      "mk.ao.name": "Angola",
+      "mk.et.name": "Efiopiya",
+      "mk.ma.name": "Marokash",
+      "mk.dz.name": "Jazoir",
+      "mk.gr.name": "Gretsiya",
+      "mk.ro.name": "Ruminiya",
+      "mk.pl.name": "Polsha",
+      "mk.de.name": "Germaniya",
+      "mk.co.name": "Kolumbiya",
+      "mk.pe.name": "Peru",
+      "mk.mx.name": "Meksika",
+      "mk.mn.name": "Mongoliya",
+      "mk.pk.name": "Pokiston",
+      "insp.eyebrow": "10 bandli tekshiruv",
+      "insp.title": "Avtomobilni 10 bandli tekshirish ro'yxati",
+      "insp.lead": "Biz topadigan har bir birlik — avtomobil, yuk mashinasi, avtobus yoki texnika — to'lovdan oldin shu 10 band bo'yicha tekshiriladi. To'liq foto va video hisobot taklif bilan birga keladi.",
+      "insp.badge": "Har bir birlik uchun bir xil ro'yxat",
+      "insp.i1.t": "Kompyuter diagnostikasi (OBD/ECU)",
+      "insp.i1.d": "Diagnostika skaneri bilan xatolik kodlari o'qiladi; ECU, chiqindi va ogohlantirish tizimlari saqlangan xatolarga tekshiriladi.",
+      "insp.i2.t": "Dvigatel va uzatmalar qutisi tekshiruvi",
+      "insp.i2.d": "Sovuq ishga tushirish, bo'sh aylanish, moy va sovutish suyuqligi holati, oqishlar; sinov haydovi paytida uzatmalar qutisi barcha uzatmalarda tekshiriladi.",
+      "insp.i3.t": "Osma va tormoz tizimi",
+      "insp.i3.d": "Amortizatorlar, sharnirlar, rul lyufti, tormoz kolodkalari, disklari va suyuqligi tekshiriladi.",
+      "insp.i4.t": "Elektronika va boshqaruv bloklari",
+      "insp.i4.d": "Batareya, zaryad, yoritish, kameralar, sensorlar, oynalar, iqlim va multimedia funksiyalari sinovdan o'tkaziladi.",
+      "insp.i5.t": "Bo'yoq qalinligi o'lchagichi (qayta bo'yash / shpaklyovka tekshiruvi)",
+      "insp.i5.d": "Har bir panel bo'yoq qalinligi o'lchagichi bilan o'lchanadi — qayta bo'yash, shpaklyovka yoki avariya ta'miri aniqlanadi.",
+      "insp.i6.t": "VIN, stikerlar va zavod belgilari mosligi",
+      "insp.i6.d": "Kuzov VIN raqami eshik, oyna va kapot ostidagi stikerlar, VIN plastinkasi va ro'yxat yozuvlari bilan solishtiriladi.",
+      "insp.i7.t": "Salon va barcha tugmalar/funksiyalar",
+      "insp.i7.d": "O'rindiqlar, bezaklar, boshqaruv paneli, xavfsizlik kamarlari, kalit/pult va salondagi har bir tugma va funksiya tekshiriladi.",
+      "insp.i8.t": "Tagi, tayanchlar va zang tekshiruvi",
+      "insp.i8.d": "Liftda rama, dvigatel va uzatmalar qutisi tayanchlari, egzoz, osma richaglari va zang tekshiriladi.",
+      "insp.i9.t": "Huquqiy/hujjat tekshiruvi (eksport hisobdan chiqarish)",
+      "insp.i9.d": "Egalik, garov, o'g'irlik va avariya yozuvlari tekshiriladi; jo'natishdan oldin koreys eksport hisobdan chiqarish (말소) tasdiqlanadi.",
+      "insp.i10.t": "To'lovdan oldin to'liq foto va video hisobot",
+      "insp.i10.d": "Barcha burchaklardan fotolar, bo'yoq o'lchagich ko'rsatkichlari, odometr va video aylanma ko'rinish har qanday to'lovdan oldin yuboriladi.",
+      "insp.approve": "Xaridor to'lovdan oldin foto/video tekshiruvdan so'ng tasdiqlaydi.",
+      "insp.note": "Ro'yxat sizga taklif qilingan aynan o'sha birlik uchun to'ldiriladi. Foto, o'lchovlar va video to'lovdan oldin yozma ravishda yuboriladi.",
+      "tl.eyebrow": "Taxminiy muddatlar",
+      "tl.title": "Busandan taxminiy yo'l vaqtlari",
+      "tl.badge": "Taxminiy — aniq ETA yo'nalish bo'yicha tasdiqlanadi",
+      "tl.col_route": "Busandan yo'nalish",
+      "tl.col_mode": "Usul",
+      "tl.col_time": "Taxminiy yo'l vaqti",
+      "tl.r1.route": "Markaziy Osiyo — O'zbekiston, Qozog'iston, Qirg'iziston, Tojikiston",
+      "tl.r1.mode": "Temir yo'l / dengiz–temir yo'l / chegaragacha yuk mashinasi",
+      "tl.r1.time": "taxm. 30–60 kun",
+      "tl.r2.route": "GCC / Yaqin Sharq — BAA, Saudiya Arabistoni, Qatar, Quvayt, Ummon, Iroq, Iordaniya",
+      "tl.r2.mode": "Konteyner (FCL / LCL) yoki Ro-Ro",
+      "tl.r2.time": "taxm. 20–35 kun",
+      "tl.r3.route": "Afrika — Mombasa, Matadi, Lagos, Dar es Salaam, Durban",
+      "tl.r3.mode": "Konteyner yoki Ro-Ro",
+      "tl.r3.time": "taxm. 30–55 kun",
+      "tl.r4.route": "Yevropa va Lotin Amerikasi — Durrës, Pirey, Konstansa, ZOFRI, Caucedo, Callao",
+      "tl.r4.mode": "Konteyner yoki Ro-Ro",
+      "tl.r4.time": "taxm. 30–55 kun",
+      "tl.note": "Yo'l vaqtlari Busandan taxminiy hisoblanadi va liniya jadvali, transshipment hamda port tirbandligiga bog'liq. Aniq kema va ETA to'lovdan oldin proforma hisob-fakturada yo'nalish bo'yicha tasdiqlanadi."
     },
 
     ko: {
@@ -3059,17 +3854,17 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       "cat6.title": "한국 타이어 및 자동차 배터리",
       "cat6.desc": "트럭·버스용 래디얼 타이어(TBR)와 자동차 배터리를 요청 시 다른 품목과 함께 합선해 발송합니다.",
       "cat6.alt": "쌓인 트럭 타이어와 자동차 배터리 세 개 — 수출용 한국 타이어와 배터리",
-      "steps.eyebrow": "진행 절차",
-      "steps.title": "4단계 수출 절차",
-      "steps.lead": "모든 단계에서 서면으로 확인하는 명확한 절차입니다.",
-      "step1.title": "문의 보내기",
-      "step1.desc": "모델(품목), 연식, 수량, 예산, 도착항을 WhatsApp이나 이메일로 보내주세요. 실제로 가능한 범위만 솔직하게 답변드립니다.",
-      "step2.title": "물건 찾기 및 검수",
-      "step2.desc": "요청 조건에 맞는 매물을 한국 시장에서 찾아 직접 검수합니다. 결제 전에 실제 사진, 영상, 검수 보고서, (가능한 경우) 보험 이력을 받아보십니다.",
-      "step3.title": "계약 및 프로포마 인보이스",
-      "step3.desc": "사양, 가격, 결제 조건을 서면으로 확정합니다. 결제는 서명된 계약에 따라 T/T 또는 L/C로 회사 법인 계좌에만 합니다.",
-      "step4.title": "수출 및 서류",
-      "step4.desc": "FOB 인천 또는 부산에서 선적하고, 고객의 통관 대행사를 위한 한국 수출 서류를 준비합니다. 도착국의 통관·관세·세금은 고객 또는 현지 대행사가 처리합니다.",
+      "steps.eyebrow": "수출 절차",
+      "steps.title": "4단계 수출 절차 및 예상 기간",
+      "steps.lead": "요청부터 부산 선적까지 — 각 단계마다 서면 확인이 있는 명확한 절차입니다.",
+      "step1.title": "요청",
+      "step1.desc": "모델, VIN 또는 OEM 부품 목록과 도착 항구를 보내주세요. 실제 가능한 내용으로 답변드리며, 없는 재고나 가격을 지어내지 않습니다.",
+      "step2.title": "소싱 및 점검",
+      "step2.desc": "한국 경매·딜러·공장을 통해 소싱하고, 결제 전 10개 항목 점검과 사진·영상 보고서를 완료합니다.",
+      "step3.title": "서류 및 결제",
+      "step3.desc": "인보이스와 계약서를 받으시면 T/T 30–50% 선금 또는 일람불 L/C로 결제합니다. 저희는 한국 수출 말소와 수출 서류를 처리합니다.",
+      "step4.title": "부산 선적",
+      "step4.desc": "부산(일정에 따라 인천)에서 LCL, FCL 또는 Ro-Ro로 선적하고 B/L과 추적 정보를 고객과 브로커에게 보내드립니다.",
       "verify.eyebrow": "구매자 보호",
       "verify.title": "결제 전에 받는 것",
       "verify.lead": "물건을 확인하기 전에는 결제하지 않습니다. 아래 항목을 결제 전에 서면으로 보내드립니다:",
@@ -3512,7 +4307,52 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       "mk.pe.name": "페루",
       "mk.mx.name": "멕시코",
       "mk.mn.name": "몽골",
-      "mk.pk.name": "파키스탄"
+      "mk.pk.name": "파키스탄",
+      "insp.eyebrow": "10가지 항목 점검",
+      "insp.title": "10개 항목 차량 점검 체크리스트",
+      "insp.lead": "차량, 트럭, 버스, 중장비 등 저희가 구해 드리는 모든 유닛은 결제 전에 이 10가지 항목으로 점검합니다. 전체 사진·영상 보고서가 견적과 함께 제공됩니다.",
+      "insp.badge": "모든 유닛에 동일한 체크리스트 적용",
+      "insp.i1.t": "컴퓨터 진단 (OBD/ECU)",
+      "insp.i1.d": "진단 스캐너로 고장 코드를 읽고, ECU·배기가스·경고 시스템에 저장된 오류를 확인합니다.",
+      "insp.i2.t": "엔진 및 변속기 점검",
+      "insp.i2.d": "냉간 시동, 공회전, 오일·냉각수 상태 및 누유 확인, 시승 시 변속기 전 단 변속 확인.",
+      "insp.i3.t": "서스펜션 및 제동 장치",
+      "insp.i3.d": "쇼크 업소버, 조인트, 스티어링 유격, 브레이크 패드·디스크·액 상태를 확인합니다.",
+      "insp.i4.t": "전자장치 및 제어 모듈",
+      "insp.i4.d": "배터리, 충전, 조명, 카메라, 센서, 창문, 공조, 인포테인먼트 작동을 테스트합니다.",
+      "insp.i5.t": "도장 두께 측정 (재도색 / 퍼티 확인)",
+      "insp.i5.d": "모든 패널을 도장 두께 측정기로 측정해 재도색, 퍼티, 사고 수리를 확인합니다.",
+      "insp.i6.t": "VIN·스티커·공장 표기 일치",
+      "insp.i6.d": "차대 VIN과 도어·유리·엔진룸 스티커, VIN 플레이트, 등록 기록을 대조합니다.",
+      "insp.i7.t": "실내 및 모든 버튼/기능",
+      "insp.i7.d": "시트, 트림, 대시보드, 안전벨트, 키/리모컨, 실내 모든 버튼과 기능을 확인합니다.",
+      "insp.i8.t": "하부·마운트·부식 점검",
+      "insp.i8.d": "리프트에서 프레임, 엔진·변속기 마운트, 배기계통, 서스펜션 암, 부식을 확인합니다.",
+      "insp.i9.t": "법적·서류 확인 (수출 말소)",
+      "insp.i9.d": "소유권, 저당, 도난, 사고 기록을 확인하고 선적 전 한국 수출 말소를 확인합니다.",
+      "insp.i10.t": "결제 전 전체 사진·영상 보고서",
+      "insp.i10.d": "모든 각도의 사진, 도장 두께 측정값, 주행거리, 영상 워크어라운드를 결제 전에 보내드립니다.",
+      "insp.approve": "결제 전 사진·영상 점검 후 구매자가 승인합니다.",
+      "insp.note": "체크리스트는 견적을 드린 바로 그 유닛에 대해 작성됩니다. 사진, 측정값, 영상은 결제 전에 서면으로 보내드립니다.",
+      "tl.eyebrow": "예상 소요 기간",
+      "tl.title": "부산 출발 예상 운송 기간",
+      "tl.badge": "예상치 — 정확한 ETA는 노선별 확정",
+      "tl.col_route": "부산 출발 노선",
+      "tl.col_mode": "운송 방식",
+      "tl.col_time": "예상 운송 기간",
+      "tl.r1.route": "중앙아시아 — 우즈베키스탄, 카자흐스탄, 키르기스스탄, 타지키스탄",
+      "tl.r1.mode": "철도 / 해상–철도 / 국경까지 트럭",
+      "tl.r1.time": "예상 30–60일",
+      "tl.r2.route": "GCC / 중동 — UAE, 사우디아라비아, 카타르, 쿠웨이트, 오만, 이라크, 요르단",
+      "tl.r2.mode": "컨테이너 (FCL / LCL) 또는 Ro-Ro",
+      "tl.r2.time": "예상 20–35일",
+      "tl.r3.route": "아프리카 — 몸바사, 마타디, 라고스, 다르에스살람, 더반",
+      "tl.r3.mode": "컨테이너 또는 Ro-Ro",
+      "tl.r3.time": "예상 30–55일",
+      "tl.r4.route": "유럽 및 중남미 — 두러스, 피레아스, 콘스탄차, ZOFRI, 카우세도, 칼라오",
+      "tl.r4.mode": "컨테이너 또는 Ro-Ro",
+      "tl.r4.time": "예상 30–55일",
+      "tl.note": "운송 기간은 부산 기준 예상치이며 선사 일정, 환적, 항만 혼잡에 따라 달라집니다. 정확한 선박과 ETA는 결제 전 프로포마 인보이스에서 노선별로 확인합니다."
     },
 
     es: {
@@ -3572,17 +4412,17 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       "cat6.title": "Llantas y baterías automotrices coreanas",
       "cat6.desc": "Llantas radiales para camión y autobús (TBR) y baterías automotrices, consolidadas y enviadas junto con otros artículos bajo consulta.",
       "cat6.alt": "Llantas de camión apiladas y tres baterías automotrices sobre blanco: llantas y baterías coreanas para exportación",
-      "steps.eyebrow": "Cómo funciona",
-      "steps.title": "Exportación en 4 pasos",
-      "steps.lead": "Un proceso claro con confirmación por escrito en cada etapa.",
-      "step1.title": "Envíe su solicitud",
-      "step1.desc": "Indíquenos modelo o artículo, año, cantidad, presupuesto y puerto de destino por WhatsApp o correo. Respondemos con lo que es real: sin inventar stock ni precios.",
-      "step2.title": "Buscamos e inspeccionamos",
-      "step2.desc": "Buscamos en el mercado coreano según su requisito exacto e inspeccionamos la unidad en persona. Antes de cualquier pago recibe fotos reales, video, informe de inspección e historial de seguro cuando está disponible.",
-      "step3.title": "Contrato y factura proforma",
-      "step3.desc": "Fijamos por escrito especificaciones, precio y condiciones de pago. El pago se realiza por T/T o L/C únicamente a nuestra cuenta bancaria corporativa, según el contrato firmado.",
-      "step4.title": "Exportación y documentos",
-      "step4.desc": "Cargamos en el puerto FOB de Incheon o Busan y preparamos los documentos de exportación coreanos para su agente. El despacho de importación, aranceles e impuestos en su país corren por su cuenta o su agente local.",
+      "steps.eyebrow": "Proceso de exportación",
+      "steps.title": "Proceso de exportación en 4 pasos y plazos estimados",
+      "steps.lead": "De la solicitud al embarque en Busan: un proceso claro con confirmación por escrito en cada etapa.",
+      "step1.title": "Solicitud",
+      "step1.desc": "Envíe el modelo, VIN o lista de piezas OEM y su puerto de destino. Respondemos con lo que es realista: sin stock ni precios inventados.",
+      "step2.title": "Búsqueda e inspección",
+      "step2.desc": "Buscamos en subastas, concesionarios y fábricas de Corea y completamos la inspección de 10 puntos con informe de fotos y vídeo antes del pago.",
+      "step3.title": "Documentos y pago",
+      "step3.desc": "Recibe la factura y el contrato: anticipo T/T del 30–50% o L/C a la vista. Gestionamos la baja de exportación coreana (말소) y los documentos de exportación.",
+      "step4.title": "Embarque en Busan",
+      "step4.desc": "Cargamos LCL, FCL o Ro-Ro en Busan (Incheon según horario) y enviamos el B/L y el seguimiento a usted y a su bróker.",
       "verify.eyebrow": "Protección al comprador",
       "verify.title": "Antes de pagar, usted recibe",
       "verify.lead": "Usted no paga antes de ver la unidad. Todo lo siguiente se le envía por escrito antes de cualquier pago:",
@@ -4025,11 +4865,56 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       "mk.pe.name": "Perú",
       "mk.mx.name": "México",
       "mk.mn.name": "Mongolia",
-      "mk.pk.name": "Pakistán"
+      "mk.pk.name": "Pakistán",
+      "insp.eyebrow": "Inspección de 10 puntos",
+      "insp.title": "Lista de inspección de 10 puntos",
+      "insp.lead": "Cada unidad que buscamos — coche, camión, autobús o maquinaria — se revisa en estos 10 puntos antes de pagar. El informe completo de fotos y vídeo llega con su oferta.",
+      "insp.badge": "La misma lista para cada unidad",
+      "insp.i1.t": "Diagnóstico por ordenador (OBD/ECU)",
+      "insp.i1.d": "Se leen los códigos de fallo con el escáner; ECU, emisiones y sistemas de aviso se revisan en busca de errores almacenados.",
+      "insp.i2.t": "Comprobación de motor y transmisión",
+      "insp.i2.d": "Arranque en frío, ralentí, estado de aceite y refrigerante, fugas; la caja de cambios se prueba en todas las marchas en la prueba de conducción.",
+      "insp.i3.t": "Suspensión y sistema de frenos",
+      "insp.i3.d": "Amortiguadores, rótulas, juego de dirección, pastillas, discos y líquido de frenos.",
+      "insp.i4.t": "Electrónica y módulos de control",
+      "insp.i4.d": "Batería, carga, luces, cámaras, sensores, ventanillas, climatización y funciones de infoentretenimiento.",
+      "insp.i5.t": "Medidor de espesor de pintura (repintado / masilla)",
+      "insp.i5.d": "Cada panel se mide con un medidor de espesor para detectar repintado, masilla o reparación de accidente.",
+      "insp.i6.t": "VIN, pegatinas y marcas de fábrica coinciden",
+      "insp.i6.d": "El VIN del chasis se compara con las pegatinas de puerta, parabrisas y vano motor, la placa VIN y los registros.",
+      "insp.i7.t": "Interior y todos los botones/funciones",
+      "insp.i7.d": "Asientos, tapicería, salpicadero, cinturones, llaves/mando y cada botón y función del habitáculo.",
+      "insp.i8.t": "Inspección de bajos, soportes y óxido",
+      "insp.i8.d": "Chasis, soportes de motor y caja, escape, brazos de suspensión y óxido revisados en el elevador.",
+      "insp.i9.t": "Verificación legal/documental (baja de exportación)",
+      "insp.i9.d": "Se revisan titularidad, gravámenes, robo y accidentes; la baja de exportación coreana (말소) se confirma antes del embarque.",
+      "insp.i10.t": "Informe completo de fotos y vídeo antes de pagar",
+      "insp.i10.d": "Fotos de todos los ángulos, lecturas del medidor de pintura, odómetro y vídeo de recorrido enviados antes de cualquier pago.",
+      "insp.approve": "El comprador aprueba tras la inspección en foto/vídeo, antes de pagar.",
+      "insp.note": "La lista se completa sobre la unidad exacta de su oferta. Las fotos, lecturas y el vídeo se le envían por escrito antes del pago.",
+      "tl.eyebrow": "Plazos estimados",
+      "tl.title": "Tiempos de tránsito estimados desde Busan",
+      "tl.badge": "Estimado — ETA exacto confirmado por ruta",
+      "tl.col_route": "Ruta desde Busan",
+      "tl.col_mode": "Modo",
+      "tl.col_time": "Tránsito estimado",
+      "tl.r1.route": "Asia Central — Uzbekistán, Kazajistán, Kirguistán, Tayikistán",
+      "tl.r1.mode": "Ferrocarril / mar–ferrocarril / camión hasta frontera",
+      "tl.r1.time": "est. 30–60 días",
+      "tl.r2.route": "CCG / Oriente Medio — EAU, Arabia Saudí, Catar, Kuwait, Omán, Irak, Jordania",
+      "tl.r2.mode": "Contenedor (FCL / LCL) o Ro-Ro",
+      "tl.r2.time": "est. 20–35 días",
+      "tl.r3.route": "África — Mombasa, Matadi, Lagos, Dar es Salaam, Durban",
+      "tl.r3.mode": "Contenedor o Ro-Ro",
+      "tl.r3.time": "est. 30–55 días",
+      "tl.r4.route": "Europa y Latinoamérica — Durrës, El Pireo, Constanza, ZOFRI, Caucedo, Callao",
+      "tl.r4.mode": "Contenedor o Ro-Ro",
+      "tl.r4.time": "est. 30–55 días",
+      "tl.note": "Los tiempos de tránsito son estimados desde Busan y dependen del horario de la naviera, transbordos y congestión portuaria. El buque exacto y el ETA se confirman por ruta en la factura proforma antes del pago."
     }
   };
 
-  var SUPPORTED = ["en", "ru", "ko", "es"];
+  var SUPPORTED = ["en", "ru", "uz", "ko", "es"];
   var STORAGE_KEY = "kue_lang";
   var WA_BASE = "https://wa.me/821021530444?text=";
   var MAIL = "export@k-unionexport.kr";
