@@ -49,7 +49,7 @@
   "brand": { "@type": "Brand", "name": "K-Union Export" },
   "description": "K-Union Export is the export brand of Union Motors Group Co., Ltd., a Korean B2B export company in Incheon. Used Korean cars, OEM spare parts, excavators, buses, trucks, forklifts, tires and batteries — inspected with real photos, video and a report before payment.",
   "url": "https://k-unionexport.kr/",
-  "email": "ssherxon568@gmail.com",
+  "email": "export@k-unionexport.kr",
   "telephone": "+82-10-2153-0444",
   "foundingDate": "2022-09-23",
   "taxID": "848-86-02710",
@@ -65,7 +65,7 @@
   "contactPoint": {
     "@type": "ContactPoint",
     "telephone": "+82-10-2153-0444",
-    "email": "ssherxon568@gmail.com",
+    "email": "export@k-unionexport.kr",
     "contactType": "sales",
     "availableLanguage": ["English", "Russian", "Korean", "Spanish"]
   },
@@ -622,6 +622,42 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
   .vc-guide{padding:20px 16px}
   .vc-card{padding:18px 16px}
 }
+/* ---------- V6: Free 24-hour VIN / OEM price check (#quick-quote) ---------- */
+.vincheck{position:relative;background:radial-gradient(820px 460px at 0% 0%, rgba(245,165,36,.14), transparent 60%),radial-gradient(760px 440px at 100% 100%, rgba(111,183,255,.18), transparent 62%),linear-gradient(155deg,#07162B 0%,#0B1F3A 56%,#12305A 100%);color:#fff;overflow:hidden;border-top:1px solid rgba(245,165,36,.30);border-bottom:1px solid rgba(255,255,255,.08)}
+.vincheck::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.032) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.032) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.85),transparent 92%);mask-image:linear-gradient(180deg,rgba(0,0,0,.85),transparent 92%);pointer-events:none}
+.vincheck .wrap{position:relative}
+.vin-grid{display:grid;grid-template-columns:1fr 1.02fr;gap:44px;align-items:center}
+.vin-copy{min-width:0}
+.vin-copy .eyebrow{color:var(--amber)}
+.vin-copy h2{color:#fff;font-size:clamp(1.72rem,3vw,2.42rem);margin-bottom:14px}
+.vin-copy .lead{color:rgba(230,240,255,.84);font-size:1.03rem;max-width:580px}
+.vin-points{display:flex;flex-direction:column;gap:10px;margin-top:22px}
+.vin-point{display:flex;align-items:flex-start;gap:11px;font-size:13.8px;line-height:1.5;font-weight:600;color:#DCEBFF}
+.vin-pnum{flex-shrink:0;width:26px;height:26px;border-radius:9px;background:rgba(245,165,36,.18);border:1px solid rgba(245,165,36,.5);color:var(--amber);font-size:11.5px;font-weight:800;display:flex;align-items:center;justify-content:center;line-height:1;margin-top:1px}
+.vin-card{background:#fff;color:var(--ink);border-radius:20px;box-shadow:0 30px 60px rgba(3,11,23,.38);padding:28px 30px 24px;border-top:4px solid var(--amber);min-width:0}
+.vin-card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:16px}
+.vin-card-head h3{font-size:1.16rem;line-height:1.25;margin:0}
+.vin-badge{flex-shrink:0;display:inline-flex;align-items:center;gap:6px;font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#7A4A00;background:#FFF4DF;border:1px solid #F3D6A2;border-radius:999px;padding:6px 10px;line-height:1.2;white-space:nowrap}
+.vin-badge svg{width:13px;height:13px;flex-shrink:0}
+.vin-form{display:flex;flex-direction:column;gap:13px}
+.vin-field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.vin-err{display:flex;gap:7px;align-items:flex-start;margin:12px 0 0;font-size:12.5px;font-weight:700;line-height:1.45;color:#A92E14}
+.vin-err[hidden]{display:none}
+.vin-err svg{width:15px;height:15px;flex-shrink:0;margin-top:2px}
+.vin-actions{display:grid;grid-template-columns:1.15fr .85fr;gap:10px;margin-top:15px}
+.vin-btn{width:100%;justify-content:center;padding:13px 14px;font-size:13.8px;line-height:1.25}
+.vin-btn svg{width:16px;height:16px}
+.vin-trust{display:flex;gap:9px;align-items:flex-start;margin-top:14px;padding:11px 13px;background:#F2F7FD;border:1px solid #D5E3F2;border-radius:12px;font-size:12.2px;font-weight:700;line-height:1.48;color:#22374F}
+.vin-trust svg{width:16px;height:16px;flex-shrink:0;margin-top:2px;color:#0D5E9E}
+@media (max-width:1024px){
+  .vin-grid{grid-template-columns:1fr;gap:30px}
+  .vin-copy .lead{max-width:none}
+}
+@media (max-width:720px){
+  .vin-card{padding:22px 18px 20px;border-radius:16px}
+  .vin-actions{grid-template-columns:1fr}
+  .vin-card-head{flex-direction:column;gap:10px}
+}
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important;animation:none!important}
   html{scroll-behavior:auto}
@@ -645,6 +681,7 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
     <nav class="main-nav" aria-label="Main navigation">
       <a href="#categories" data-i18n="nav.categories">Categories</a>
       <a href="#quote" data-i18n="nav.quote">Quote</a>
+      <a href="#quick-quote" data-i18n="nav.vin">VIN Check</a>
       <a href="#markets" data-i18n="nav.markets">Markets</a>
       <a href="#process" data-i18n="nav.process">How it works</a>
       <a href="#verify" data-i18n="nav.verify">Verify us</a>
@@ -673,6 +710,7 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
   <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
     <a class="mnav-link" href="#categories" data-i18n="nav.categories">Categories</a>
     <a class="mnav-link" href="#quote" data-i18n="nav.quote">Quote</a>
+    <a class="mnav-link" href="#quick-quote" data-i18n="nav.vin">VIN Check</a>
     <a class="mnav-link" href="#markets" data-i18n="nav.markets">Markets</a>
     <a class="mnav-link" href="#process" data-i18n="nav.process">How it works</a>
     <a class="mnav-link" href="#verify" data-i18n="nav.verify">Verify us</a>
@@ -760,6 +798,59 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
     </div>
   </div>
 </div>
+
+<!-- ================= FREE 24-HOUR VIN / OEM PRICE CHECK (V6) ================= -->
+<section class="section vincheck" id="quick-quote" aria-labelledby="vinTitle">
+  <div class="wrap">
+    <div class="vin-grid">
+      <div class="vin-copy">
+        <p class="eyebrow" data-i18n="vin.eyebrow">Free 24-hour price check</p>
+        <h2 id="vinTitle" data-i18n="vin.title">Send a VIN or OEM Part Number — Get a Real Korean Price in 24 Hours (Free)</h2>
+        <p class="lead" data-i18n="vin.lead">One VIN, OEM part number or model name is enough. Our Incheon team checks the Korean market and replies with a real price, photos and shipping terms within 24 hours (KST). No account, no fee, no obligation.</p>
+        <ul class="vin-points">
+          <li class="vin-point"><span class="vin-pnum">01</span><span data-i18n="vin.point1">Write your VIN, OEM number or model — 10 seconds, no sign-up</span></li>
+          <li class="vin-point"><span class="vin-pnum">02</span><span data-i18n="vin.point2">We check Korean dealers, dismantlers and OEM suppliers directly</span></li>
+          <li class="vin-point"><span class="vin-pnum">03</span><span data-i18n="vin.point3">You get a written price, real photos and FOB / CIF options within 24 hours</span></li>
+        </ul>
+      </div>
+      <div class="vin-card">
+        <div class="vin-card-head">
+          <h3 data-i18n="vin.card_title">Your free price check</h3>
+          <span class="vin-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-i18n="vin.badge">Reply within 24h</span></span>
+        </div>
+        <div class="vin-form" id="vinForm" role="group" aria-labelledby="vinTitle">
+          <div class="vin-field">
+            <label class="qb-label" for="vinItem" data-i18n="vin.f1_label">VIN / OEM Part No. / Car Model</label>
+            <input class="qb-input" id="vinItem" name="vinItem" type="text" autocomplete="off" maxlength="120" placeholder="e.g. KNAPH81BB… · 26300-35505 · 2022 Kia Sportage" data-i18n-placeholder="vin.f1_ph">
+          </div>
+          <div class="vin-field">
+            <label class="qb-label" for="vinQty" data-i18n="vin.f2_label">Quantity &amp; Destination Port</label>
+            <input class="qb-input" id="vinQty" name="vinQty" type="text" autocomplete="off" maxlength="120" placeholder="e.g. 2 pcs → Matadi, Mombasa or Tashkent" data-i18n-placeholder="vin.f2_ph">
+          </div>
+          <div class="vin-field">
+            <label class="qb-label" for="vinContact" data-i18n="vin.f3_label">Email or WhatsApp</label>
+            <input class="qb-input" id="vinContact" name="vinContact" type="text" autocomplete="off" maxlength="120" placeholder="you@company.com or +82 10-0000-0000" data-i18n-placeholder="vin.f3_ph">
+          </div>
+        </div>
+        <p class="vin-err" id="vinErr" role="alert" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5"/><path d="M12 16v.01"/></svg><span id="vinErrText"></span></p>
+        <div class="vin-actions">
+          <a class="btn btn-wa vin-btn" id="vinWa" href="https://wa.me/821021530444?text=Hello%20K-Union%20Export%2C%20I%20would%20like%20a%20free%2024-hour%20VIN%2FOEM%20price%20check." target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            <span data-i18n="vin.btn_wa">Get my 24h price on WhatsApp</span>
+          </a>
+          <a class="btn btn-amber vin-btn" id="vinMail" href="mailto:export@k-unionexport.kr?subject=Free%2024h%20VIN%2FOEM%20price%20check%20%E2%80%94%20K-Union%20Export">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            <span data-i18n="vin.btn_mail">Send by email</span>
+          </a>
+        </div>
+        <p class="vin-trust">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.6l7.6 3.2v6.1c0 4.6-3.1 8-7.6 9.6-4.5-1.6-7.6-5-7.6-9.6V5.8z"/><path d="M8.7 12.1l2.3 2.3 4.3-4.6"/></svg>
+          <span data-i18n="vin.trust">0 hidden fees · Direct from South Korea · BRN 848-86-02710 · T/T 30–50% or L/C at sight</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- ================= CATEGORIES ================= -->
 <section class="section categories" id="categories">
@@ -1709,8 +1800,8 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
         <div class="contact-card">
           <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div>
           <h3 data-i18n="contact.email_title">Email</h3>
-          <a class="contact-value" href="mailto:ssherxon568@gmail.com">ssherxon568@gmail.com</a><br>
-          <a class="btn btn-navy" data-mail href="mailto:ssherxon568@gmail.com">
+          <a class="contact-value" href="mailto:export@k-unionexport.kr">export@k-unionexport.kr</a><br>
+          <a class="btn btn-navy" data-mail href="mailto:export@k-unionexport.kr">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
             <span data-i18n="contact.email_btn">Send an email</span>
           </a>
@@ -1789,6 +1880,7 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       <div class="footer-links">
         <a href="#categories" data-i18n="nav.categories">Categories</a>
         <a href="#quote" data-i18n="nav.quote">Quote</a>
+        <a href="#quick-quote" data-i18n="nav.vin">VIN Check</a>
         <a href="#markets" data-i18n="nav.markets">Markets</a>
         <a href="#process" data-i18n="nav.process">How it works</a>
         <a href="#verify" data-i18n="nav.verify">Verify us</a>
@@ -1802,7 +1894,7 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       <p>Operated by Union Motors Group Co., Ltd. ((주)유니온모터스그룹)</p>
       <p>14 Woninjae-ro, Yeonsu-gu, Incheon 21977, Republic of Korea</p>
       <p>Business Reg. No. 848-86-02710 · Corporate Reg. No. 120111-1261966</p>
-      <p><a href="tel:+821021530444">+82 10-2153-0444</a> · <a href="mailto:ssherxon568@gmail.com">ssherxon568@gmail.com</a></p>
+      <p><a href="tel:+821021530444">+82 10-2153-0444</a> · <a href="mailto:export@k-unionexport.kr">export@k-unionexport.kr</a></p>
     </div>
   </div>
 <div class="wrap footer-creds" aria-label="Verified credentials" data-i18n-aria="creds.aria">
@@ -1953,6 +2045,28 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       "contact.email_title": "Email",
       "contact.whatsapp_btn": "Chat on WhatsApp",
       "contact.email_btn": "Send an email",
+      "vin.eyebrow": "Free 24-hour price check",
+      "vin.title": "Send a VIN or OEM Part Number — Get a Real Korean Price in 24 Hours (Free)",
+      "vin.lead": "One VIN, OEM part number or model name is enough. Our Incheon team checks the Korean market and replies with a real price, photos and shipping terms within 24 hours (KST). No account, no fee, no obligation.",
+      "vin.point1": "Write your VIN, OEM number or model — 10 seconds, no sign-up",
+      "vin.point2": "We check Korean dealers, dismantlers and OEM suppliers directly",
+      "vin.point3": "You get a written price, real photos and FOB / CIF options within 24 hours",
+      "vin.card_title": "Your free price check",
+      "vin.badge": "Reply within 24h",
+      "vin.f1_label": "VIN / OEM Part No. / Car Model",
+      "vin.f1_ph": "e.g. KNAPH81BB… · 26300-35505 · 2022 Kia Sportage",
+      "vin.f2_label": "Quantity & Destination Port",
+      "vin.f2_ph": "e.g. 2 pcs → Matadi, Mombasa or Tashkent",
+      "vin.f3_label": "Email or WhatsApp",
+      "vin.f3_ph": "you@company.com or +82 10-0000-0000",
+      "vin.btn_wa": "Get my 24h price on WhatsApp",
+      "vin.btn_mail": "Send by email",
+      "vin.err_item": "Please enter a VIN, OEM part number or car model first, then press again.",
+      "vin.trust": "0 hidden fees · Direct from South Korea · BRN 848-86-02710 · T/T 30–50% or L/C at sight",
+      "vin.dash": "—",
+      "wa.vin": "Hello K-Union Export! I would like a free 24-hour price check.\nVIN / OEM / model: {item}\nQuantity & destination port: {qty}\nEmail / WhatsApp: {contact}\nSource: k-unionexport.kr",
+      "mail.vin_subject": "Free 24h VIN/OEM price check — K-Union Export",
+      "mail.vin_body": "Hello K-Union Export,\n\nI would like a free 24-hour price check.\n\nVIN / OEM Part No. / Car Model: {item}\nQuantity & Destination Port: {qty}\nEmail or WhatsApp: {contact}\n\nSource: k-unionexport.kr",
       "company.title": "Company details",
       "label.brand": "Brand",
       "label.name": "Legal name",
@@ -1977,6 +2091,7 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       "wa.cat": "Hello K-Union Export, I am interested in {cat}. Please send the price and details (FOB Incheon / Busan). Destination port and quantity: ",
       "mail.subject": "Export inquiry — K-Union Export",
       "nav.quote": "Quote",
+      "nav.vin": "VIN Check",
       "nav.markets": "Markets",
       "quote.eyebrow": "Instant inquiry builder",
       "quote.title": "Request a quote in 10 seconds",
@@ -2396,6 +2511,28 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       "contact.email_title": "Эл. почта",
       "contact.whatsapp_btn": "Написать в WhatsApp",
       "contact.email_btn": "Написать на почту",
+      "vin.eyebrow": "Бесплатная проверка цены за 24 часа",
+      "vin.title": "Отправьте VIN или OEM-номер — реальная цена из Кореи за 24 часа (бесплатно)",
+      "vin.lead": "Достаточно одного VIN, OEM-номера или названия модели. Команда в Инчхоне проверит корейский рынок и ответит реальной ценой, фото и условиями доставки в течение 24 часов (KST). Без регистрации, без платы, без обязательств.",
+      "vin.point1": "Укажите VIN, OEM-номер или модель — 10 секунд, без регистрации",
+      "vin.point2": "Мы сами проверяем корейских дилеров, разборки и поставщиков OEM",
+      "vin.point3": "Вы получаете письменную цену, реальные фото и варианты FOB / CIF в течение 24 часов",
+      "vin.card_title": "Ваша бесплатная проверка цены",
+      "vin.badge": "Ответ за 24 часа",
+      "vin.f1_label": "VIN / OEM-номер / модель авто",
+      "vin.f1_ph": "напр. KNAPH81BB… · 26300-35505 · Kia Sportage 2022",
+      "vin.f2_label": "Количество и порт назначения",
+      "vin.f2_ph": "напр. 2 шт. → Матади, Момбаса или Ташкент",
+      "vin.f3_label": "Email или WhatsApp",
+      "vin.f3_ph": "you@company.com или +82 10-0000-0000",
+      "vin.btn_wa": "Получить цену в WhatsApp за 24 часа",
+      "vin.btn_mail": "Отправить на почту",
+      "vin.err_item": "Сначала укажите VIN, OEM-номер или модель авто, затем нажмите ещё раз.",
+      "vin.trust": "0 скрытых сборов · Напрямую из Южной Кореи · BRN 848-86-02710 · T/T 30–50% или L/C at sight",
+      "vin.dash": "—",
+      "wa.vin": "Здравствуйте, K-Union Export! Хочу бесплатную проверку цены за 24 часа.\nVIN / OEM / модель: {item}\nКоличество и порт назначения: {qty}\nEmail / WhatsApp: {contact}\nИсточник: k-unionexport.kr",
+      "mail.vin_subject": "Бесплатная проверка VIN/OEM за 24 часа — K-Union Export",
+      "mail.vin_body": "Здравствуйте, K-Union Export!\n\nХочу получить бесплатную проверку цены за 24 часа.\n\nVIN / OEM-номер / модель авто: {item}\nКоличество и порт назначения: {qty}\nEmail или WhatsApp: {contact}\n\nИсточник: k-unionexport.kr",
       "company.title": "Реквизиты компании",
       "label.brand": "Бренд",
       "label.name": "Юридическое название",
@@ -2420,6 +2557,7 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       "wa.cat": "Здравствуйте, K-Union Export! Меня интересует: {cat}. Пришлите, пожалуйста, цену и условия (FOB Инчхон / Пусан). Порт назначения и количество: ",
       "mail.subject": "Запрос на экспорт — K-Union Export",
       "nav.quote": "Расчёт",
+      "nav.vin": "Проверка VIN",
       "nav.markets": "Рынки",
       "quote.eyebrow": "Быстрый запрос",
       "quote.title": "Запросите расчёт за 10 секунд",
@@ -2839,6 +2977,28 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       "contact.email_title": "이메일",
       "contact.whatsapp_btn": "WhatsApp 채팅",
       "contact.email_btn": "이메일 보내기",
+      "vin.eyebrow": "무료 24시간 가격 확인",
+      "vin.title": "VIN 또는 OEM 부품번호를 보내주세요 — 24시간 안에 실제 한국 가격을 드립니다 (무료)",
+      "vin.lead": "VIN, OEM 부품번호, 차종 중 하나만 보내시면 됩니다. 인천 팀이 한국 시장을 직접 확인하고 24시간 이내(KST)에 실제 가격, 사진, 운송 조건으로 답변드립니다. 가입·비용·의무 없음.",
+      "vin.point1": "VIN·OEM 번호·차종만 입력 — 10초면 충분, 가입 불필요",
+      "vin.point2": "한국 딜러·해체업체·OEM 공급사를 직접 확인합니다",
+      "vin.point3": "24시간 이내에 서면 가격, 실제 사진, FOB / CIF 조건을 받아보세요",
+      "vin.card_title": "무료 가격 확인",
+      "vin.badge": "24시간 이내 답변",
+      "vin.f1_label": "VIN / OEM 부품번호 / 차종",
+      "vin.f1_ph": "예: KNAPH81BB… · 26300-35505 · 2022 Kia Sportage",
+      "vin.f2_label": "수량 및 도착항",
+      "vin.f2_ph": "예: 2개 → Matadi, Mombasa 또는 Tashkent",
+      "vin.f3_label": "이메일 또는 WhatsApp",
+      "vin.f3_ph": "you@company.com 또는 +82 10-0000-0000",
+      "vin.btn_wa": "WhatsApp으로 24시간 가격 받기",
+      "vin.btn_mail": "이메일로 보내기",
+      "vin.err_item": "먼저 VIN, OEM 부품번호 또는 차종을 입력한 뒤 다시 눌러주세요.",
+      "vin.trust": "숨은 수수료 0원 · 한국에서 직송 · 사업자등록번호 848-86-02710 · T/T 30–50% 또는 L/C at sight",
+      "vin.dash": "—",
+      "wa.vin": "안녕하세요, K-Union Export입니다. 무료 24시간 가격 확인을 요청합니다.\nVIN / OEM / 차종: {item}\n수량 및 도착항: {qty}\n이메일 / WhatsApp: {contact}\n출처: k-unionexport.kr",
+      "mail.vin_subject": "무료 24시간 VIN/OEM 가격 확인 — K-Union Export",
+      "mail.vin_body": "안녕하세요, K-Union Export입니다.\n\n무료 24시간 가격 확인을 요청드립니다.\n\nVIN / OEM 부품번호 / 차종: {item}\n수량 및 도착항: {qty}\n이메일 또는 WhatsApp: {contact}\n\n출처: k-unionexport.kr",
       "company.title": "회사 정보",
       "label.brand": "브랜드",
       "label.name": "법인명",
@@ -2863,6 +3023,7 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       "wa.cat": "안녕하세요, K-Union Export에 문의드립니다. 문의 품목: {cat}. FOB 인천/부산 가격과 조건을 알려주세요. 도착항 및 수량: ",
       "mail.subject": "수출 문의 — K-Union Export",
       "nav.quote": "견적",
+      "nav.vin": "VIN 확인",
       "nav.markets": "시장",
       "quote.eyebrow": "간편 견적 요청",
       "quote.title": "10초 만에 견적 요청하기",
@@ -3282,6 +3443,28 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       "contact.email_title": "Correo electrónico",
       "contact.whatsapp_btn": "Chatear por WhatsApp",
       "contact.email_btn": "Enviar un correo",
+      "vin.eyebrow": "Verificación de precio gratuita en 24 horas",
+      "vin.title": "Envíe un VIN o número OEM — reciba un precio real de Corea en 24 horas (gratis)",
+      "vin.lead": "Basta un VIN, un número de pieza OEM o el nombre del modelo. Nuestro equipo en Incheon consulta el mercado coreano y responde con precio real, fotos y condiciones de envío en 24 horas (KST). Sin registro, sin costo y sin compromiso.",
+      "vin.point1": "Escriba su VIN, número OEM o modelo — 10 segundos, sin registro",
+      "vin.point2": "Consultamos directamente a concesionarios, desguaces y proveedores OEM de Corea",
+      "vin.point3": "Recibe precio por escrito, fotos reales y opciones FOB / CIF en 24 horas",
+      "vin.card_title": "Su verificación de precio gratuita",
+      "vin.badge": "Respuesta en 24 h",
+      "vin.f1_label": "VIN / N.º de pieza OEM / modelo de auto",
+      "vin.f1_ph": "p. ej. KNAPH81BB… · 26300-35505 · Kia Sportage 2022",
+      "vin.f2_label": "Cantidad y puerto de destino",
+      "vin.f2_ph": "p. ej. 2 uds. → Matadi, Mombasa o Taskent",
+      "vin.f3_label": "Correo o WhatsApp",
+      "vin.f3_ph": "you@company.com o +82 10-0000-0000",
+      "vin.btn_wa": "Recibir mi precio en 24 h por WhatsApp",
+      "vin.btn_mail": "Enviar por correo",
+      "vin.err_item": "Escriba primero un VIN, número OEM o modelo de auto y vuelva a pulsar.",
+      "vin.trust": "0 cargos ocultos · Directo desde Corea del Sur · BRN 848-86-02710 · T/T 30–50% o L/C a la vista",
+      "vin.dash": "—",
+      "wa.vin": "Hola K-Union Export, quiero una verificación de precio gratuita en 24 horas.\nVIN / OEM / modelo: {item}\nCantidad y puerto de destino: {qty}\nCorreo / WhatsApp: {contact}\nOrigen: k-unionexport.kr",
+      "mail.vin_subject": "Verificación de precio VIN/OEM gratuita en 24 h — K-Union Export",
+      "mail.vin_body": "Hola K-Union Export:\n\nQuiero una verificación de precio gratuita en 24 horas.\n\nVIN / OEM / modelo: {item}\nCantidad y puerto de destino: {qty}\nCorreo o WhatsApp: {contact}\n\nOrigen: k-unionexport.kr",
       "company.title": "Datos de la empresa",
       "label.brand": "Marca",
       "label.name": "Razón social",
@@ -3306,6 +3489,7 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       "wa.cat": "Hola K-Union Export, me interesa: {cat}. Por favor envíen precio y detalles (FOB Incheon / Busan). Puerto de destino y cantidad: ",
       "mail.subject": "Consulta de exportación — K-Union Export",
       "nav.quote": "Cotización",
+      "nav.vin": "Chequeo VIN",
       "nav.markets": "Mercados",
       "quote.eyebrow": "Cotización rápida",
       "quote.title": "Solicite una cotización en 10 segundos",
@@ -3614,7 +3798,7 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
   var SUPPORTED = ["en", "ru", "ko", "es"];
   var STORAGE_KEY = "kue_lang";
   var WA_BASE = "https://wa.me/821021530444?text=";
-  var MAIL = "ssherxon568@gmail.com";
+  var MAIL = "export@k-unionexport.kr";
 
   function detectLang() {
     try {
@@ -3708,6 +3892,7 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
     try { window.localStorage.setItem(STORAGE_KEY, lang); } catch (e) { /* private mode */ }
 
     updateQuoteBuilder();
+    updateVinCheck();
     applyShowcaseFilter(currentFilter);
   }
 
@@ -3770,6 +3955,70 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
   if (qbCategory) qbCategory.addEventListener("change", updateQuoteBuilder);
   if (qbDestination) qbDestination.addEventListener("change", updateQuoteBuilder);
   if (qbBudget) qbBudget.addEventListener("input", updateQuoteBuilder);
+
+  // Free 24-hour VIN / OEM price check (V6): builds pre-filled WhatsApp + email links
+  var VIN_MAIL = "export@k-unionexport.kr";
+  var vinItem = document.getElementById("vinItem");
+  var vinQty = document.getElementById("vinQty");
+  var vinContact = document.getElementById("vinContact");
+  var vinWa = document.getElementById("vinWa");
+  var vinMail = document.getElementById("vinMail");
+  var vinErr = document.getElementById("vinErr");
+  var vinErrText = document.getElementById("vinErrText");
+  function vinTrim(el) { return el ? el.value.replace(/^\s+|\s+$/g, "") : ""; }
+  function updateVinCheck() {
+    if (!vinWa || !vinMail) return;
+    var t = I18N[currentLang] || I18N.en;
+    var dash = t["vin.dash"] || "—";
+    var item = vinTrim(vinItem) || dash;
+    var qty = vinTrim(vinQty) || dash;
+    var contact = vinTrim(vinContact) || dash;
+    var waMsg = (t["wa.vin"] || "Hello K-Union Export! I would like a free 24-hour price check.")
+      .replace("{item}", function () { return item; })
+      .replace("{qty}", function () { return qty; })
+      .replace("{contact}", function () { return contact; });
+    vinWa.setAttribute("href", WA_BASE + encodeURIComponent(waMsg));
+    var subject = t["mail.vin_subject"] || "Free 24h VIN/OEM price check — K-Union Export";
+    var body = (t["mail.vin_body"] || "Hello K-Union Export,")
+      .replace("{item}", function () { return item; })
+      .replace("{qty}", function () { return qty; })
+      .replace("{contact}", function () { return contact; });
+    vinMail.setAttribute("href", "mailto:" + VIN_MAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body));
+  }
+  function vinValidate() {
+    var t = I18N[currentLang] || I18N.en;
+    if (vinTrim(vinItem)) {
+      if (vinErr) vinErr.hidden = true;
+      return true;
+    }
+    if (vinErrText) vinErrText.textContent = t["vin.err_item"] || "Please enter a VIN, OEM part number or car model first, then press again.";
+    if (vinErr) vinErr.hidden = false;
+    if (vinItem) vinItem.focus();
+    return false;
+  }
+  if (vinItem && vinQty && vinContact && vinWa && vinMail) {
+    var vinInputs = [vinItem, vinQty, vinContact];
+    for (var vi = 0; vi < vinInputs.length; vi++) {
+      vinInputs[vi].addEventListener("input", function () {
+        if (vinErr && !vinErr.hidden && vinTrim(vinItem)) vinErr.hidden = true;
+        updateVinCheck();
+      });
+      vinInputs[vi].addEventListener("keydown", function (ev) {
+        if (ev.key === "Enter") {
+          ev.preventDefault();
+          if (vinValidate()) vinWa.click();
+        }
+      });
+    }
+    vinWa.addEventListener("click", function (ev) {
+      updateVinCheck();
+      if (!vinValidate()) ev.preventDefault();
+    });
+    vinMail.addEventListener("click", function (ev) {
+      updateVinCheck();
+      if (!vinValidate()) ev.preventDefault();
+    });
+  }
 
   // Showcase quick filters (V5)
   var currentFilter = "all";
