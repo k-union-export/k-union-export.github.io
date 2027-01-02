@@ -1329,30 +1329,75 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
         <div class="qb-field">
           <label class="qb-label" for="qbCategory" data-i18n="quote.cat_label">Category</label>
           <select class="qb-select" id="qbCategory">
-            <option value="cat1" data-i18n="cat1.title">Used Korean Passenger Cars &amp; Fleet Vehicles</option>
-            <option value="cat2" data-i18n="cat2.title">Genuine Korean OEM Auto Spare Parts &amp; Lubricants</option>
-            <option value="cat3" data-i18n="cat3.title">Korean Excavators &amp; Heavy Construction Machinery</option>
-            <option value="cat4" data-i18n="cat4.title">Korean Commercial Buses, Vans &amp; Cargo Trucks</option>
-            <option value="cat5" data-i18n="cat5.title">Korean Forklifts &amp; Excavators</option>
-            <option value="cat6" data-i18n="cat6.title">Korean Tires &amp; Automotive Batteries</option>
+            <option value="cat1" data-i18n="cat1.opt">Used cars &amp; fleets</option>
+            <option value="cat7" data-i18n="cat7.opt">Luxury &amp; VIP cars</option>
+            <option value="cat8" data-i18n="cat8.opt">EV &amp; Hybrid cars</option>
+            <option value="cat9" data-i18n="cat9.opt">Pickup trucks &amp; SUVs</option>
+            <option value="cat4" data-i18n="cat4.opt">Buses, vans &amp; trucks</option>
+            <option value="cat10" data-i18n="cat10.opt">Ambulances &amp; special vehicles</option>
+            <option value="cat3" data-i18n="cat3.opt">Excavators &amp; construction</option>
+            <option value="cat5" data-i18n="cat5.opt">Forklifts &amp; loaders</option>
+            <option value="cat11" data-i18n="cat11.opt">Tractors &amp; farm machinery</option>
+            <option value="cat12" data-i18n="cat12.opt">Generators &amp; power equipment</option>
+            <option value="cat2" data-i18n="cat2.opt">Genuine OEM parts &amp; oils</option>
+            <option value="cat13" data-i18n="cat13.opt">Aftermarket: filters, brakes, plugs</option>
+            <option value="cat6" data-i18n="cat6.opt">Tires &amp; car batteries</option>
           </select>
         </div>
         <div class="qb-field">
           <label class="qb-label" for="qbDestination" data-i18n="quote.dest_label">Destination</label>
           <select class="qb-select" id="qbDestination">
             <option value="" data-i18n="quote.dest_ph">Select destination</option>
-            <option value="ge" data-i18n="mk.ge.name">GE</option>
-            <option value="az" data-i18n="mk.az.name">AZ</option>
-            <option value="kg" data-i18n="mk.kg.name">KG</option>
-            <option value="tj" data-i18n="mk.tj.name">TJ</option>
-            <option value="al" data-i18n="mk.al.name">AL</option>
-            <option value="kz" data-i18n="mk.kz.name">KZ</option>
-            <option value="uz" data-i18n="mk.uz.name">UZ</option>
-            <option value="gh" data-i18n="mk.gh.name">GH</option>
-            <option value="sa" data-i18n="mk.sa.name">SA</option>
-            <option value="cl" data-i18n="mk.cl.name">CL</option>
-            <option value="do" data-i18n="mk.do.name">DO</option>
-            <option value="other" data-i18n="mk.other.name">Other destination</option>
+            <optgroup label="CIS &amp; Central Asia" data-i18n-label="quote.og_cis">
+              <option value="uz" data-i18n="mk.uz.name">Uzbekistan</option>
+              <option value="kz" data-i18n="mk.kz.name">Kazakhstan</option>
+              <option value="kg" data-i18n="mk.kg.name">Kyrgyzstan</option>
+              <option value="tj" data-i18n="mk.tj.name">Tajikistan</option>
+              <option value="az" data-i18n="mk.az.name">Azerbaijan</option>
+              <option value="ge" data-i18n="mk.ge.name">Georgia</option>
+              <option value="am" data-i18n="mk.am.name">Armenia</option>
+              <option value="md" data-i18n="mk.md.name">Moldova</option>
+              <option value="ru" data-i18n="mk.ru.name">Russia</option>
+            </optgroup>
+            <optgroup label="Middle East &amp; GCC" data-i18n-label="quote.og_me">
+              <option value="ae" data-i18n="mk.ae.name">UAE (Jebel Ali)</option>
+              <option value="sa" data-i18n="mk.sa.name">Saudi Arabia</option>
+              <option value="om" data-i18n="mk.om.name">Oman</option>
+              <option value="qa" data-i18n="mk.qa.name">Qatar</option>
+              <option value="kw" data-i18n="mk.kw.name">Kuwait</option>
+              <option value="jo" data-i18n="mk.jo.name">Jordan</option>
+              <option value="iq" data-i18n="mk.iq.name">Iraq</option>
+              <option value="eg" data-i18n="mk.eg.name">Egypt</option>
+            </optgroup>
+            <optgroup label="Africa" data-i18n-label="quote.og_af">
+              <option value="ke" data-i18n="mk.ke.name">Kenya (Mombasa)</option>
+              <option value="cd" data-i18n="mk.cd.name">DR Congo (Matadi)</option>
+              <option value="ng" data-i18n="mk.ng.name">Nigeria (Lagos)</option>
+              <option value="za" data-i18n="mk.za.name">South Africa (Durban)</option>
+              <option value="tz" data-i18n="mk.tz.name">Tanzania (Dar es Salaam)</option>
+              <option value="gh" data-i18n="mk.gh.name">Ghana</option>
+              <option value="ao" data-i18n="mk.ao.name">Angola</option>
+              <option value="et" data-i18n="mk.et.name">Ethiopia</option>
+              <option value="ma" data-i18n="mk.ma.name">Morocco</option>
+              <option value="dz" data-i18n="mk.dz.name">Algeria</option>
+            </optgroup>
+            <optgroup label="Europe" data-i18n-label="quote.og_eu">
+              <option value="al" data-i18n="mk.al.name">Albania</option>
+              <option value="gr" data-i18n="mk.gr.name">Greece</option>
+              <option value="ro" data-i18n="mk.ro.name">Romania</option>
+              <option value="pl" data-i18n="mk.pl.name">Poland</option>
+              <option value="de" data-i18n="mk.de.name">Germany</option>
+            </optgroup>
+            <optgroup label="Latin America &amp; Asia" data-i18n-label="quote.og_la">
+              <option value="cl" data-i18n="mk.cl.name">Chile (ZOFRI)</option>
+              <option value="do" data-i18n="mk.do.name">Dominican Republic</option>
+              <option value="co" data-i18n="mk.co.name">Colombia</option>
+              <option value="pe" data-i18n="mk.pe.name">Peru</option>
+              <option value="mx" data-i18n="mk.mx.name">Mexico</option>
+              <option value="mn" data-i18n="mk.mn.name">Mongolia</option>
+              <option value="pk" data-i18n="mk.pk.name">Pakistan</option>
+            </optgroup>
+            <option value="other" data-i18n="mk.other.name">Other destination / port</option>
           </select>
         </div>
         <div class="qb-guide" id="qbGuide" hidden>
@@ -2112,7 +2157,7 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       "mk.lead": "Short, honest highlights for the destinations we ship to most often. Rules change — always confirm the exact duties, taxes and age or emission limits with your customs broker before buying.",
       "mk.fit_label": "Best fit from Korea",
       "mk.confirm": "Confirm exact duties with your customs broker before buying.",
-      "mk.other.name": "Other destination",
+      "mk.other.name": "Other destination / port",
       "mk.ge.name": "Georgia",
       "mk.ge.r1": "No hard age ban for import, but Euro-5 is required to register since 2024; older cars are risky.",
       "mk.ge.r2": "Excise 1.5 GEL/cc up to 6 years, 4.5 GEL/cc after 6 years; VAT-free for passenger cars (8703); left-hand drive.",
@@ -2394,7 +2439,54 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       "showcase.x55.alt": "Rear three-quarter view of a grey 2026 BMW X5 with X5 badge and LED tail lights in an indoor parking garage",
       "showcase.x56.cap": "Grey / brown leather cockpit",
       "showcase.x56.alt": "Cognac-brown leather seats and dashboard of a grey BMW X5 with curved display and steering wheel",
-      "wa.bmwx5": "Hello K-Union Export, I am interested in the 2026 BMW X5 xDrive40i M Sport (KRW 114,000,000). Please confirm current unit allocation, FX and freight. Destination port: ... "
+      "wa.bmwx5": "Hello K-Union Export, I am interested in the 2026 BMW X5 xDrive40i M Sport (KRW 114,000,000). Please confirm current unit allocation, FX and freight. Destination port: ... ",
+      "cat1.opt": "Used cars & fleets",
+      "cat2.opt": "Genuine OEM parts & oils",
+      "cat3.opt": "Excavators & construction",
+      "cat4.opt": "Buses, vans & trucks",
+      "cat5.opt": "Forklifts & loaders",
+      "cat6.opt": "Tires & car batteries",
+      "cat7.opt": "Luxury & VIP cars",
+      "cat8.opt": "EV & Hybrid cars",
+      "cat9.opt": "Pickup trucks & SUVs",
+      "cat10.opt": "Ambulances & special vehicles",
+      "cat11.opt": "Tractors & farm machinery",
+      "cat12.opt": "Generators & power equipment",
+      "cat13.opt": "Aftermarket: filters, brakes, plugs",
+      "quote.og_cis": "CIS & Central Asia",
+      "quote.og_me": "Middle East & GCC",
+      "quote.og_af": "Africa",
+      "quote.og_eu": "Europe",
+      "quote.og_la": "Latin America & Asia",
+      "quote.g_label_note": "Note",
+      "mk.am.name": "Armenia",
+      "mk.md.name": "Moldova",
+      "mk.ru.name": "Russia",
+      "mk.ae.name": "UAE (Jebel Ali)",
+      "mk.om.name": "Oman",
+      "mk.qa.name": "Qatar",
+      "mk.kw.name": "Kuwait",
+      "mk.jo.name": "Jordan",
+      "mk.iq.name": "Iraq",
+      "mk.eg.name": "Egypt",
+      "mk.ke.name": "Kenya (Mombasa)",
+      "mk.cd.name": "DR Congo (Matadi)",
+      "mk.ng.name": "Nigeria (Lagos)",
+      "mk.za.name": "South Africa (Durban)",
+      "mk.tz.name": "Tanzania (Dar es Salaam)",
+      "mk.ao.name": "Angola",
+      "mk.et.name": "Ethiopia",
+      "mk.ma.name": "Morocco",
+      "mk.dz.name": "Algeria",
+      "mk.gr.name": "Greece",
+      "mk.ro.name": "Romania",
+      "mk.pl.name": "Poland",
+      "mk.de.name": "Germany",
+      "mk.co.name": "Colombia",
+      "mk.pe.name": "Peru",
+      "mk.mx.name": "Mexico",
+      "mk.mn.name": "Mongolia",
+      "mk.pk.name": "Pakistan"
     },
 
     ru: {
@@ -2578,7 +2670,7 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       "mk.lead": "Честные короткие ориентиры по направлениям, куда мы отправляем чаще всего. Правила меняются — точные пошлины, налоги и ограничения по возрасту или экологии всегда уточняйте у своего таможенного брокера до покупки.",
       "mk.fit_label": "Что лучше подходит из Кореи",
       "mk.confirm": "Точные пошлины уточните у своего таможенного брокера до покупки.",
-      "mk.other.name": "Другое направление",
+      "mk.other.name": "Другое направление / порт",
       "mk.ge.name": "Грузия",
       "mk.ge.r1": "Жёсткого возрастного запрета нет, но с 2024 года для регистрации нужен Euro-5; старые машины рискованны.",
       "mk.ge.r2": "Акциз 1,5 лари/см³ до 6 лет и 4,5 лари/см³ после 6 лет; НДС для легковых (8703) нет; только левый руль.",
@@ -2860,7 +2952,54 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       "showcase.x55.alt": "Вид сзади под углом на серый 2026 BMW X5 с шильдиком X5 и светодиодными фонарями на крытой парковке",
       "showcase.x56.cap": "Серый · салон с коричневой кожей",
       "showcase.x56.alt": "Сиденья и передняя панель из коричневой кожи серого BMW X5 с изогнутым экраном и рулём",
-      "wa.bmwx5": "Здравствуйте, K-Union Export! Меня интересует 2026 BMW X5 xDrive40i M Sport (KRW 114,000,000). Пожалуйста, уточните текущее распределение автомобилей, курс валюты и фрахт. Порт назначения: ... "
+      "wa.bmwx5": "Здравствуйте, K-Union Export! Меня интересует 2026 BMW X5 xDrive40i M Sport (KRW 114,000,000). Пожалуйста, уточните текущее распределение автомобилей, курс валюты и фрахт. Порт назначения: ... ",
+      "cat1.opt": "Легковые авто и парки",
+      "cat2.opt": "Оригинальные OEM запчасти и масла",
+      "cat3.opt": "Экскаваторы и стройтехника",
+      "cat4.opt": "Автобусы, фургоны, грузовики",
+      "cat5.opt": "Погрузчики и вилочные",
+      "cat6.opt": "Шины и аккумуляторы",
+      "cat7.opt": "Люкс и VIP авто",
+      "cat8.opt": "Электро и гибриды (EV)",
+      "cat9.opt": "Пикапы и внедорожники",
+      "cat10.opt": "Скорая помощь и спецтранспорт",
+      "cat11.opt": "Тракторы и сельхозтехника",
+      "cat12.opt": "Генераторы и энергооборудование",
+      "cat13.opt": "Фильтры, тормоза, свечи (аналог)",
+      "quote.og_cis": "СНГ и Центральная Азия",
+      "quote.og_me": "Ближний Восток и GCC",
+      "quote.og_af": "Африка",
+      "quote.og_eu": "Европа",
+      "quote.og_la": "Латинская Америка и Азия",
+      "quote.g_label_note": "Примечание",
+      "mk.am.name": "Армения",
+      "mk.md.name": "Молдова",
+      "mk.ru.name": "Россия",
+      "mk.ae.name": "ОАЭ (Джебель-Али)",
+      "mk.om.name": "Оман",
+      "mk.qa.name": "Катар",
+      "mk.kw.name": "Кувейт",
+      "mk.jo.name": "Иордания",
+      "mk.iq.name": "Ирак",
+      "mk.eg.name": "Египет",
+      "mk.ke.name": "Кения (Момбаса)",
+      "mk.cd.name": "ДР Конго (Матади)",
+      "mk.ng.name": "Нигерия (Лагос)",
+      "mk.za.name": "ЮАР (Дурбан)",
+      "mk.tz.name": "Танзания (Дар-эс-Салам)",
+      "mk.ao.name": "Ангола",
+      "mk.et.name": "Эфиопия",
+      "mk.ma.name": "Марокко",
+      "mk.dz.name": "Алжир",
+      "mk.gr.name": "Греция",
+      "mk.ro.name": "Румыния",
+      "mk.pl.name": "Польша",
+      "mk.de.name": "Германия",
+      "mk.co.name": "Колумбия",
+      "mk.pe.name": "Перу",
+      "mk.mx.name": "Мексика",
+      "mk.mn.name": "Монголия",
+      "mk.pk.name": "Пакистан"
     },
 
     ko: {
@@ -3044,7 +3183,7 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       "mk.lead": "주요 수출 대상국의 핵심만 간단하고 정직하게 정리했습니다. 규정은 바뀌므로, 정확한 관세·세금·연식·배출 기준은 구매 전에 반드시 현지 관세사에게 확인하세요.",
       "mk.fit_label": "한국에서 추천 차종",
       "mk.confirm": "구매 전 정확한 관세는 현지 관세사에게 확인하세요.",
-      "mk.other.name": "기타 국가",
+      "mk.other.name": "기타 목적지·항구",
       "mk.ge.name": "조지아",
       "mk.ge.r1": "수입 연령 제한은 없지만 2024년부터 등록에 Euro-5가 필요하며, 오래된 차량은 위험합니다.",
       "mk.ge.r2": "소비세 6년 이하 1.5 라리/cc, 6년 초과 4.5 라리/cc, 승용차(8703) 부가세 면제, 좌핸들만 가능.",
@@ -3326,7 +3465,54 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       "showcase.x55.alt": "X5 배지와 LED 리어램프가 보이는 그레이 2026 BMW X5의 후면 3/4 각도",
       "showcase.x56.cap": "그레이 · 브라운 가죽 실내",
       "showcase.x56.alt": "커브드 디스플레이와 스티어링 휠이 있는 그레이 BMW X5의 브라운 가죽 시트와 대시보드",
-      "wa.bmwx5": "안녕하세요, K-Union Export입니다. 2026 BMW X5 xDrive40i M Sport (KRW 114,000,000) 문의합니다. 현재 배정 물량, 환율 및 운송비를 확인해 주세요. 도착항: ... "
+      "wa.bmwx5": "안녕하세요, K-Union Export입니다. 2026 BMW X5 xDrive40i M Sport (KRW 114,000,000) 문의합니다. 현재 배정 물량, 환율 및 운송비를 확인해 주세요. 도착항: ... ",
+      "cat1.opt": "중고 승용차·법인차",
+      "cat2.opt": "순정 OEM 부품·윤활유",
+      "cat3.opt": "굴착기·건설기계",
+      "cat4.opt": "버스·밴·트럭",
+      "cat5.opt": "지게차·로더",
+      "cat6.opt": "타이어·자동차 배터리",
+      "cat7.opt": "럭셔리·VIP 차량",
+      "cat8.opt": "전기·하이브리드차 (EV)",
+      "cat9.opt": "픽업·SUV",
+      "cat10.opt": "구급차·특장차",
+      "cat11.opt": "트랙터·농기계",
+      "cat12.opt": "발전기·전력장비",
+      "cat13.opt": "필터·브레이크·점화플러그",
+      "quote.og_cis": "CIS·중앙아시아",
+      "quote.og_me": "중동·GCC",
+      "quote.og_af": "아프리카",
+      "quote.og_eu": "유럽",
+      "quote.og_la": "중남미·아시아",
+      "quote.g_label_note": "안내",
+      "mk.am.name": "아르메니아",
+      "mk.md.name": "몰도바",
+      "mk.ru.name": "러시아",
+      "mk.ae.name": "UAE (제벨 알리)",
+      "mk.om.name": "오만",
+      "mk.qa.name": "카타르",
+      "mk.kw.name": "쿠웨이트",
+      "mk.jo.name": "요르단",
+      "mk.iq.name": "이라크",
+      "mk.eg.name": "이집트",
+      "mk.ke.name": "케냐 (몸바사)",
+      "mk.cd.name": "콩고민주공화국 (마타디)",
+      "mk.ng.name": "나이지리아 (라고스)",
+      "mk.za.name": "남아프리카공화국 (더반)",
+      "mk.tz.name": "탄자니아 (다르에스살람)",
+      "mk.ao.name": "앙골라",
+      "mk.et.name": "에티오피아",
+      "mk.ma.name": "모로코",
+      "mk.dz.name": "알제리",
+      "mk.gr.name": "그리스",
+      "mk.ro.name": "루마니아",
+      "mk.pl.name": "폴란드",
+      "mk.de.name": "독일",
+      "mk.co.name": "콜롬비아",
+      "mk.pe.name": "페루",
+      "mk.mx.name": "멕시코",
+      "mk.mn.name": "몽골",
+      "mk.pk.name": "파키스탄"
     },
 
     es: {
@@ -3510,7 +3696,7 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       "mk.lead": "Puntos breves y honestos de los destinos a los que más enviamos. Las normas cambian — confirme siempre los aranceles, impuestos y límites de antigüedad o emisiones exactos con su agente de aduanas antes de comprar.",
       "mk.fit_label": "Mejor opción desde Corea",
       "mk.confirm": "Confirme los aranceles exactos con su agente de aduanas antes de comprar.",
-      "mk.other.name": "Otro destino",
+      "mk.other.name": "Otro destino / puerto",
       "mk.ge.name": "Georgia",
       "mk.ge.r1": "No hay prohibición estricta por antigüedad, pero desde 2024 se exige Euro-5 para matricular; los autos antiguos son riesgosos.",
       "mk.ge.r2": "Impuesto especial 1,5 GEL/cc hasta 6 años y 4,5 GEL/cc después; sin IVA para turismos (8703); solo volante a la izquierda.",
@@ -3792,7 +3978,54 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       "showcase.x55.alt": "Vista trasera en tres cuartos de un BMW X5 2026 gris con emblema X5 y pilotos LED en un estacionamiento cubierto",
       "showcase.x56.cap": "Gris · cabina de cuero marrón",
       "showcase.x56.alt": "Asientos y tablero de cuero marrón de un BMW X5 gris con pantalla curva y volante",
-      "wa.bmwx5": "Hola K-Union Export, me interesa el 2026 BMW X5 xDrive40i M Sport (KRW 114,000,000). Por favor confirmen asignación actual de unidades, tipo de cambio y flete. Puerto de destino: ... "
+      "wa.bmwx5": "Hola K-Union Export, me interesa el 2026 BMW X5 xDrive40i M Sport (KRW 114,000,000). Por favor confirmen asignación actual de unidades, tipo de cambio y flete. Puerto de destino: ... ",
+      "cat1.opt": "Autos usados y flotas",
+      "cat2.opt": "Repuestos OEM y aceites",
+      "cat3.opt": "Excavadoras y maquinaria",
+      "cat4.opt": "Buses, vans y camiones",
+      "cat5.opt": "Montacargas y cargadores",
+      "cat6.opt": "Neumáticos y baterías",
+      "cat7.opt": "Autos de lujo y VIP",
+      "cat8.opt": "Eléctricos e híbridos (EV)",
+      "cat9.opt": "Pickups y SUV",
+      "cat10.opt": "Ambulancias y especiales",
+      "cat11.opt": "Tractores y maquinaria agrícola",
+      "cat12.opt": "Generadores y energía",
+      "cat13.opt": "Filtros, frenos y bujías",
+      "quote.og_cis": "CEI y Asia Central",
+      "quote.og_me": "Oriente Medio y CCG",
+      "quote.og_af": "África",
+      "quote.og_eu": "Europa",
+      "quote.og_la": "Latinoamérica y Asia",
+      "quote.g_label_note": "Nota",
+      "mk.am.name": "Armenia",
+      "mk.md.name": "Moldavia",
+      "mk.ru.name": "Rusia",
+      "mk.ae.name": "EAU (Jebel Ali)",
+      "mk.om.name": "Omán",
+      "mk.qa.name": "Catar",
+      "mk.kw.name": "Kuwait",
+      "mk.jo.name": "Jordania",
+      "mk.iq.name": "Irak",
+      "mk.eg.name": "Egipto",
+      "mk.ke.name": "Kenia (Mombasa)",
+      "mk.cd.name": "RD Congo (Matadi)",
+      "mk.ng.name": "Nigeria (Lagos)",
+      "mk.za.name": "Sudáfrica (Durban)",
+      "mk.tz.name": "Tanzania (Dar es Salaam)",
+      "mk.ao.name": "Angola",
+      "mk.et.name": "Etiopía",
+      "mk.ma.name": "Marruecos",
+      "mk.dz.name": "Argelia",
+      "mk.gr.name": "Grecia",
+      "mk.ro.name": "Rumanía",
+      "mk.pl.name": "Polonia",
+      "mk.de.name": "Alemania",
+      "mk.co.name": "Colombia",
+      "mk.pe.name": "Perú",
+      "mk.mx.name": "México",
+      "mk.mn.name": "Mongolia",
+      "mk.pk.name": "Pakistán"
     }
   };
 
@@ -3843,6 +4076,11 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
     for (var k = 0; k < nodes.length; k++) {
       var rkey = nodes[k].getAttribute("data-i18n-aria");
       if (Object.prototype.hasOwnProperty.call(t, rkey)) nodes[k].setAttribute("aria-label", t[rkey]);
+    }
+    nodes = document.querySelectorAll("[data-i18n-label]");
+    for (var lb = 0; lb < nodes.length; lb++) {
+      var lkey = nodes[lb].getAttribute("data-i18n-label");
+      if (Object.prototype.hasOwnProperty.call(t, lkey)) nodes[lb].setAttribute("label", t[lkey]);
     }
 
     updateShowcaseLabels(t);
@@ -3930,10 +4168,12 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
       qbGuideRows.appendChild(guideRow(t["quote.g_label_freight"] || "Freight", t["guide." + destId + ".freight"] || ""));
       qbGuideRows.appendChild(guideRow(t["quote.g_label_tax"] || "Duty & tax", t["guide." + destId + ".tax"] || ""));
       qbGuideRows.appendChild(guideRow(t["quote.g_label_trend"] || "Market", t["guide." + destId + ".trend"] || ""));
-    } else {
+    } else if (t["mk." + destId + ".r1"]) {
       qbGuideRows.appendChild(guideRow(t["quote.g_label_rules"] || "Rules", t["mk." + destId + ".r1"] || ""));
       qbGuideRows.appendChild(guideRow(t["quote.g_label_tax"] || "Duty & tax", t["mk." + destId + ".r2"] || ""));
       qbGuideRows.appendChild(guideRow(t["quote.g_label_fit"] || "Best fit", t["mk." + destId + ".fit"] || ""));
+    } else {
+      qbGuideRows.appendChild(guideRow(t["quote.g_label_note"] || "Note", t["mk.confirm"] || ""));
     }
     qbGuide.hidden = false;
   }
@@ -3941,7 +4181,7 @@ a.cred:hover{border-color:var(--steel);background:#E6F0FB}
     if (!qbCategory || !qbDestination || !qbPreview || !qbLink) return;
     var t = I18N[currentLang] || I18N.en;
     var catId = qbCategory.value || "cat1";
-    var catName = t[catId + ".title"] || catId;
+    var catName = t[catId + ".opt"] || t[catId + ".title"] || catId;
     var destId = qbDestination.value;
     var destName = destId ? (t["mk." + destId + ".name"] || destId) : t["quote.msg_none"];
     var budget = qbBudget ? qbBudget.value.replace(/^\s+|\s+$/g, "") : "";
